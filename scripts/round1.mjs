@@ -15,7 +15,7 @@ export const LAUNCHES = [
   { key: "geode", label: "9. Geode", note: "the shell soaks automatically" },
   { key: "heartstone", label: "10. Heartstone", note: "rune rerolls each turn; wrong category ×0.25; 3 rounds" }
 ];
-const RIVALS = "Rivals: the favorites 8, the College apprentices 7, the Halflings 6, the Fire Walkers 6. 9 or more takes first place.";
+const RIVALS = "64 teams, the top 16 advance: 7+ is through; on a 6, a Heartstone broken within 2 rounds is through. Rivals: the favorites 8, the College apprentices 7, the Halflings 6 and the Fire Walkers 6 (both through on the Heartstone). A 9 ties the field's best for first; a 10 takes it.";
 
 export const registerRound1Settings = () =>
   game.settings.register(MODULE_ID, "round1", { scope: "world", config: false, type: Object, default: {} });
@@ -171,7 +171,8 @@ export class Round1Panel extends foundry.applications.api.ApplicationV2 {
     return `<p class="r1-score">Score: <strong>${score}</strong> of ${done} so far (10 launches). <small>${RIVALS}</small></p>
       <table class="r1">${rows}</table>
       <p class="r1-btns"><button data-action="clear">Clear the lane</button> <button data-action="reset">Reset the score</button></p>
-      <p><small>Each launch goes up at the top of a round; the next round is the off-turn. Attacks on a projectile resolve against its fixed dodge.
+      <p><small>Each launch goes up at the top of a round; the next round is the off-turn, run as one beat (everyone declares at once, then step
+      the tracker through). Attacks on a projectile resolve against its fixed dodge.
       Recording a result clears the lane.</small></p>
       <style>.edretnor-round1 table.r1 { width: 100%; } .edretnor-round1 td { padding: 3px 4px; vertical-align: middle; }
       .edretnor-round1 button { width: auto; padding: 1px 8px; } .edretnor-round1 .ok { color: #5c5; } .edretnor-round1 .no { color: #d66; }</style>`;
@@ -188,10 +189,23 @@ export class Round1Panel extends foundry.applications.api.ApplicationV2 {
     await launch("breakershot", { at: [12 + n * 2.4, 9] });
   }
   static async #score(event, target) {
-    const s = state(); s.results = { ...(s.results ?? {}), [target.dataset.key]: target.dataset.ok === "1" };
+    const s = state(), key = target.dataset.key, ok = target.dataset.ok === "1";
+    s.results = { ...(s.results ?? {}), [key]: ok };
+    // The tiebreak on a 6: how many rounds the Heartstone took (counted from the round it launched).
+    let extra = "";
+    if (key === "heartstone" && ok) {
+      const st = actorFor("heartstone")?.getFlag(MODULE_ID, "r1");
+      if (game.combat && st?.round != null) { s.heartstoneRounds = game.combat.round - st.round + 1; extra = ` The Heartstone took ${s.heartstoneRounds} round${s.heartstoneRounds === 1 ? "" : "s"}.`; }
+    } else if (key === "heartstone") delete s.heartstoneRounds;
     await game.settings.set(MODULE_ID, "round1", s); await clearLaunch();
-    const score = Object.values(s.results).filter(Boolean).length;
-    await ChatMessage.create({ content: `<p><strong>Round 1:</strong> ${LAUNCHES.find(x => x.key === target.dataset.key).label} — ${target.dataset.ok === "1" ? "got it" : "missed"}. Score ${score} of ${Object.keys(s.results).length}.</p>`,
+    const score = Object.values(s.results).filter(Boolean).length, done = Object.keys(s.results).length;
+    if (done === LAUNCHES.length) {
+      const hs = s.heartstoneRounds;
+      extra += score >= 7 ? " <strong>Through to the hunt.</strong>"
+        : score === 6 ? (hs != null && hs <= 2 ? " On a 6 with the Heartstone broken in 2 rounds or fewer: <strong>through to the hunt.</strong>" : " On a 6 without a fast Heartstone: <strong>cut</strong>; the party joins the Commons Cup.")
+        : " <strong>Cut</strong> (7 needed); the party joins the Commons Cup.";
+    }
+    await ChatMessage.create({ content: `<p><strong>Round 1:</strong> ${LAUNCHES.find(x => x.key === key).label} — ${ok ? "got it" : "missed"}. Score ${score} of ${done}.${extra}</p>`,
       whisper: game.users.filter(u => u.isGM).map(u => u.id), speaker: { alias: "Round 1" } });
     this.render();
   }

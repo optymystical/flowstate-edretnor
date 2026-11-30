@@ -69,5 +69,5 @@ for i in range(6): m.line([(48.5 + i, 13.3), (48.5 + i, 15.9)], (180, 150, 70), 
 for x in range(2, 69, 6): banner(m, x, 2.75, [(58, 84, 140), (176, 60, 48), (70, 120, 72), (176, 140, 54)][(x // 6) % 4], a=0.6)
 
 m.region("Start (0 yd)", "start", [[(X0 - 1, Y - 1), (X0 + 1, Y - 1), (X0 + 1, Y + 1), (X0 - 1, Y + 1)]])
-m.region("Conveyor (20 ft a turn)", "track", [[(X0 - 1, Y - 0.9), (X1 + 1, Y - 0.9), (X1 + 1, Y + 0.9), (X0 - 1, Y + 0.9)]])
+m.region("The rail (20 ft a round)", "track", [[(X0 - 1, Y - 0.9), (X1 + 1, Y - 0.9), (X1 + 1, Y + 0.9), (X0 - 1, Y + 0.9)]])
 finish(m, "round2-track", OUTD, ASSETS)

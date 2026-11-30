@@ -6,8 +6,10 @@
 - The Core lights facets **only in order**. A wing finished early is stored and lights as soon as the facet before it does.
 - Groups can work wings in parallel. Split them across voice channels.
 
+**The Final.** Day 4, four teams in four identical domes at once: the party, the favorites, the College apprentices and the fourth finalist. Fastest out was meant to win, but the attack interrupts it, so the end scene decides first place.
+
 **Running notes**
-- **Time.** 2-hour cap, 1-hour expected. Pause the clock for breaks. In-game durations (1-minute and 10-minute actions) run as real timers.
+- **Time.** 2-hour cap, 1-hour expected. First-time groups often take 1.5 to 2 times an escape room's estimate, so plan the session break before the Night fight. Pause the clock for breaks. In-game durations (1-minute and 10-minute actions) run as real timers.
 - **Party.** 4–5 players. There is one Seed Vault per player.
 - **Gear.** Characters start stripped of gear. Both gear lockers stand in the rotunda behind glass, so players can see their gear from the start.
   - **Locker A** (Foci, Icons/Forms, Affix gems) opens when the **Dawn** facet lights.
@@ -55,7 +57,7 @@ A plaque in the rotunda reads *"Give each sleeper what it lacks."* It's visible 
 | 2 | Bog Lantern | Rain | Cracked dry soil, empty pitcher-cups, curled leaves (Sight, automatic). |
 | 3 | Ember Fern | Ember | Frond tips blackened by frost. The soil near the dead heating coil is the only warm spot (touch). |
 | 4 | Frostbell | Frost | Drooping, beaded with sweat. Sweet-rotten smell from overheating (Smell, Moderate). |
-| 5 | Glass Orchid | Sun | Translucent petals clouded grey. It grows toward a pinhole of light at the tube (Spot, Moderate). |
+| 5 | Glass Orchid | Sun | Translucent petals clouded grey, every bloom turned to face the vault's dead lamp. It grows toward a pinhole of light at the tube (Spot, Moderate). |
 | 6 | Drowned Reed | Rain | The tag reads "Mire," half scratched off. Roots crawl out of the pot toward the floor drain (Spot, Moderate). |
 | 7 | Cinder Moss | Ember | Grows only on the coil side of the pot. Damp, chilled stone (touch). |
 | 8 | Winter Mint | Frost | Leaf edges scorched brown. Strong mint (Smell, Easy). |
@@ -173,6 +175,7 @@ An Elven festival steward watches from a control booth and speaks through a bras
 - **Intimidate** (Command T1): works, but sours his attitude.
 - **Insight's Read Intent** (1 minute): he's nervous, and the projection crystal "keeps cutting out."
 - **At about minute 40** (or whenever you start the attack), his horn crackles with distant screaming and goes silent. No more hints. The projection to the city center is gone. **The crawl's clock starts now.**
+- **The other domes:** the three rival teams are underground in the same position. Freeing one trapped in its dome is a good beat on the way out, and pays off whatever the party built with that team over the bracket. The College apprentices' dome holds the sleeper.
 
 | Exit | When | Where the crawl starts |
 |---|---|---|

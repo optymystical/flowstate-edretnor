@@ -7,7 +7,7 @@
   - A party can skip the hooks entirely and spend every wish on material ones (the "eighth hook": do whatever they want).
 - **Killing the Cell Master always earns an audience**, whatever else happened.
 - **The Elven path:** otherwise, the party gets no audience if at least two of these are true:
-  1. They didn't take first place in both Round 1 and Round 2.
+  1. They were cut before the Final.
   2. They delivered **fewer than 10** civilians to the king.
   3. They never reached the king on their own. Being brought in by the Royal Guard like any other civilian doesn't count; coming to him of their own accord to help does.
 - **Why 30 and 10** (rough crawl simulation, 4,000 runs; only civilians delivered to the king's cistern before the recall count):

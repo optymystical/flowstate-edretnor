@@ -44,7 +44,7 @@ export async function prepareRun() {
   const crawl = await newCrawl();
   const king = Object.entries(crawl.tiles).find(([, t]) => t.cistern === "king")[0];
   const market = await marketMorning({ post: false });
-  const html = `<h2>Round 3: the Conservatory</h2><ul>
+  const html = `<h2>The Final: the Conservatory</h2><ul>
     ${plants.map((p, i) => `<li><strong>Seed Vault ${i + 1}:</strong> ${p}. ${describe("r3-seed-vault-plants", p)}</li>`).join("")}
     <li><strong>Fuses:</strong> ${describe("r3-fuse-spots", fuses)}</li>
     <li><strong>Sockets:</strong> ${sockets}: ${describe("r3-socket-mapping", sockets)}</li>

@@ -3,8 +3,9 @@ import { journal } from "../common.mjs";
 import { F } from "../folders.mjs";
 
 const overview = `
-<p><strong>The Fall of Edretnor</strong> is the Flow State starter campaign: a level-0 start for 4–5 brand-new characters. It runs about
-5 sessions: 2–3 for the tournament and its festival, then 2–3 for the escape through the burning city and the audience with the king.</p>
+<p><strong>The Fall of Edretnor</strong> is the Flow State starter campaign: a level-0 start for 4–5 brand-new characters. A festival
+day is about a session's worth, so it runs about 6–7 sessions: 4 for the festival and its tournament, then 2–3 for the escape through the
+burning city and the audience with the king.</p>
 <p>The characters are nobodies: people from all over the world who happen to be in the same tournament when everything goes wrong.</p>
 <h2>What importing did</h2>
 <ul>
@@ -15,12 +16,12 @@ wizard from now on start this way.</li>
 </ul>
 <h2>The run</h2>
 <table>
-<thead><tr><th>Day</th><th>Main event</th><th>Rest of the day</th></tr></thead>
+<thead><tr><th>Day</th><th>The tournament (64 teams, cut each round)</th><th>Rest of the day</th></tr></thead>
 <tbody>
-<tr><td>1</td><td>Late arrival and registration</td><td>3 festival slots; teams drawn at dusk; the tavern</td></tr>
-<tr><td>2</td><td>Round 1: the Projectile Shoot</td><td>3 festival slots</td></tr>
-<tr><td>3</td><td>Round 2: the Protection Run</td><td>3 festival slots; the play</td></tr>
-<tr><td>4</td><td>Round 3: the Clockwork Conservatory</td><td>The attack begins about 40 minutes in; the escape through Edretnor; the audience with the king</td></tr>
+<tr><td>1</td><td>Registration (teams drawn by lot); Round 1: the Projectile Shoot (top 16 advance)</td><td>A free block; the tavern</td></tr>
+<tr><td>2</td><td>Round 2: the City Hunt, morning bell to evening bell (top 8 advance)</td><td>Blackwell's meet-and-greet</td></tr>
+<tr><td>3</td><td>Round 3: the Protection Run (top 4 advance)</td><td>Two free blocks; the play</td></tr>
+<tr><td>4</td><td>The Final: the Clockwork Conservatory, or the Commons Cup final in the square for a cut party</td><td>The attack; the escape through Edretnor; the audience with the king</td></tr>
 </tbody>
 </table>
 <h2>Before the first session</h2>
@@ -35,14 +36,14 @@ the Day 1 market, and writes it all to a new journal, <em>Edretnor: This Run</em
 <tbody>
 <tr><td><strong>Edretnor Setup</strong></td><td>Once before each run (it replaces the crawl map).</td></tr>
 <tr><td><strong>Round 1: Launch Panel</strong></td><td>Round 1: launches each projectile into the flight lane and keeps the score.</td></tr>
-<tr><td><strong>Round 2: Conveyor Panel</strong></td><td>Round 2: moves the protected ally 20 ft a round, brings out the waves on schedule, records the yards.</td></tr>
+<tr><td><strong>Round 3: Rail Panel</strong></td><td>Round 3: pulls the rider 20 ft a round, brings out the waves on schedule, records the yards against the cut.</td></tr>
 <tr><td><strong>Edretnor: Market Morning</strong></td><td>The mornings of Days 2 and 3: the Uncommon rack, the jeweler and the apothecary's stock.</td></tr>
-<tr><td><strong>Conservatory: Light a Facet</strong></td><td>Round 3, each time the party lights a facet of the Lumen Core (and the Moon Lily bloom). The scene starts dark.</td></tr>
+<tr><td><strong>Conservatory: Light a Facet</strong></td><td>The Final, each time the party lights a facet of the Lumen Core (and the Moon Lily bloom). The scene starts dark.</td></tr>
 <tr><td><strong>Edretnor: Crawl Panel</strong></td><td>The escape: the map, the clock, searches, the convoy. See <em>The Crawl</em> journal, page "Running it in Foundry".</td></tr>
 </tbody>
 </table>
 <h2>The journals</h2>
-<p>One per stretch of the arc: <em>Days 1–3: The Festival</em>, one per round, <em>The Crawl</em>, and <em>After the Escape</em> (the audience,
+<p>One per stretch of the arc: <em>Days 1–4: The Festival</em> (the bracket, time blocks, the mystery's leads and the Commons Cup), one per round, <em>The Crawl</em>, and <em>After the Escape</em> (the audience,
 the wishes and the ten hooks). Each scene opens its round's journal from its notes. The Omens' abilities and tactics are in their actor biographies.</p>
 `;
 

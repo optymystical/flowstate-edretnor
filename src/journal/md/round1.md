@@ -1,10 +1,10 @@
 ## How it runs
-Ten launches, one at a time; the party as a whole must destroy each one. On one launch, the Festival Lantern, they must protect it instead. Top contestants score 8–9; **9 or more** takes first place outright.
+Day 1, sixty-four teams shooting in heats; the top 16 advance. Ten launches, one at a time; the party as a whole must destroy each one. On one launch, the Festival Lantern, they must protect it instead. **7 or more advances.** On a 6, the Heartstone breaks the tie: a team that broke it within 2 rounds advances. Top contestants score 8–9; a 9 ties the best of the field for first (the Heartstone decides it), and a 10 takes it outright.
 
 - **Static dodge value:** each projectile has a fixed value instead of a die. An attack hits on a roll ≥ that value and crits on a roll ≥ 2× the value. A d15 can't crit a value of 8 or more.
 - **No modifiers:** nothing can modify the value, and the projectile makes no defense roll.
 - **Flight time:** one turn in the air. Two exceptions: the Heartstone stays up 3 turns, and Snapshot can only be hit with reactions.
-- **Pacing:** the round runs as active combat. A projectile launches at the top of a round, the following round is an off-turn, and the cycle repeats. Energy follows combat rules and doesn't fully refill, so it becomes the budget. The off-turn is for recovering energy, retrieving thrown weapons and repositioning.
+- **Pacing:** the round runs as active combat. A projectile launches at the top of a round, the following round is an off-turn, and the cycle repeats. Energy follows combat rules and doesn't fully refill, so it becomes the budget. The off-turn is for recovering energy, retrieving thrown weapons and repositioning. **Run the off-turn as one beat:** everyone says what they do at once, then step the combat tracker straight through it. Nothing is in the air, so there's nothing to resolve, and the round takes about half as long.
 - **Catching** a projectile mid-flight takes Force of about 3× its health.
 - **Summons count as living,** so Death's Wither and Slashing's +4 work on Wardwing.
 - **The field:** projectiles fly through the lane 20–30 ft out from the contestant line (marked on the scene), so Area attacks and Blast weapons can reach them.
@@ -15,7 +15,9 @@ Open the **Round 1: Launch Panel** macro (GM) with the *Round 1: The Projectile 
 1. **Top of a round: launch.** Click **Launch** on the next projectile. It appears in the flight lane (Hailshot places all 10 pebbles; the Veiled Wisp goes in hidden; for the Festival Lantern, add the 6 breaker shots with **+ Breaker shot** as they fire).
 2. **The party attacks it** the normal way: target the token and attack. Every projectile has a **fixed dodge**, so the system answers at once: a hit on a total at or above the value, a crit at double, damage applied to its health.
 3. **Record it.** Click **Got it** or **Missed**. That clears the lane and updates the score (whispered to you). For the Lantern, "got it" means it survived.
-4. **The next round is the off-turn** (recover energy, fetch thrown weapons, reposition); then launch the next one.
+4. **The next round is the off-turn,** run as one beat: everyone declares at once (recover energy, fetch thrown weapons, reposition), then click through the tracker. Then launch the next one.
+
+When the Heartstone is recorded as got, the panel notes how many rounds it took (the tiebreak on a 6), and once all ten are in it tells you whether the party advances.
 
 **The gimmicks run themselves** (each adjustment is whispered to you):
 - **Wardwing:** Flit cancels the first hit each turn, then Ward 15 soaks the next 15 damage that turn.
@@ -61,4 +63,14 @@ Tuned for a party of four starting characters (45/15, d15 attacks, Power 3, abou
 
 A baseline party lands around 8.2 of 10, and a party that uses its kit well lands 9–10. Under combat pacing, energy-hungry boosters show up less often, so real results run slightly lower.
 
-**Prize pot:** 1st 2,500 shards; 2nd 1,500; 3rd 800; anyone else a 250 appearance fee. Rival scores: the favorites 8, the College apprentices 7, the Halflings 6, the Fire Walkers 6.
+**The field and the cut:** the other 63 teams, so the cut lands as described.
+
+| Score | Teams |
+|---|---|
+| 9 | 1 |
+| 8 | 3, including the favorites |
+| 7 | 6, including the College apprentices |
+| 6 | 14, including the Halflings and the Fire Walkers. Six of them advance on the Heartstone, the Halflings and the Fire Walkers among them (both broke it in 2 rounds) |
+| 5 or less | 39 |
+
+**Prize pot:** 1st 2,500 shards; 2nd 1,500; 3rd 800; anyone else a 250 appearance fee. A 9 ties for first (the Heartstone decides it); a 10 takes it outright.

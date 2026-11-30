@@ -1,4 +1,4 @@
-// Round 3 variant tables (project doc round3-conservatory): roll them before each run.
+// The Final's variant tables (the Conservatory) (project doc round3-conservatory): roll them before each run.
 import { table, stableId } from "../common.mjs";
 import { F } from "../folders.mjs";
 
@@ -14,7 +14,7 @@ export const CONSERVATORY = [
     plant("Bog Lantern", "Rain", "Cracked dry soil, empty pitcher-cups, curled leaves (Sight, automatic)."),
     plant("Ember Fern", "Ember", "Frond tips blackened by frost. The soil near the dead heating coil is the only warm spot (touch)."),
     plant("Frostbell", "Frost", "Drooping, beaded with sweat. Sweet-rotten smell from overheating (Smell, Moderate)."),
-    plant("Glass Orchid", "Sun", "Translucent petals clouded grey. It grows toward a pinhole of light at the tube (Spot, Moderate)."),
+    plant("Glass Orchid", "Sun", "Translucent petals clouded grey, every bloom turned to face the vault's dead lamp. It grows toward a pinhole of light at the tube (Spot, Moderate)."),
     plant("Drowned Reed", "Rain", "The tag reads \"Mire,\" half scratched off. Roots crawl out of the pot toward the floor drain (Spot, Moderate)."),
     plant("Cinder Moss", "Ember", "Grows only on the coil side of the pot. Damp, chilled stone (touch)."),
     plant("Winter Mint", "Frost", "Leaf edges scorched brown. Strong mint (Smell, Easy).")

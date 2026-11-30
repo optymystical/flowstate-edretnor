@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.8.0
+- The tournament is an elimination: 64 teams, cut to 16, 8 and 4, with a round on each festival day. Round 1 (the Projectile Shoot)
+  moves to Day 1; **Round 2: the City Hunt** is new (Day 2, six sites around Edretnor, one with a lore-only temple puzzle, the Pilgrim's
+  Door); the Protection Run becomes Round 3 (Day 3); the Conservatory is the Final (Day 4), decided by the end scene.
+- Festival journal rewritten: teams drawn by lot at registration, the party acting together in four time blocks a day, the mystery's
+  leads with time windows, the Commons Cup for cut teams (scored on festival activities, its final in the square), the rivals' fates
+  through the bracket, and Scout results for each round.
+- Round 3: the rider is clipped to a rail instead of a conveyor: pulled 20 ft a round but free to act, stepping up to 10 ft to either
+  side. The panel (now **Round 3: Rail Panel**) allows the sideways step, records the result against the 70-yard cut, and the journal
+  has the re-simulated odds.
+- Round 1: the off-turn runs as one beat; the panel records how many rounds the Heartstone took (the tiebreak on a 6) and says whether
+  the party advances.
+- The Final: the Glass Orchid gets a tell that needs no roll; notes on the session break and the rival domes. The audience's first
+  condition is now "cut before the Final."
+
 ## 0.7.0
 - The four Omens (both Gloamhounds, the Burgeon, the Bloomrot) are now Bestiary creatures: each has its Wonderborn Ancestry with the
   Omen Background, so Wonderborn, its lineage tree and its Wonder's tree come in free at Tier 3 beside its Domain, its Patron is its own

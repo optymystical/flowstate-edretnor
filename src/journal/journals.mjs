@@ -34,11 +34,12 @@ export function buildJournals({ actors, tables }) {
   };
   return [
     START_HERE,
-    J("festival", "Days 1–3: The Festival", md("festival"), 100, [list("Tables", [
+    J("festival", "Days 1–4: The Festival", md("festival"), 100, [list("Tables", [
       "@Table[Market: the Uncommon rack]", "@Table[Common affix gem]", "@Table[Uncommon affix gem]", "@Table[Round 1: projectile twists]"])]),
     J("round1", "Round 1: The Projectile Shoot", md("round1"), 200),
-    J("round2", "Round 2: The Protection Run", md("round2"), 300),
-    J("round3", "Round 3: The Clockwork Conservatory", md("round3"), 400),
+    J("hunt", "Round 2: The City Hunt", md("hunt"), 250),
+    J("round2", "Round 3: The Protection Run", md("round2"), 300),
+    J("round3", "The Final: The Clockwork Conservatory", md("round3"), 400),
     J("crawl", "The Crawl: Escaping Edretnor", md("crawl"), 500, [list("Tables", [
       "@Table[Crawl: surface event (Phase 1)]", "@Table[Crawl: surface event (Phase 2)]", "@Table[Crawl: surface event (Phase 3)]",
       "@Table[Crawl: wilderness tile (Phase 1)]", "@Table[Crawl: wilderness tile (Phase 2)]", "@Table[Crawl: wilderness tile (Phase 3)]",

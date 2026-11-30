@@ -1,4 +1,4 @@
-// Round 2: the Protection Run. Three waves and Blackwell (Tournament Arc Setup doc; project doc round2-statblocks).
+// Round 3: the Protection Run (Day 3). Three waves and Blackwell (Tournament Arc Setup doc; project doc round2-statblocks).
 // Every wave focuses the protected ally. The organizers rule that Force can't move a fastened ally off the track.
 import { npc, bio, weapon, armor, foci, shroud, icon } from "./npc.mjs";
 import { F } from "../folders.mjs";
