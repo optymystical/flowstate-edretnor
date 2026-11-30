@@ -45,7 +45,7 @@ The leads come to the party. Each one is put in front of them in a scene they're
 | **The street preacher** | Day 1: preaching to the registration queue (a preview of the Recruiter) | Days 1–2 | Who listens to him, and where they go afterward. Gone by Day 3. |
 | **The harassed refugees** | Day 1: Fire Walker refugees being pushed around near the fairground (a preview of Mob justice) | Day 1 | Stepping in wins the old-faith underdogs' trust. |
 | **Missing persons** | Day 2: the notices on the board at Town Hall, the hunt's Town Hall site | Days 2–3 | The families and the Watch; the missing have something in common (yours to decide). The notices come down on Day 3 morning. |
-| **The chalk circles** | Day 2: guards scrubbing a black chalk circle on the party's route during the hunt | Day 2 evening only (2 blocks to find one intact) | The circle's full design, before every one is scrubbed by morning. |
+| **The chalk circles** | Day 2: guards scrubbing a black chalk circle on the party's route during the hunt | Day 2 evening only (following it costs the meet-and-greet) | The circle's full design, before every one is scrubbed by morning. |
 | **The missing rival** | Day 3 morning: a member of a rival team doesn't turn up | Day 3 morning and afternoon | Where they went is yours to decide. If nobody looks, nobody finds them until the crawl. |
 | **The royal box** | Day 3 midday, during the party's run: the king watches | Offered automatically | Read Intent on the king shows something is off (he's the double). An Elven official watches the Royal Guard far too closely (the Sympathizer). |
 | **The Steward** | Day 4, in the Conservatory | The Final | He's nervous, and the projection crystal "keeps cutting out." |

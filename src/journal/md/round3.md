@@ -24,7 +24,7 @@
 **Total estimate: about 60 minutes,** which lands on the halfway exit bracket. A sharp party working wings in parallel finishes in about 40 minutes and earns the early bracket.
 
 ## Variants
-Roll before each run (the Setup macro does it, or draw the tables in *Round 3: The Conservatory*).
+Roll before each run (the Setup macro does it, or draw the tables in *The Final: The Conservatory*).
 
 | Variant | Roll | Options |
 |---|---|---|
