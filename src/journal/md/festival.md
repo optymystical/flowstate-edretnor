@@ -119,24 +119,12 @@ Three rounds against a festival regular rolling a d12; win 2 of 3. A starting ch
 ## Scout results
 A Scout check is a Persuasion, Deception or Insight check against an official's counter check (d12). Each success reveals the next entry for that round, in order. A failure reveals nothing.
 
-**Before Round 1** (public: ten launches, one at a time, plus one launch you must protect instead of break):
-1. "Not every target breaks to just any hit." Roll one twist on the d7 table below.
-2. Roll two more twists (reroll repeats).
+**Before Round 1** (public: ten launches, one a round, and some you protect instead of break):
+1. "Not every target breaks to just any hit." Roll one twist on @Table[Round 1: projectile twists].
+2. Roll two more twists (no repeats).
 3. "The last one changes what hurts it, and the rune tells you how." The Heartstone's rune can be read (Spot, DC 10).
 
 Watching another team's heat reveals two twists with no check.
-
-**Round 1 twists (d7)**, as an official would put it. The Fieldstone has no twist, the Lantern is already public, and the Heartstone is the third success, so they're not on the table.
-
-| d7 | Projectile | What the party hears |
-|---|---|---|
-| 1 | Hailshot | "One launch is a fistful of pebbles fired together. Every last one has to break." (Area attacks shine.) |
-| 2 | Ironheart | "There's a slow iron ball that takes a real beating. Bring your heaviest hitter." |
-| 3 | Skyglass | "A glass bead no bigger than a thumbnail. Hard to hit at all; two clean hits shatter it." (Advantage and rerolls shine.) |
-| 4 | Wardwing | "One of them is alive: a little summoned flier with its own ward, and it dodges the first hit each turn." (Bait it with cheap attacks.) |
-| 5 | Snapshot | "One goes up mid-round, when nobody's ready. Only quick reactions catch it." |
-| 6 | Veiled Wisp | "One is hidden by an illusion. You'll hear it hum before you see it." |
-| 7 | Geode | "A steel shell around a stone core, and only the core counts. Punch through, don't smash." |
 
 **Before Round 2** (public: six sites, one medallion per team at each, back to the registrar by the evening bell):
 1. "The caravan yard only lets anyone in at midday, while customs runs."

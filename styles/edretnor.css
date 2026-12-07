@@ -1,0 +1,7 @@
+/* The Fall of Edretnor: journal callouts (read-aloud text, GM notes, Foundry steps). */
+.journal-entry-page blockquote.edr-callout { margin: 0.6em 0; padding: 0.5em 0.8em; border-radius: 4px; border-left: 4px solid; font-style: normal; }
+.journal-entry-page blockquote.edr-read { background: rgba(196, 160, 90, 0.14); border-color: #b08a3e; font-family: var(--font-serif, serif); }
+.journal-entry-page blockquote.edr-read p { font-style: italic; }
+.journal-entry-page blockquote.edr-read strong { font-style: normal; }
+.journal-entry-page blockquote.edr-gm { background: rgba(160, 60, 50, 0.12); border-color: #9a3a30; }
+.journal-entry-page blockquote.edr-foundry { background: rgba(70, 110, 150, 0.13); border-color: #4a7aa8; }

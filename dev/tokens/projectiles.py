@@ -48,11 +48,30 @@ S["geode"] = f'''<path d="M256,110 L380,180 L380,330 L256,402 L132,330 L132,180 
 S["heartstone"] = f'''<path d="M256,394 Q120,300 120,196 Q120,128 188,128 Q236,128 256,176 Q276,128 324,128 Q392,128 392,196 Q392,300 256,394 Z" fill="#8a3a3a"/>
 <path d="M236,200 L276,200 M256,180 L256,300 M226,270 L286,236 M226,236 L286,270" stroke="{ACC}" stroke-width="10"/>
 <ellipse cx="186" cy="176" rx="26" ry="16" fill="#c06a6a" stroke="none" opacity=".8"/>'''
+S["twinflight"] = f'''<ellipse cx="190" cy="226" rx="78" ry="56" fill="#c08a5a"/><ellipse cx="190" cy="218" rx="56" ry="38" fill="#d8a670"/>
+<ellipse cx="322" cy="296" rx="78" ry="56" fill="#c08a5a"/><ellipse cx="322" cy="288" rx="56" ry="38" fill="#d8a670"/>
+<path d="M232,262 Q256,250 280,262" fill="none" stroke="{ACC}" stroke-width="8" stroke-dasharray="10 8"/>
+<circle cx="190" cy="218" r="10" fill="{ACC}"/><circle cx="322" cy="288" r="10" fill="{ACC}"/>'''
+S["smokegourd"] = f'''<circle cx="170" cy="170" r="56" fill="#9a9a9a" fill-opacity=".75"/><circle cx="236" cy="132" r="48" fill="#b0b0b0" fill-opacity=".75"/>
+<circle cx="300" cy="160" r="52" fill="#9a9a9a" fill-opacity=".75"/>
+<path d="M256,206 Q330,206 340,300 Q350,396 256,396 Q162,396 172,300 Q182,206 256,206 Z" fill="#8a6a3a"/>
+<path d="M240,196 L272,196 L268,224 L244,224 Z" fill="#5a4426"/>
+<path d="M208,300 Q256,320 304,300" fill="none" stroke="#5a4426" stroke-width="6"/>'''
+S["mirrorplate"] = f'''<circle cx="256" cy="256" r="150" fill="none" stroke="#9fd4e8" stroke-width="12" stroke-dasharray="26 14"/>
+<circle cx="256" cy="256" r="104" fill="#c8ccd4"/><circle cx="256" cy="256" r="104" fill="none" stroke="#6a6e78" stroke-width="10"/>
+<path d="M196,212 L248,170 M190,248 L268,186" stroke="#ffffff" stroke-width="12" opacity=".9"/>'''
+S["splitter"] = f'''<circle cx="256" cy="256" r="128" fill="#b07a4a"/><circle cx="256" cy="256" r="96" fill="#c89060"/>
+<path d="M256,128 L238,210 L276,256 L232,312 L256,384 M276,256 L380,240 M238,210 L136,236" fill="none" stroke="{INK}" stroke-width="9"/>'''
+S["splittershard"] = f'''<path d="M256,150 L360,300 L170,340 Z" fill="#c89060"/><path d="M256,150 L360,300 L170,340 Z" fill="none" stroke="{INK}" stroke-width="8"/>
+<path d="M240,220 L290,290" stroke="#8a5a30" stroke-width="6"/>'''
+S["galekite"] = f'''<path d="M256,110 L360,230 L256,380 L152,230 Z" fill="#3a8a9a"/><path d="M256,110 L256,380 M152,230 L360,230" stroke="#1e4e5a" stroke-width="6"/>
+<path d="M256,380 Q230,410 262,430 Q292,450 266,476" fill="none" stroke="{ACC}" stroke-width="6"/>
+<path d="M110,170 Q140,160 150,190 M402,300 Q372,290 362,320 M96,260 Q130,250 136,282" fill="none" stroke="{INK}" stroke-width="5"/>'''
 for k, sym in S.items():
     svg = token("object", 0, sym)
     cairosvg.svg2png(bytestring=svg.encode(), write_to=f"{OUT}/projectile_{k}.png", output_width=512, output_height=512)
 from PIL import Image
-sheet = Image.new("RGBA", (6 * 200, 2 * 200), (40, 36, 32, 255))
+sheet = Image.new("RGBA", (6 * 200, 3 * 200), (40, 36, 32, 255))
 for i, k in enumerate(S):
     im = Image.open(f"{OUT}/projectile_{k}.png").resize((190, 190), Image.LANCZOS); sheet.alpha_composite(im, (5 + (i % 6) * 200, 5 + (i // 6) * 200))
 sheet.save("/tmp/projectiles.png"); print(list(S))

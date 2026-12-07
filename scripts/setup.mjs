@@ -1,5 +1,6 @@
 // The GM's setup tools: roll a run's variables, the market's morning stock, and the Conservatory's lights.
 import { draw, findTable, newCrawl } from "./crawl-panel.mjs";
+import { drawRun } from "./round1.mjs";
 
 const MODULE_ID = "flowstate-edretnor";
 const { DialogV2 } = foundry.applications.api;
@@ -44,7 +45,10 @@ export async function prepareRun() {
   const crawl = await newCrawl();
   const king = Object.entries(crawl.tiles).find(([, t]) => t.cistern === "king")[0];
   const market = await marketMorning({ post: false });
-  const html = `<h2>The Final: the Conservatory</h2><ul>
+  const r1 = await drawRun();
+  const label = k => game.actors.find(a => a.flags?.[MODULE_ID]?.projectile === k)?.name.replace(" disc", "") ?? k;
+  const html = `<h2>Round 1: the draws</h2><p>Slots 4 and 8 (combat): <strong>${r1.combat.map(label).join("</strong> and <strong>")}</strong>. Slots 5 and 7 (support): <strong>${r1.support.map(label).join("</strong> and <strong>")}</strong>. They're on the Launch Panel.</p>
+    <h2>The Final: the Conservatory</h2><ul>
     ${plants.map((p, i) => `<li><strong>Seed Vault ${i + 1}:</strong> ${p}. ${describe("r3-seed-vault-plants", p)}</li>`).join("")}
     <li><strong>Fuses:</strong> ${describe("r3-fuse-spots", fuses)}</li>
     <li><strong>Sockets:</strong> ${sockets}: ${describe("r3-socket-mapping", sockets)}</li>

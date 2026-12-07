@@ -14,11 +14,16 @@ const { marked } = await import(pathToFileURL(createRequire(resolve(here, "../..
 const md = name => readFileSync(resolve(here, "md", `${name}.md`), "utf8");
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
+// Callouts: a blockquote that opens with **Read aloud:**, **GM note:** or **In Foundry:** gets its own style (styles/edretnor.css).
+const CALLOUT = { "Read aloud": "read", "GM note": "gm", "In Foundry": "foundry" };
+const callouts = html => html.replace(/<blockquote>\s*<p><strong>(Read aloud|GM note|In Foundry):<\/strong>/g,
+  (m, label) => `<blockquote class="edr-callout edr-${CALLOUT[label]}"><p><strong>${label}:</strong>`);
+
 function pages(text, extra = [], link = x => x) {
   const parts = text.split(/^## /m).filter(p => p.trim());
   return [...parts.map(p => {
     const nl = p.indexOf("\n"); const name = p.slice(0, nl).trim();
-    return { key: slug(name), name, html: marked.parse(link(p.slice(nl + 1))) };
+    return { key: slug(name), name, html: callouts(marked.parse(link(p.slice(nl + 1)))) };
   }), ...extra];
 }
 

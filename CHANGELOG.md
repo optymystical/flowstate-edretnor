@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.9.0
+- **Round 1 re-tuned** from the first full playtest (the Friday party): values raised (several at 8+, which a d15 can't crit), health
+  re-fitted so the whole party succeeds about 70–90% of the time, ramping up across the ten, and scaled to the party (most launches:
+  per shooter × (party − 1)). The Fieldstone is gone; the Ironheart opens.
+- **Drawn slots:** slots 4 and 8 draw from a combat pool (Wardwing, Veiled Wisp, and the new Splitter and Gale Kite); slots 5 and 7 from a
+  support pool (the new Twin Flight, Smoke Gourd and Mirror Plate, and the reworked Festival Lantern, now under a breaker volley each
+  round). The Setup macro and the panel's *Draw a new run* roll them. New tokens for the six new projectiles.
+- **Pacing:** a launch every round (no off-turn). Projectiles appear 10 ft up and cross the field one step per turn, so Mark, Palisade and
+  the like trigger as they move; anything still up at the far side is a miss.
+- **Projectiles never fall Unconscious or Prone** (until the core system treats fixed-dodge targets as objects).
+- **Panel:** party size (counted from the combat, or set by hand), cut line (default 7), and the result tells you whether the party
+  advances against it.
+- **Scouting:** the Round 1 twists table covers the new line-up, with entries for the drawn launches.
+- **Journals:** the Round 1 journal is rewritten in the new run-book layout (numbered steps, read-aloud and GM-note boxes, an appendix of
+  launches). Journal callout styles added (`styles/edretnor.css`); UI changes are listed in `UI-CHANGES.md`.
+
 ## 0.8.0
 - The tournament is an elimination: 64 teams, cut to 16, 8 and 4, with a round on each festival day. Round 1 (the Projectile Shoot)
   moves to Day 1; **Round 2: the City Hunt** is new (Day 2, six sites around Edretnor, one with a lore-only temple puzzle, the Pilgrim's

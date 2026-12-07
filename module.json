@@ -2,7 +2,7 @@
   "id": "flowstate-edretnor",
   "title": "Flow State: The Fall of Edretnor",
   "description": "The Flow State starter campaign: the young king's tournament at Edretnor, the festival around it, the cult attack that ends it, the escape through the burning city, and the audience with the king. Ships as one Adventure with its actors, scenes, roll tables, journals and setup macro.",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -39,5 +39,8 @@
       }
     }
   ],
-  "url": "https://github.com/optymystical/flowstate-edretnor"
+  "url": "https://github.com/optymystical/flowstate-edretnor",
+  "styles": [
+    "styles/edretnor.css"
+  ]
 }

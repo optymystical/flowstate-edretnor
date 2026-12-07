@@ -197,10 +197,10 @@
   ],
   "actors": [
     {
-      "_id": "8BAIIpFRnfRREPVE",
-      "name": "Fieldstone",
+      "_id": "EPE6Soh58lw2E6Ah",
+      "name": "Ironheart",
       "type": "npc",
-      "img": "modules/flowstate-edretnor/assets/tokens/projectile_fieldstone.png",
+      "img": "modules/flowstate-edretnor/assets/tokens/projectile_ironheart.png",
       "folder": "BdRrOkTz96bKTtiw",
       "sort": 100,
       "ownership": {
@@ -216,15 +216,18 @@
           }
         },
         "flowstate-edretnor": {
-          "key": "projectile-fieldstone",
-          "projectile": "fieldstone"
+          "key": "projectile-ironheart",
+          "projectile": "ironheart",
+          "r1hp": {
+            "per": 50
+          }
         }
       },
       "system": {
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 14,
+          "con": 59,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -251,9 +254,9 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Launch 1: a clay and stone disc.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>4</strong>, <strong>80</strong> health. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. One turn in the air unless noted.</p>\n<h3>Gimmick</h3>\n<p>None: it teaches the baseline.</p>",
+        "biography": "<p><em>Launch 1, the opener: a slow iron ball.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>4</strong>; health <strong>50 × (party − 1)</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Tanky and simple: the damage showcase (Cleave, Striker's Rend, Heave, Acid's Melt, Destruction's Corrode).</p>",
         "hp": {
-          "value": 80,
+          "value": 350,
           "lost": 4
         },
         "energy": {
@@ -262,7 +265,7 @@
       },
       "items": [],
       "prototypeToken": {
-        "name": "Fieldstone",
+        "name": "Ironheart",
         "actorLink": false,
         "disposition": -1,
         "displayName": 30,
@@ -276,7 +279,7 @@
         "width": 0.5,
         "height": 0.5,
         "texture": {
-          "src": "modules/flowstate-edretnor/assets/tokens/projectile_fieldstone.png",
+          "src": "modules/flowstate-edretnor/assets/tokens/projectile_ironheart.png",
           "scaleX": 1,
           "scaleY": 1
         },
@@ -302,12 +305,15 @@
           "npcWizard": true,
           "fixedDodge": {
             "on": true,
-            "value": 4
+            "value": 5
           }
         },
         "flowstate-edretnor": {
           "key": "projectile-hailshot",
-          "projectile": "hailshot"
+          "projectile": "hailshot",
+          "r1hp": {
+            "fixed": 12
+          }
         }
       },
       "system": {
@@ -341,7 +347,7 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Launch 2: one of 10 pebbles fired together.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>4</strong>, <strong>12</strong> health. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. One turn in the air unless noted.</p>\n<h3>Gimmick</h3>\n<p>All 10 must be destroyed. They fly within 20–30 ft of the contestant line, so Mental Area attacks, Magic Area spells and Blast weapons reach them. The panel places all 10.</p>",
+        "biography": "<p><em>Launch 2: two pebbles per party member, fired together.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>5</strong>; health <strong>12</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>All of them must be destroyed. One hit breaks a pebble, but there are more than single-target attacks can reach in a round: Area attacks, Blast weapons and Force tricks (knocking pebbles into each other) are the answer.</p>",
         "hp": {
           "value": 12,
           "lost": 0
@@ -377,102 +383,12 @@
       }
     },
     {
-      "_id": "EPE6Soh58lw2E6Ah",
-      "name": "Ironheart",
-      "type": "npc",
-      "img": "modules/flowstate-edretnor/assets/tokens/projectile_ironheart.png",
-      "folder": "BdRrOkTz96bKTtiw",
-      "sort": 300,
-      "ownership": {
-        "default": 0
-      },
-      "effects": [],
-      "flags": {
-        "flowstate": {
-          "npcWizard": true,
-          "fixedDodge": {
-            "on": true,
-            "value": 2
-          }
-        },
-        "flowstate-edretnor": {
-          "key": "projectile-ironheart",
-          "projectile": "ironheart"
-        }
-      },
-      "system": {
-        "stats": {
-          "str": 0,
-          "dex": 0,
-          "con": 34,
-          "pon": 0,
-          "snap": 0,
-          "will": 0,
-          "reach": 0,
-          "grasp": 0,
-          "build": 0
-        },
-        "skillPoints": 0,
-        "unspentStats": 0,
-        "statCarry": 0,
-        "creation": false,
-        "size": 2,
-        "trees": {},
-        "freeTrees": {},
-        "abc": {},
-        "details": {
-          "sapience": "0"
-        },
-        "senses": {
-          "sight": "primary",
-          "hearing": "primary",
-          "smell": "secondary"
-        },
-        "supernatural": false,
-        "magical": false,
-        "currency": {},
-        "biography": "<p><em>Launch 3: a slow iron ball.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>2</strong>, <strong>200</strong> health. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. One turn in the air unless noted.</p>\n<h3>Gimmick</h3>\n<p>The damage showcase: Cleave, Striker's Rend, Heave, Acid's Melt, Destruction's Corrode.</p>",
-        "hp": {
-          "value": 200,
-          "lost": 4
-        },
-        "energy": {
-          "value": 0
-        }
-      },
-      "items": [],
-      "prototypeToken": {
-        "name": "Ironheart",
-        "actorLink": false,
-        "disposition": -1,
-        "displayName": 30,
-        "displayBars": 30,
-        "bar1": {
-          "attribute": "hp"
-        },
-        "bar2": {
-          "attribute": "energy"
-        },
-        "width": 0.5,
-        "height": 0.5,
-        "texture": {
-          "src": "modules/flowstate-edretnor/assets/tokens/projectile_ironheart.png",
-          "scaleX": 1,
-          "scaleY": 1
-        },
-        "sight": {
-          "enabled": false
-        },
-        "flags": {}
-      }
-    },
-    {
       "_id": "BsytbCbwfc0YCQz2",
       "name": "Skyglass",
       "type": "npc",
       "img": "modules/flowstate-edretnor/assets/tokens/projectile_skyglass.png",
       "folder": "BdRrOkTz96bKTtiw",
-      "sort": 400,
+      "sort": 300,
       "ownership": {
         "default": 0
       },
@@ -487,14 +403,17 @@
         },
         "flowstate-edretnor": {
           "key": "projectile-skyglass",
-          "projectile": "skyglass"
+          "projectile": "skyglass",
+          "r1hp": {
+            "per": 10
+          }
         }
       },
       "system": {
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 9,
+          "con": 24,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -521,9 +440,9 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Launch 4: a glass bead no bigger than a thumbnail.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>12</strong>, <strong>25</strong> health. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. One turn in the air unless noted.</p>\n<h3>Gimmick</h3>\n<p>About two hits, and no crits are possible. Rewards Advantage, Chant rerolls, Exact (which damages on a miss) and attack volume.</p>",
+        "biography": "<p><em>Launch 3: a glass bead no bigger than a thumbnail.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>12</strong>; health <strong>10 × (party − 1)</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>No crits are possible. Rewards Advantage, rerolls, Exact (which damages on a miss) and attack volume.</p>",
         "hp": {
-          "value": 25,
+          "value": 70,
           "lost": 2
         },
         "energy": {
@@ -557,96 +476,6 @@
       }
     },
     {
-      "_id": "RtdwVBmSGdDS3qz8",
-      "name": "Wardwing",
-      "type": "npc",
-      "img": "modules/flowstate-edretnor/assets/tokens/projectile_wardwing.png",
-      "folder": "BdRrOkTz96bKTtiw",
-      "sort": 500,
-      "ownership": {
-        "default": 0
-      },
-      "effects": [],
-      "flags": {
-        "flowstate": {
-          "npcWizard": true,
-          "fixedDodge": {
-            "on": true,
-            "value": 5
-          }
-        },
-        "flowstate-edretnor": {
-          "key": "projectile-wardwing",
-          "projectile": "wardwing"
-        }
-      },
-      "system": {
-        "stats": {
-          "str": 0,
-          "dex": 0,
-          "con": 9,
-          "pon": 0,
-          "snap": 0,
-          "will": 0,
-          "reach": 0,
-          "grasp": 0,
-          "build": 0
-        },
-        "skillPoints": 0,
-        "unspentStats": 0,
-        "statCarry": 0,
-        "creation": false,
-        "size": 1,
-        "trees": {},
-        "freeTrees": {},
-        "abc": {},
-        "details": {
-          "sapience": "0"
-        },
-        "senses": {
-          "sight": "primary",
-          "hearing": "primary",
-          "smell": "secondary"
-        },
-        "supernatural": false,
-        "magical": false,
-        "currency": {},
-        "biography": "<p><em>Launch 5: a small summoned flier (living, and a Spell).</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>5</strong>, <strong>25</strong> health. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. One turn in the air unless noted.</p>\n<h3>Gimmick</h3>\n<ul><li><strong>Flit</strong> (reaction): cancels the first hit each turn. <strong>Ward 15</strong>: soaks the next 15 damage that turn. Both reset each turn and are automatic (the module adjusts its HP and whispers you). Bait it with cheap or extra attacks (Fast, Solitary), stack reactions into one turn, Pierce.</li><li>It counts as <strong>living</strong> for this round (Death's Wither, Slashing's +4), and as a <strong>Spell</strong>: dispelling it works (Arcanomancy, Light's Dispersion).</li></ul>",
-        "hp": {
-          "value": 25,
-          "lost": 2
-        },
-        "energy": {
-          "value": 0
-        }
-      },
-      "items": [],
-      "prototypeToken": {
-        "name": "Wardwing",
-        "actorLink": true,
-        "disposition": -1,
-        "displayName": 30,
-        "displayBars": 30,
-        "bar1": {
-          "attribute": "hp"
-        },
-        "bar2": {
-          "attribute": "energy"
-        },
-        "width": 0.5,
-        "height": 0.5,
-        "texture": {
-          "src": "modules/flowstate-edretnor/assets/tokens/projectile_wardwing.png",
-          "scaleX": 1,
-          "scaleY": 1
-        },
-        "sight": {
-          "enabled": false
-        },
-        "flags": {}
-      }
-    },
-    {
       "_id": "kCfVyyYWAYkWGRMl",
       "name": "Snapshot",
       "type": "npc",
@@ -662,19 +491,22 @@
           "npcWizard": true,
           "fixedDodge": {
             "on": true,
-            "value": 6
+            "value": 9
           }
         },
         "flowstate-edretnor": {
           "key": "projectile-snapshot",
-          "projectile": "snapshot"
+          "projectile": "snapshot",
+          "r1hp": {
+            "member": 8
+          }
         }
       },
       "system": {
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 6,
+          "con": 11,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -701,10 +533,10 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Launch 6: launched mid-round.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>6</strong>, <strong>35</strong> health. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. One turn in the air unless noted.</p>\n<h3>Gimmick</h3>\n<p>Only reactions can hit it (React, Burst, Shield Toss with RP, Lie in Wait). Launch it mid-turn: it's gone when that turn ends, and damage from the character whose turn it is doesn't count (automatic).</p>",
+        "biography": "<p><em>Launch 6: launched mid-round.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>9</strong>; health <strong>8 × party size</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Only reactions can hit it (React, Burst, Shield Toss with RP, Lie in Wait, Mark). Launch it mid-turn: it's gone when that turn ends, and damage from the character whose turn it is doesn't count (automatic).</p>",
         "hp": {
-          "value": 35,
-          "lost": 1
+          "value": 64,
+          "lost": 2
         },
         "energy": {
           "value": 0
@@ -737,276 +569,6 @@
       }
     },
     {
-      "_id": "4Er1i5yb7Yzoa2yM",
-      "name": "Veiled Wisp",
-      "type": "npc",
-      "img": "modules/flowstate-edretnor/assets/tokens/projectile_veiledwisp.png",
-      "folder": "BdRrOkTz96bKTtiw",
-      "sort": 700,
-      "ownership": {
-        "default": 0
-      },
-      "effects": [],
-      "flags": {
-        "flowstate": {
-          "npcWizard": true,
-          "fixedDodge": {
-            "on": true,
-            "value": 6
-          }
-        },
-        "flowstate-edretnor": {
-          "key": "projectile-veiledwisp",
-          "projectile": "veiledwisp"
-        }
-      },
-      "system": {
-        "stats": {
-          "str": 0,
-          "dex": 0,
-          "con": 20,
-          "pon": 0,
-          "snap": 0,
-          "will": 0,
-          "reach": 0,
-          "grasp": 0,
-          "build": 0
-        },
-        "skillPoints": 0,
-        "unspentStats": 0,
-        "statCarry": 0,
-        "creation": false,
-        "size": 1,
-        "trees": {},
-        "freeTrees": {},
-        "abc": {},
-        "details": {
-          "sapience": "0"
-        },
-        "senses": {
-          "sight": "primary",
-          "hearing": "primary",
-          "smell": "secondary"
-        },
-        "supernatural": false,
-        "magical": false,
-        "currency": {},
-        "biography": "<p><em>Launch 7: hidden by an illusion, humming.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>6</strong>, <strong>60</strong> health. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. One turn in the air unless noted.</p>\n<h3>Gimmick</h3>\n<p>Place it hidden. A Spot (Moderate 10) finds it; once spotted, Hearing gives its location (reveal the token for that player). Unspotted attackers have Disadvantage, or Area-attack a guessed point. The veil is a Spell (Arcanomancy, Light's Dispersion).</p>",
-        "hp": {
-          "value": 60,
-          "lost": 0
-        },
-        "energy": {
-          "value": 0
-        }
-      },
-      "items": [],
-      "prototypeToken": {
-        "name": "Veiled Wisp",
-        "actorLink": false,
-        "disposition": -1,
-        "displayName": 30,
-        "displayBars": 30,
-        "bar1": {
-          "attribute": "hp"
-        },
-        "bar2": {
-          "attribute": "energy"
-        },
-        "width": 0.5,
-        "height": 0.5,
-        "texture": {
-          "src": "modules/flowstate-edretnor/assets/tokens/projectile_veiledwisp.png",
-          "scaleX": 1,
-          "scaleY": 1
-        },
-        "sight": {
-          "enabled": false
-        },
-        "flags": {}
-      }
-    },
-    {
-      "_id": "nKPX2MsFBeQoZKRf",
-      "name": "Festival Lantern",
-      "type": "npc",
-      "img": "modules/flowstate-edretnor/assets/tokens/projectile_lantern.png",
-      "folder": "BdRrOkTz96bKTtiw",
-      "sort": 800,
-      "ownership": {
-        "default": 0
-      },
-      "effects": [],
-      "flags": {
-        "flowstate": {
-          "npcWizard": true,
-          "fixedDodge": {
-            "on": true,
-            "value": 2
-          }
-        },
-        "flowstate-edretnor": {
-          "key": "projectile-lantern",
-          "projectile": "lantern"
-        }
-      },
-      "system": {
-        "stats": {
-          "str": 0,
-          "dex": 0,
-          "con": 8,
-          "pon": 0,
-          "snap": 0,
-          "will": 0,
-          "reach": 0,
-          "grasp": 0,
-          "build": 0
-        },
-        "skillPoints": 0,
-        "unspentStats": 0,
-        "statCarry": 0,
-        "creation": false,
-        "size": 2,
-        "trees": {},
-        "freeTrees": {},
-        "abc": {},
-        "details": {
-          "sapience": "0"
-        },
-        "senses": {
-          "sight": "primary",
-          "hearing": "primary",
-          "smell": "secondary"
-        },
-        "supernatural": false,
-        "magical": false,
-        "currency": {},
-        "biography": "<p><em>Launch 8: protect it.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>2</strong>, <strong>45</strong> health. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. One turn in the air unless noted.</p>\n<h3>Gimmick</h3>\n<p>It drifts for 2 rounds while the breakers fire <strong>6 shots</strong> at it (the panel places them). Each shot deals 3d10 to the lantern if it isn't stopped; roll it by hand. Protect it with Shield, Accretion, Block, Redirect, Dampen, Mend, or catch it (~135 Force). Its fixed dodge of 2 is for allies targeting it. Success is the lantern surviving.</p>",
-        "hp": {
-          "value": 45,
-          "lost": 3
-        },
-        "energy": {
-          "value": 0
-        }
-      },
-      "items": [],
-      "prototypeToken": {
-        "name": "Festival Lantern",
-        "actorLink": false,
-        "disposition": 1,
-        "displayName": 30,
-        "displayBars": 30,
-        "bar1": {
-          "attribute": "hp"
-        },
-        "bar2": {
-          "attribute": "energy"
-        },
-        "width": 0.5,
-        "height": 0.5,
-        "texture": {
-          "src": "modules/flowstate-edretnor/assets/tokens/projectile_lantern.png",
-          "scaleX": 1,
-          "scaleY": 1
-        },
-        "sight": {
-          "enabled": false
-        },
-        "flags": {}
-      }
-    },
-    {
-      "_id": "sRlIKAdgl8XLq39k",
-      "name": "Breaker shot",
-      "type": "npc",
-      "img": "modules/flowstate-edretnor/assets/tokens/projectile_breakershot.png",
-      "folder": "BdRrOkTz96bKTtiw",
-      "sort": 850,
-      "ownership": {
-        "default": 0
-      },
-      "effects": [],
-      "flags": {
-        "flowstate": {
-          "npcWizard": true,
-          "fixedDodge": {
-            "on": true,
-            "value": 6
-          }
-        },
-        "flowstate-edretnor": {
-          "key": "projectile-breakershot",
-          "projectile": "breakershot"
-        }
-      },
-      "system": {
-        "stats": {
-          "str": 0,
-          "dex": 0,
-          "con": 2,
-          "pon": 0,
-          "snap": 0,
-          "will": 0,
-          "reach": 0,
-          "grasp": 0,
-          "build": 0
-        },
-        "skillPoints": 0,
-        "unspentStats": 0,
-        "statCarry": 0,
-        "creation": false,
-        "size": 1,
-        "trees": {},
-        "freeTrees": {},
-        "abc": {},
-        "details": {
-          "sapience": "0"
-        },
-        "senses": {
-          "sight": "primary",
-          "hearing": "primary",
-          "smell": "secondary"
-        },
-        "supernatural": false,
-        "magical": false,
-        "currency": {},
-        "biography": "<p><em>Launch 8: one of the 6 shots fired at the Festival Lantern.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>6</strong>, <strong>5</strong> health. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. One turn in the air unless noted.</p>\n<h3>Gimmick</h3>\n<p>Shoot it down with a reaction before it lands. If it isn't stopped, it deals 3d10 to the lantern (roll by hand).</p>",
-        "hp": {
-          "value": 5,
-          "lost": 1
-        },
-        "energy": {
-          "value": 0
-        }
-      },
-      "items": [],
-      "prototypeToken": {
-        "name": "Breaker shot",
-        "actorLink": false,
-        "disposition": -1,
-        "displayName": 30,
-        "displayBars": 30,
-        "bar1": {
-          "attribute": "hp"
-        },
-        "bar2": {
-          "attribute": "energy"
-        },
-        "width": 0.5,
-        "height": 0.5,
-        "texture": {
-          "src": "modules/flowstate-edretnor/assets/tokens/projectile_breakershot.png",
-          "scaleX": 1,
-          "scaleY": 1
-        },
-        "sight": {
-          "enabled": false
-        },
-        "flags": {}
-      }
-    },
-    {
       "_id": "1F7HLF6rhUaPnHHh",
       "name": "Geode (core)",
       "type": "npc",
@@ -1022,19 +584,22 @@
           "npcWizard": true,
           "fixedDodge": {
             "on": true,
-            "value": 6
+            "value": 8
           }
         },
         "flowstate-edretnor": {
           "key": "projectile-geode",
-          "projectile": "geode"
+          "projectile": "geode",
+          "r1hp": {
+            "per": 20
+          }
         }
       },
       "system": {
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 7,
+          "con": 24,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -1061,10 +626,10 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Launch 9: a stone core inside a steel shell.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>6</strong>, <strong>40</strong> health. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. One turn in the air unless noted.</p>\n<h3>Gimmick</h3>\n<p>Only the core counts: its 40 health is this token. The <strong>shell</strong> has 100 health and a Limit of 20 against Physical and 7 against anything else: each hit, it soaks up to its Limit until it breaks, and the rest reaches the core (automatic; Pierce isn't counted, so adjust by hand). Non-Physical damage, Pierce or Bash punching through beats breaking the shell first.</p>",
+        "biography": "<p><em>Launch 9: a stone core inside a steel shell.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>8</strong>; health <strong>20 × (party − 1)</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Only the core counts. The <strong>shell</strong> has 25 × (party − 1) health and a Limit of 20 against Physical and 7 against anything else: each hit, it soaks up to its Limit until it breaks, and the rest reaches the core (automatic; Pierce isn't counted, so adjust by hand). Non-Physical damage, Pierce or Bash beats breaking the shell first.</p>",
         "hp": {
-          "value": 40,
-          "lost": 2
+          "value": 140,
+          "lost": 4
         },
         "energy": {
           "value": 0
@@ -1112,19 +677,22 @@
           "npcWizard": true,
           "fixedDodge": {
             "on": true,
-            "value": 3
+            "value": 6
           }
         },
         "flowstate-edretnor": {
           "key": "projectile-heartstone",
-          "projectile": "heartstone"
+          "projectile": "heartstone",
+          "r1hp": {
+            "per": 75
+          }
         }
       },
       "system": {
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 39,
+          "con": 59,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -1151,10 +719,10 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Launch 10: stays up 3 turns.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>3</strong>, <strong>350</strong> health. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. One turn in the air unless noted.</p>\n<h3>Gimmick</h3>\n<p>Each turn a rune shows which damage category works (Physical, Elemental or Magical); a Spot (DC 10) reads it. Matching hits deal full damage; others are doubly Weakened (×0.25). Both the rune and the ×0.25 are automatic: the rune rerolls each turn and is whispered to you. Physical damage is Physical; heat, cold, acid and radiation are Elemental; arcane, supernatural and any spell are Magical. 350 health is the baseline; 375 for a stronger table.</p>",
+        "biography": "<p><em>Launch 10: stays up 3 rounds.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>6</strong>; health <strong>75 × (party − 1)</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Each turn a rune shows which damage category works (Physical, Elemental or Magical); a Spot (DC 10) reads it. Matching hits deal full damage; others are doubly Weakened (×0.25). Both are automatic: the rune rerolls each turn and is whispered to you. Physical is Physical; heat, cold, acid and radiation are Elemental; arcane, supernatural and any spell are Magical. How many rounds it took breaks a tie at the cut.</p>",
         "hp": {
-          "value": 350,
-          "lost": 1
+          "value": 525,
+          "lost": 6
         },
         "energy": {
           "value": 0
@@ -1177,6 +745,936 @@
         "height": 1,
         "texture": {
           "src": "modules/flowstate-edretnor/assets/tokens/projectile_heartstone.png",
+          "scaleX": 1,
+          "scaleY": 1
+        },
+        "sight": {
+          "enabled": false
+        },
+        "flags": {}
+      }
+    },
+    {
+      "_id": "RtdwVBmSGdDS3qz8",
+      "name": "Wardwing",
+      "type": "npc",
+      "img": "modules/flowstate-edretnor/assets/tokens/projectile_wardwing.png",
+      "folder": "BdRrOkTz96bKTtiw",
+      "sort": 400,
+      "ownership": {
+        "default": 0
+      },
+      "effects": [],
+      "flags": {
+        "flowstate": {
+          "npcWizard": true,
+          "fixedDodge": {
+            "on": true,
+            "value": 8
+          }
+        },
+        "flowstate-edretnor": {
+          "key": "projectile-wardwing",
+          "projectile": "wardwing",
+          "r1hp": {
+            "per": 5
+          }
+        }
+      },
+      "system": {
+        "stats": {
+          "str": 0,
+          "dex": 0,
+          "con": 12,
+          "pon": 0,
+          "snap": 0,
+          "will": 0,
+          "reach": 0,
+          "grasp": 0,
+          "build": 0
+        },
+        "skillPoints": 0,
+        "unspentStats": 0,
+        "statCarry": 0,
+        "creation": false,
+        "size": 1,
+        "trees": {},
+        "freeTrees": {},
+        "abc": {},
+        "details": {
+          "sapience": "0"
+        },
+        "senses": {
+          "sight": "primary",
+          "hearing": "primary",
+          "smell": "secondary"
+        },
+        "supernatural": false,
+        "magical": false,
+        "currency": {},
+        "biography": "<p><em>Combat pool: a small summoned flier (living, and a Spell).</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>8</strong>; health <strong>5 × (party − 1)</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<ul><li><strong>Flit</strong> (reaction): cancels the first hit each turn. <strong>Ward 15</strong>: soaks the next 15 damage that turn. Both reset each turn and are automatic. Bait it with cheap or extra attacks (Fast, Solitary), stack reactions into one turn, Pierce.</li><li>It counts as <strong>living</strong> for this round (Death's Wither, Slashing's +4), and as a <strong>Spell</strong>: dispelling it works (Arcanomancy, Light's Dispersion).</li></ul>",
+        "hp": {
+          "value": 35,
+          "lost": 1
+        },
+        "energy": {
+          "value": 0
+        }
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Wardwing",
+        "actorLink": true,
+        "disposition": -1,
+        "displayName": 30,
+        "displayBars": 30,
+        "bar1": {
+          "attribute": "hp"
+        },
+        "bar2": {
+          "attribute": "energy"
+        },
+        "width": 0.5,
+        "height": 0.5,
+        "texture": {
+          "src": "modules/flowstate-edretnor/assets/tokens/projectile_wardwing.png",
+          "scaleX": 1,
+          "scaleY": 1
+        },
+        "sight": {
+          "enabled": false
+        },
+        "flags": {}
+      }
+    },
+    {
+      "_id": "4Er1i5yb7Yzoa2yM",
+      "name": "Veiled Wisp",
+      "type": "npc",
+      "img": "modules/flowstate-edretnor/assets/tokens/projectile_veiledwisp.png",
+      "folder": "BdRrOkTz96bKTtiw",
+      "sort": 450,
+      "ownership": {
+        "default": 0
+      },
+      "effects": [],
+      "flags": {
+        "flowstate": {
+          "npcWizard": true,
+          "fixedDodge": {
+            "on": true,
+            "value": 8
+          }
+        },
+        "flowstate-edretnor": {
+          "key": "projectile-veiledwisp",
+          "projectile": "veiledwisp",
+          "r1hp": {
+            "per": 15
+          }
+        }
+      },
+      "system": {
+        "stats": {
+          "str": 0,
+          "dex": 0,
+          "con": 35,
+          "pon": 0,
+          "snap": 0,
+          "will": 0,
+          "reach": 0,
+          "grasp": 0,
+          "build": 0
+        },
+        "skillPoints": 0,
+        "unspentStats": 0,
+        "statCarry": 0,
+        "creation": false,
+        "size": 1,
+        "trees": {},
+        "freeTrees": {},
+        "abc": {},
+        "details": {
+          "sapience": "0"
+        },
+        "senses": {
+          "sight": "primary",
+          "hearing": "primary",
+          "smell": "secondary"
+        },
+        "supernatural": false,
+        "magical": false,
+        "currency": {},
+        "biography": "<p><em>Combat pool: hidden by an illusion, humming.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>8</strong>; health <strong>15 × (party − 1)</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Placed hidden. A Spot (Moderate 10) finds it; once spotted, Hearing gives its location (Reveal it). Unspotted attackers have Disadvantage, or Area-attack a guessed point. The veil is a Spell (Arcanomancy, Light's Dispersion).</p>",
+        "hp": {
+          "value": 105,
+          "lost": 0
+        },
+        "energy": {
+          "value": 0
+        }
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Veiled Wisp",
+        "actorLink": false,
+        "disposition": -1,
+        "displayName": 30,
+        "displayBars": 30,
+        "bar1": {
+          "attribute": "hp"
+        },
+        "bar2": {
+          "attribute": "energy"
+        },
+        "width": 0.5,
+        "height": 0.5,
+        "texture": {
+          "src": "modules/flowstate-edretnor/assets/tokens/projectile_veiledwisp.png",
+          "scaleX": 1,
+          "scaleY": 1
+        },
+        "sight": {
+          "enabled": false
+        },
+        "flags": {}
+      }
+    },
+    {
+      "_id": "8TqZjyaZGAXJxGSg",
+      "name": "Splitter",
+      "type": "npc",
+      "img": "modules/flowstate-edretnor/assets/tokens/projectile_splitter.png",
+      "folder": "BdRrOkTz96bKTtiw",
+      "sort": 470,
+      "ownership": {
+        "default": 0
+      },
+      "effects": [],
+      "flags": {
+        "flowstate": {
+          "npcWizard": true,
+          "fixedDodge": {
+            "on": true,
+            "value": 6
+          }
+        },
+        "flowstate-edretnor": {
+          "key": "projectile-splitter",
+          "projectile": "splitter",
+          "r1hp": {
+            "per": 15
+          }
+        }
+      },
+      "system": {
+        "stats": {
+          "str": 0,
+          "dex": 0,
+          "con": 18,
+          "pon": 0,
+          "snap": 0,
+          "will": 0,
+          "reach": 0,
+          "grasp": 0,
+          "build": 0
+        },
+        "skillPoints": 0,
+        "unspentStats": 0,
+        "statCarry": 0,
+        "creation": false,
+        "size": 2,
+        "trees": {},
+        "freeTrees": {},
+        "abc": {},
+        "details": {
+          "sapience": "0"
+        },
+        "senses": {
+          "sight": "primary",
+          "hearing": "primary",
+          "smell": "secondary"
+        },
+        "supernatural": false,
+        "magical": false,
+        "currency": {},
+        "biography": "<p><em>Combat pool: a scored clay disc built to shatter.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>6</strong>; health <strong>15 × (party − 1)</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>The first hit doesn't hurt it: it splits into three shards (5 × (party − 1) health each), and all three must break. Automatic: the panel swaps the disc for its shards.</p>",
+        "hp": {
+          "value": 105,
+          "lost": 3
+        },
+        "energy": {
+          "value": 0
+        }
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Splitter",
+        "actorLink": true,
+        "disposition": -1,
+        "displayName": 30,
+        "displayBars": 30,
+        "bar1": {
+          "attribute": "hp"
+        },
+        "bar2": {
+          "attribute": "energy"
+        },
+        "width": 0.5,
+        "height": 0.5,
+        "texture": {
+          "src": "modules/flowstate-edretnor/assets/tokens/projectile_splitter.png",
+          "scaleX": 1,
+          "scaleY": 1
+        },
+        "sight": {
+          "enabled": false
+        },
+        "flags": {}
+      }
+    },
+    {
+      "_id": "yJfCpJCNmgZijXAC",
+      "name": "Splitter shard",
+      "type": "npc",
+      "img": "modules/flowstate-edretnor/assets/tokens/projectile_splittershard.png",
+      "folder": "BdRrOkTz96bKTtiw",
+      "sort": 480,
+      "ownership": {
+        "default": 0
+      },
+      "effects": [],
+      "flags": {
+        "flowstate": {
+          "npcWizard": true,
+          "fixedDodge": {
+            "on": true,
+            "value": 6
+          }
+        },
+        "flowstate-edretnor": {
+          "key": "projectile-splittershard",
+          "projectile": "splittershard",
+          "r1hp": {
+            "per": 5
+          }
+        }
+      },
+      "system": {
+        "stats": {
+          "str": 0,
+          "dex": 0,
+          "con": 12,
+          "pon": 0,
+          "snap": 0,
+          "will": 0,
+          "reach": 0,
+          "grasp": 0,
+          "build": 0
+        },
+        "skillPoints": 0,
+        "unspentStats": 0,
+        "statCarry": 0,
+        "creation": false,
+        "size": 1,
+        "trees": {},
+        "freeTrees": {},
+        "abc": {},
+        "details": {
+          "sapience": "0"
+        },
+        "senses": {
+          "sight": "primary",
+          "hearing": "primary",
+          "smell": "secondary"
+        },
+        "supernatural": false,
+        "magical": false,
+        "currency": {},
+        "biography": "<p><em>One of the Splitter's three shards.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>6</strong>; health <strong>5 × (party − 1)</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>All three must break.</p>",
+        "hp": {
+          "value": 35,
+          "lost": 1
+        },
+        "energy": {
+          "value": 0
+        }
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Splitter shard",
+        "actorLink": false,
+        "disposition": -1,
+        "displayName": 30,
+        "displayBars": 30,
+        "bar1": {
+          "attribute": "hp"
+        },
+        "bar2": {
+          "attribute": "energy"
+        },
+        "width": 0.5,
+        "height": 0.5,
+        "texture": {
+          "src": "modules/flowstate-edretnor/assets/tokens/projectile_splittershard.png",
+          "scaleX": 1,
+          "scaleY": 1
+        },
+        "sight": {
+          "enabled": false
+        },
+        "flags": {}
+      }
+    },
+    {
+      "_id": "bGPKURFV48KaIHdx",
+      "name": "Gale Kite",
+      "type": "npc",
+      "img": "modules/flowstate-edretnor/assets/tokens/projectile_galekite.png",
+      "folder": "BdRrOkTz96bKTtiw",
+      "sort": 490,
+      "ownership": {
+        "default": 0
+      },
+      "effects": [],
+      "flags": {
+        "flowstate": {
+          "npcWizard": true,
+          "fixedDodge": {
+            "on": true,
+            "value": 10
+          }
+        },
+        "flowstate-edretnor": {
+          "key": "projectile-galekite",
+          "projectile": "galekite",
+          "r1hp": {
+            "per": 10
+          }
+        }
+      },
+      "system": {
+        "stats": {
+          "str": 0,
+          "dex": 0,
+          "con": 24,
+          "pon": 0,
+          "snap": 0,
+          "will": 0,
+          "reach": 0,
+          "grasp": 0,
+          "build": 0
+        },
+        "skillPoints": 0,
+        "unspentStats": 0,
+        "statCarry": 0,
+        "creation": false,
+        "size": 1,
+        "trees": {},
+        "freeTrees": {},
+        "abc": {},
+        "details": {
+          "sapience": "0"
+        },
+        "senses": {
+          "sight": "primary",
+          "hearing": "primary",
+          "smell": "secondary"
+        },
+        "supernatural": false,
+        "magical": false,
+        "currency": {},
+        "biography": "<p><em>Combat pool: a wind-driven kite that darts across the field.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>10</strong>; health <strong>10 × (party − 1)</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>It flies twice as fast as anything else and weaves as it goes, so it's across the field in half a round: Mark, reactions and whoever acts first matter. No crits on a d15 below 20.</p>",
+        "hp": {
+          "value": 70,
+          "lost": 2
+        },
+        "energy": {
+          "value": 0
+        }
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Gale Kite",
+        "actorLink": false,
+        "disposition": -1,
+        "displayName": 30,
+        "displayBars": 30,
+        "bar1": {
+          "attribute": "hp"
+        },
+        "bar2": {
+          "attribute": "energy"
+        },
+        "width": 0.5,
+        "height": 0.5,
+        "texture": {
+          "src": "modules/flowstate-edretnor/assets/tokens/projectile_galekite.png",
+          "scaleX": 1,
+          "scaleY": 1
+        },
+        "sight": {
+          "enabled": false
+        },
+        "flags": {}
+      }
+    },
+    {
+      "_id": "xz82btDCEY61QB9X",
+      "name": "Twin Flight disc",
+      "type": "npc",
+      "img": "modules/flowstate-edretnor/assets/tokens/projectile_twinflight.png",
+      "folder": "BdRrOkTz96bKTtiw",
+      "sort": 500,
+      "ownership": {
+        "default": 0
+      },
+      "effects": [],
+      "flags": {
+        "flowstate": {
+          "npcWizard": true,
+          "fixedDodge": {
+            "on": true,
+            "value": 7
+          }
+        },
+        "flowstate-edretnor": {
+          "key": "projectile-twinflight",
+          "projectile": "twinflight",
+          "r1hp": {
+            "per": 15
+          }
+        }
+      },
+      "system": {
+        "stats": {
+          "str": 0,
+          "dex": 0,
+          "con": 35,
+          "pon": 0,
+          "snap": 0,
+          "will": 0,
+          "reach": 0,
+          "grasp": 0,
+          "build": 0
+        },
+        "skillPoints": 0,
+        "unspentStats": 0,
+        "statCarry": 0,
+        "creation": false,
+        "size": 1,
+        "trees": {},
+        "freeTrees": {},
+        "abc": {},
+        "details": {
+          "sapience": "0"
+        },
+        "senses": {
+          "sight": "primary",
+          "hearing": "primary",
+          "smell": "secondary"
+        },
+        "supernatural": false,
+        "magical": false,
+        "currency": {},
+        "biography": "<p><em>Support pool: one of two discs fired together.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>7</strong>; health <strong>15 × (party − 1)</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Both discs must break in the <strong>same round</strong>. If one breaks and the other is still up when the round ends, the launch is missed. Haste, buffs and Advantage pay off; so does holding damage until both can be finished.</p>",
+        "hp": {
+          "value": 105,
+          "lost": 0
+        },
+        "energy": {
+          "value": 0
+        }
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Twin Flight disc",
+        "actorLink": false,
+        "disposition": -1,
+        "displayName": 30,
+        "displayBars": 30,
+        "bar1": {
+          "attribute": "hp"
+        },
+        "bar2": {
+          "attribute": "energy"
+        },
+        "width": 0.5,
+        "height": 0.5,
+        "texture": {
+          "src": "modules/flowstate-edretnor/assets/tokens/projectile_twinflight.png",
+          "scaleX": 1,
+          "scaleY": 1
+        },
+        "sight": {
+          "enabled": false
+        },
+        "flags": {}
+      }
+    },
+    {
+      "_id": "nKPX2MsFBeQoZKRf",
+      "name": "Festival Lantern",
+      "type": "npc",
+      "img": "modules/flowstate-edretnor/assets/tokens/projectile_lantern.png",
+      "folder": "BdRrOkTz96bKTtiw",
+      "sort": 800,
+      "ownership": {
+        "default": 0
+      },
+      "effects": [],
+      "flags": {
+        "flowstate": {
+          "npcWizard": true,
+          "fixedDodge": {
+            "on": true,
+            "value": 2
+          }
+        },
+        "flowstate-edretnor": {
+          "key": "projectile-lantern",
+          "projectile": "lantern",
+          "r1hp": {
+            "member": 15
+          }
+        }
+      },
+      "system": {
+        "stats": {
+          "str": 0,
+          "dex": 0,
+          "con": 20,
+          "pon": 0,
+          "snap": 0,
+          "will": 0,
+          "reach": 0,
+          "grasp": 0,
+          "build": 0
+        },
+        "skillPoints": 0,
+        "unspentStats": 0,
+        "statCarry": 0,
+        "creation": false,
+        "size": 2,
+        "trees": {},
+        "freeTrees": {},
+        "abc": {},
+        "details": {
+          "sapience": "0"
+        },
+        "senses": {
+          "sight": "primary",
+          "hearing": "primary",
+          "smell": "secondary"
+        },
+        "supernatural": false,
+        "magical": false,
+        "currency": {},
+        "biography": "<p><em>Support pool: protect it.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>2</strong>; health <strong>15 × party size</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>It drifts for 2 rounds while the breakers fire a volley at it each round (party size + 3 shots; the panel places them). Each shot that isn't stopped deals 3d10 to the lantern. Shooting shots down works (value 12, 5 health) but can't stop them all: Wards, Shields, Block, Redirect, Dampen, Mend or catching it (~135 Force) are the reliable answer. Its fixed dodge of 2 is for allies targeting it. Success is the lantern surviving.</p>",
+        "hp": {
+          "value": 120,
+          "lost": 0
+        },
+        "energy": {
+          "value": 0
+        }
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Festival Lantern",
+        "actorLink": false,
+        "disposition": 1,
+        "displayName": 30,
+        "displayBars": 30,
+        "bar1": {
+          "attribute": "hp"
+        },
+        "bar2": {
+          "attribute": "energy"
+        },
+        "width": 0.5,
+        "height": 0.5,
+        "texture": {
+          "src": "modules/flowstate-edretnor/assets/tokens/projectile_lantern.png",
+          "scaleX": 1,
+          "scaleY": 1
+        },
+        "sight": {
+          "enabled": false
+        },
+        "flags": {}
+      }
+    },
+    {
+      "_id": "sRlIKAdgl8XLq39k",
+      "name": "Breaker shot",
+      "type": "npc",
+      "img": "modules/flowstate-edretnor/assets/tokens/projectile_breakershot.png",
+      "folder": "BdRrOkTz96bKTtiw",
+      "sort": 850,
+      "ownership": {
+        "default": 0
+      },
+      "effects": [],
+      "flags": {
+        "flowstate": {
+          "npcWizard": true,
+          "fixedDodge": {
+            "on": true,
+            "value": 12
+          }
+        },
+        "flowstate-edretnor": {
+          "key": "projectile-breakershot",
+          "projectile": "breakershot",
+          "r1hp": {
+            "fixed": 5
+          }
+        }
+      },
+      "system": {
+        "stats": {
+          "str": 0,
+          "dex": 0,
+          "con": 2,
+          "pon": 0,
+          "snap": 0,
+          "will": 0,
+          "reach": 0,
+          "grasp": 0,
+          "build": 0
+        },
+        "skillPoints": 0,
+        "unspentStats": 0,
+        "statCarry": 0,
+        "creation": false,
+        "size": 1,
+        "trees": {},
+        "freeTrees": {},
+        "abc": {},
+        "details": {
+          "sapience": "0"
+        },
+        "senses": {
+          "sight": "primary",
+          "hearing": "primary",
+          "smell": "secondary"
+        },
+        "supernatural": false,
+        "magical": false,
+        "currency": {},
+        "biography": "<p><em>A breaker's shot at the Festival Lantern.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>12</strong>; health <strong>5</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Shoot it down before it lands (no crits possible). If it isn't stopped, it deals 3d10 to the lantern.</p>",
+        "hp": {
+          "value": 5,
+          "lost": 1
+        },
+        "energy": {
+          "value": 0
+        }
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Breaker shot",
+        "actorLink": false,
+        "disposition": -1,
+        "displayName": 30,
+        "displayBars": 30,
+        "bar1": {
+          "attribute": "hp"
+        },
+        "bar2": {
+          "attribute": "energy"
+        },
+        "width": 0.5,
+        "height": 0.5,
+        "texture": {
+          "src": "modules/flowstate-edretnor/assets/tokens/projectile_breakershot.png",
+          "scaleX": 1,
+          "scaleY": 1
+        },
+        "sight": {
+          "enabled": false
+        },
+        "flags": {}
+      }
+    },
+    {
+      "_id": "1dJEeAAMx84h2Mes",
+      "name": "Smoke Gourd",
+      "type": "npc",
+      "img": "modules/flowstate-edretnor/assets/tokens/projectile_smokegourd.png",
+      "folder": "BdRrOkTz96bKTtiw",
+      "sort": 520,
+      "ownership": {
+        "default": 0
+      },
+      "effects": [],
+      "flags": {
+        "flowstate": {
+          "npcWizard": true,
+          "fixedDodge": {
+            "on": true,
+            "value": 8
+          }
+        },
+        "flowstate-edretnor": {
+          "key": "projectile-smokegourd",
+          "projectile": "smokegourd",
+          "r1hp": {
+            "per": 15
+          }
+        }
+      },
+      "system": {
+        "stats": {
+          "str": 0,
+          "dex": 0,
+          "con": 35,
+          "pon": 0,
+          "snap": 0,
+          "will": 0,
+          "reach": 0,
+          "grasp": 0,
+          "build": 0
+        },
+        "skillPoints": 0,
+        "unspentStats": 0,
+        "statCarry": 0,
+        "creation": false,
+        "size": 1,
+        "trees": {},
+        "freeTrees": {},
+        "abc": {},
+        "details": {
+          "sapience": "0"
+        },
+        "senses": {
+          "sight": "primary",
+          "hearing": "primary",
+          "smell": "secondary"
+        },
+        "supernatural": false,
+        "magical": false,
+        "currency": {},
+        "biography": "<p><em>Support pool: a gourd trailing thick smoke.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>8</strong>; health <strong>15 × (party − 1)</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>It flies hidden in its own smoke: attacks on it are at Disadvantage until someone clears or sees through the smoke (wind or Force, a Light Wonder, a Spot (Hard 15) to pick it out, any Area attack through the cloud). Clear the smoke on the panel and the gourd is revealed.</p>",
+        "hp": {
+          "value": 105,
+          "lost": 0
+        },
+        "energy": {
+          "value": 0
+        }
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Smoke Gourd",
+        "actorLink": false,
+        "disposition": -1,
+        "displayName": 30,
+        "displayBars": 30,
+        "bar1": {
+          "attribute": "hp"
+        },
+        "bar2": {
+          "attribute": "energy"
+        },
+        "width": 0.5,
+        "height": 0.5,
+        "texture": {
+          "src": "modules/flowstate-edretnor/assets/tokens/projectile_smokegourd.png",
+          "scaleX": 1,
+          "scaleY": 1
+        },
+        "sight": {
+          "enabled": false
+        },
+        "flags": {}
+      }
+    },
+    {
+      "_id": "aLtYZwTqR3zj8sZr",
+      "name": "Mirror Plate",
+      "type": "npc",
+      "img": "modules/flowstate-edretnor/assets/tokens/projectile_mirrorplate.png",
+      "folder": "BdRrOkTz96bKTtiw",
+      "sort": 540,
+      "ownership": {
+        "default": 0
+      },
+      "effects": [],
+      "flags": {
+        "flowstate": {
+          "npcWizard": true,
+          "fixedDodge": {
+            "on": true,
+            "value": 7
+          }
+        },
+        "flowstate-edretnor": {
+          "key": "projectile-mirrorplate",
+          "projectile": "mirrorplate",
+          "r1hp": {
+            "per": 15
+          }
+        }
+      },
+      "system": {
+        "stats": {
+          "str": 0,
+          "dex": 0,
+          "con": 18,
+          "pon": 0,
+          "snap": 0,
+          "will": 0,
+          "reach": 0,
+          "grasp": 0,
+          "build": 0
+        },
+        "skillPoints": 0,
+        "unspentStats": 0,
+        "statCarry": 0,
+        "creation": false,
+        "size": 2,
+        "trees": {},
+        "freeTrees": {},
+        "abc": {},
+        "details": {
+          "sapience": "0"
+        },
+        "senses": {
+          "sight": "primary",
+          "hearing": "primary",
+          "smell": "secondary"
+        },
+        "supernatural": false,
+        "magical": false,
+        "currency": {},
+        "biography": "<p><em>Support pool: a silvered plate wrapped in a ward.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>7</strong>; health <strong>15 × (party − 1)</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Its ward soaks the first 10 × (party − 1) damage each round and comes back at the start of the next. Strip it (Dismiss a Wonder, Arcanomancy, Light's Dispersion, a hit with Cleave of at least its strength) and the plate is bare until then: Strip the ward on the panel. Automatic soak.</p>",
+        "hp": {
+          "value": 105,
+          "lost": 3
+        },
+        "energy": {
+          "value": 0
+        }
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Mirror Plate",
+        "actorLink": true,
+        "disposition": -1,
+        "displayName": 30,
+        "displayBars": 30,
+        "bar1": {
+          "attribute": "hp"
+        },
+        "bar2": {
+          "attribute": "energy"
+        },
+        "width": 0.5,
+        "height": 0.5,
+        "texture": {
+          "src": "modules/flowstate-edretnor/assets/tokens/projectile_mirrorplate.png",
           "scaleX": 1,
           "scaleY": 1
         },
@@ -4436,7 +4934,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<p>A Scout check is a Persuasion, Deception or Insight check against an official&#39;s counter check (d12). Each success reveals the next entry for that round, in order. A failure reveals nothing.</p>\n<p><strong>Before Round 1</strong> (public: ten launches, one at a time, plus one launch you must protect instead of break):</p>\n<ol>\n<li>&quot;Not every target breaks to just any hit.&quot; Roll one twist on the d7 table below.</li>\n<li>Roll two more twists (reroll repeats).</li>\n<li>&quot;The last one changes what hurts it, and the rune tells you how.&quot; The Heartstone&#39;s rune can be read (Spot, DC 10).</li>\n</ol>\n<p>Watching another team&#39;s heat reveals two twists with no check.</p>\n<p><strong>Round 1 twists (d7)</strong>, as an official would put it. The Fieldstone has no twist, the Lantern is already public, and the Heartstone is the third success, so they&#39;re not on the table.</p>\n<table>\n<thead>\n<tr>\n<th>d7</th>\n<th>Projectile</th>\n<th>What the party hears</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>Hailshot</td>\n<td>&quot;One launch is a fistful of pebbles fired together. Every last one has to break.&quot; (Area attacks shine.)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Ironheart</td>\n<td>&quot;There&#39;s a slow iron ball that takes a real beating. Bring your heaviest hitter.&quot;</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Skyglass</td>\n<td>&quot;A glass bead no bigger than a thumbnail. Hard to hit at all; two clean hits shatter it.&quot; (Advantage and rerolls shine.)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Wardwing</td>\n<td>&quot;One of them is alive: a little summoned flier with its own ward, and it dodges the first hit each turn.&quot; (Bait it with cheap attacks.)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Snapshot</td>\n<td>&quot;One goes up mid-round, when nobody&#39;s ready. Only quick reactions catch it.&quot;</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Veiled Wisp</td>\n<td>&quot;One is hidden by an illusion. You&#39;ll hear it hum before you see it.&quot;</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Geode</td>\n<td>&quot;A steel shell around a stone core, and only the core counts. Punch through, don&#39;t smash.&quot;</td>\n</tr>\n</tbody></table>\n<p><strong>Before Round 2</strong> (public: six sites, one medallion per team at each, back to the registrar by the evening bell):</p>\n<ol>\n<li>&quot;The caravan yard only lets anyone in at midday, while customs runs.&quot;</li>\n<li>&quot;The favorites mean to strip one of the sites bare at dawn.&quot; (Which one: the favorites&#39; share in the hunt.)</li>\n<li>&quot;The temple&#39;s door wants the whole team at once, and it doesn&#39;t forgive guessing.&quot;</li>\n</ol>\n<p><strong>Before Round 3</strong> (public: a rail track, protect one of your own, three waves, 100 yards):</p>\n<ol>\n<li>The waves are locals, then staff, then the King&#39;s Guard. The Guard is the hard one.</li>\n<li>The waves only go after the rider. Pick your toughest. The rider is clipped to a rail: pulled along, but free to fight.</li>\n<li>&quot;A Royal Guard member closes the run.&quot; Only Supernatural protection stops him: Cold Iron or Silver, Shielding, Wards, Shrouds, temp HP. This is the window to buy for it.</li>\n</ol>\n<p><strong>Before the Final</strong> (public: nothing; it&#39;s secret):</p>\n<ol>\n<li>The theme is &quot;Old Roots, New Branches.&quot;</li>\n<li>It&#39;s underground, under a glass dome, and contestants are stripped of their gear at the door.</li>\n<li>&quot;Something alive is kept in the night garden.&quot; The specimen exists, so the party can plan for a fight with no gear.</li>\n</ol>\n"
+            "content": "<p>A Scout check is a Persuasion, Deception or Insight check against an official&#39;s counter check (d12). Each success reveals the next entry for that round, in order. A failure reveals nothing.</p>\n<p><strong>Before Round 1</strong> (public: ten launches, one a round, and some you protect instead of break):</p>\n<ol>\n<li>&quot;Not every target breaks to just any hit.&quot; Roll one twist on @UUID[RollTable.XPoIWIQEZwpkmmBH]{Round 1: projectile twists}.</li>\n<li>Roll two more twists (no repeats).</li>\n<li>&quot;The last one changes what hurts it, and the rune tells you how.&quot; The Heartstone&#39;s rune can be read (Spot, DC 10).</li>\n</ol>\n<p>Watching another team&#39;s heat reveals two twists with no check.</p>\n<p><strong>Before Round 2</strong> (public: six sites, one medallion per team at each, back to the registrar by the evening bell):</p>\n<ol>\n<li>&quot;The caravan yard only lets anyone in at midday, while customs runs.&quot;</li>\n<li>&quot;The favorites mean to strip one of the sites bare at dawn.&quot; (Which one: the favorites&#39; share in the hunt.)</li>\n<li>&quot;The temple&#39;s door wants the whole team at once, and it doesn&#39;t forgive guessing.&quot;</li>\n</ol>\n<p><strong>Before Round 3</strong> (public: a rail track, protect one of your own, three waves, 100 yards):</p>\n<ol>\n<li>The waves are locals, then staff, then the King&#39;s Guard. The Guard is the hard one.</li>\n<li>The waves only go after the rider. Pick your toughest. The rider is clipped to a rail: pulled along, but free to fight.</li>\n<li>&quot;A Royal Guard member closes the run.&quot; Only Supernatural protection stops him: Cold Iron or Silver, Shielding, Wards, Shrouds, temp HP. This is the window to buy for it.</li>\n</ol>\n<p><strong>Before the Final</strong> (public: nothing; it&#39;s secret):</p>\n<ol>\n<li>The theme is &quot;Old Roots, New Branches.&quot;</li>\n<li>It&#39;s underground, under a glass dome, and contestants are stripped of their gear at the door.</li>\n<li>&quot;Something alive is kept in the night garden.&quot; The specimen exists, so the party can plan for a fight with no gear.</li>\n</ol>\n"
           },
           "ownership": {
             "default": -1
@@ -4529,8 +5027,8 @@
       "categories": [],
       "pages": [
         {
-          "_id": "97q2qPcWqTaikpP0",
-          "name": "How it runs",
+          "_id": "krklY9ZjEMHj6ASo",
+          "name": "1. At a glance",
           "type": "text",
           "sort": 100000,
           "title": {
@@ -4539,7 +5037,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<p>Day 1, sixty-four teams shooting in heats; the top 16 advance. Ten launches, one at a time; the party as a whole must destroy each one. On one launch, the Festival Lantern, they must protect it instead. <strong>7 or more advances.</strong> On a 6, the Heartstone breaks the tie: a team that broke it within 2 rounds advances. Top contestants score 8–9; a 9 ties the best of the field for first (the Heartstone decides it), and a 10 takes it outright.</p>\n<ul>\n<li><strong>Static dodge value:</strong> each projectile has a fixed value instead of a die. An attack hits on a roll ≥ that value and crits on a roll ≥ 2× the value. A d15 can&#39;t crit a value of 8 or more.</li>\n<li><strong>No modifiers:</strong> nothing can modify the value, and the projectile makes no defense roll.</li>\n<li><strong>Flight time:</strong> one turn in the air. Two exceptions: the Heartstone stays up 3 turns, and Snapshot can only be hit with reactions.</li>\n<li><strong>Pacing:</strong> the round runs as active combat. A projectile launches at the top of a round, the following round is an off-turn, and the cycle repeats. Energy follows combat rules and doesn&#39;t fully refill, so it becomes the budget. The off-turn is for recovering energy, retrieving thrown weapons and repositioning. <strong>Run the off-turn as one beat:</strong> everyone says what they do at once, then step the combat tracker straight through it. Nothing is in the air, so there&#39;s nothing to resolve, and the round takes about half as long.</li>\n<li><strong>Catching</strong> a projectile mid-flight takes Force of about 3× its health.</li>\n<li><strong>Summons count as living,</strong> so Death&#39;s Wither and Slashing&#39;s +4 work on Wardwing.</li>\n<li><strong>The field:</strong> projectiles fly through the lane 20–30 ft out from the contestant line (marked on the scene), so Area attacks and Blast weapons can reach them.</li>\n</ul>\n"
+            "content": "<ul>\n<li><strong>When:</strong> Day 1, afternoon: the party&#39;s heat.</li>\n<li><strong>The field:</strong> 64 teams shoot in heats; the top 16 go on to the City Hunt.</li>\n<li><strong>What happens:</strong> ten launches fly across the field, one a round. The party destroys each one (or, for the Festival Lantern, protects it). Each launch is a point.</li>\n<li><strong>To advance:</strong> 7 or more (set the cut on the panel; play it by ear). One short still goes through if the Heartstone broke in 2 rounds or fewer.</li>\n<li><strong>Table time:</strong> about 60–90 minutes.</li>\n<li><strong>What it teaches:</strong> attacks, damage types, objects, reactions, Area attacks and support.</li>\n</ul>\n<blockquote class=\"edr-callout edr-foundry\"><p><strong>In Foundry:</strong> the <em>Round 1: The Projectile Shoot</em> scene and the <strong>Round 1: Launch Panel</strong> macro. Everything else is on the panel.</p>\n</blockquote>\n"
           },
           "ownership": {
             "default": -1
@@ -4547,8 +5045,8 @@
           "flags": {}
         },
         {
-          "_id": "R51WNWBVZw8gwhYf",
-          "name": "Running it in Foundry",
+          "_id": "fKHPBcbzu36NCIIp",
+          "name": "2. Before the session",
           "type": "text",
           "sort": 200000,
           "title": {
@@ -4557,7 +5055,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<p>Open the <strong>Round 1: Launch Panel</strong> macro (GM) with the <em>Round 1: The Projectile Shoot</em> scene in view, and start combat with the party.</p>\n<ol>\n<li><strong>Top of a round: launch.</strong> Click <strong>Launch</strong> on the next projectile. It appears in the flight lane (Hailshot places all 10 pebbles; the Veiled Wisp goes in hidden; for the Festival Lantern, add the 6 breaker shots with <strong>+ Breaker shot</strong> as they fire).</li>\n<li><strong>The party attacks it</strong> the normal way: target the token and attack. Every projectile has a <strong>fixed dodge</strong>, so the system answers at once: a hit on a total at or above the value, a crit at double, damage applied to its health.</li>\n<li><strong>Record it.</strong> Click <strong>Got it</strong> or <strong>Missed</strong>. That clears the lane and updates the score (whispered to you). For the Lantern, &quot;got it&quot; means it survived.</li>\n<li><strong>The next round is the off-turn,</strong> run as one beat: everyone declares at once (recover energy, fetch thrown weapons, reposition), then click through the tracker. Then launch the next one.</li>\n</ol>\n<p>When the Heartstone is recorded as got, the panel notes how many rounds it took (the tiebreak on a 6), and once all ten are in it tells you whether the party advances.</p>\n<p><strong>The gimmicks run themselves</strong> (each adjustment is whispered to you):</p>\n<ul>\n<li><strong>Wardwing:</strong> Flit cancels the first hit each turn, then Ward 15 soaks the next 15 damage that turn.</li>\n<li><strong>Snapshot:</strong> launch it mid-turn. Damage from the character whose turn it is doesn&#39;t count, and it falls when that turn ends.</li>\n<li><strong>Geode:</strong> the shell (100) soaks up to 20 of each Physical hit and 7 of anything else; the rest reaches the core.</li>\n<li><strong>Heartstone:</strong> its rune is rolled at launch and rerolled every turn (players read it with a Spot, DC 10); damage of the wrong category is cut to a quarter. You&#39;re told when it has been up 3 rounds.</li>\n<li><strong>Festival Lantern:</strong> <strong>Shots land</strong> rolls 3d10 for each breaker shot still in the air and takes it off the lantern.</li>\n<li><strong>Veiled Wisp:</strong> <strong>Reveal</strong> shows it once someone spots it.</li>\n</ul>\n<p>Still yours: Pierce against the Geode&#39;s shell, and whether a given attack on Snapshot was a reaction when it comes from someone other than the active character (it counts).</p>\n"
+            "content": "<ol>\n<li><strong>Draw the run.</strong> The Setup macro draws it with everything else; or open the Launch Panel and click <strong>Draw a new run</strong>. Four of the ten launches come from two pools: two combat launches (slots 4 and 8) and two support launches (slots 5 and 7).</li>\n<li><strong>Open the scene</strong> and drag the party&#39;s tokens onto the contestant line (the south edge of the lane).</li>\n<li><strong>Check the party size</strong> on the panel. It counts the player characters in the combat; set it by hand if someone is sitting out.</li>\n<li><strong>Have the Scout results ready</strong> if the party scouted (<em>Days 1–4: The Festival</em>, Scout results).</li>\n</ol>\n"
           },
           "ownership": {
             "default": -1
@@ -4565,8 +5063,8 @@
           "flags": {}
         },
         {
-          "_id": "d5oHrh7t12KMqCK4",
-          "name": "The ten launches",
+          "_id": "wCwIN5k88oY59E2f",
+          "name": "3. Running the round",
           "type": "text",
           "sort": 300000,
           "title": {
@@ -4575,7 +5073,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<table>\n<thead>\n<tr>\n<th>#</th>\n<th>Projectile</th>\n<th>Value</th>\n<th>Health</th>\n<th>Gimmick</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td><strong>Fieldstone</strong> (clay/stone disc)</td>\n<td>4</td>\n<td>80</td>\n<td>Teaches the baseline.</td>\n</tr>\n<tr>\n<td>2</td>\n<td><strong>Hailshot</strong> (10 pebbles, fired together)</td>\n<td>4</td>\n<td>12 each</td>\n<td><strong>All 10</strong> must be destroyed. Mental Area attacks (radius, cone, line), Magic Area spells and Blast weapons can reach the lane.</td>\n</tr>\n<tr>\n<td>3</td>\n<td><strong>Ironheart</strong> (iron ball, slow)</td>\n<td>2</td>\n<td>200</td>\n<td>The damage showcase: Cleave, Striker&#39;s Rend, Heave, Acid&#39;s Melt, Destruction&#39;s Corrode.</td>\n</tr>\n<tr>\n<td>4</td>\n<td><strong>Skyglass</strong> (tiny glass sphere)</td>\n<td>12</td>\n<td>25</td>\n<td>About two hits, and no crits are possible. Rewards Advantage, Chant rerolls, Exact (which damages on a miss) and attack volume.</td>\n</tr>\n<tr>\n<td>5</td>\n<td><strong>Wardwing</strong> (a small summoned creature; living)</td>\n<td>5</td>\n<td>25</td>\n<td><strong>Ward 15</strong>, which resets at the start of each party member&#39;s turn. <strong>Flit</strong> reaction cancels the first hit each party member&#39;s turn. Bait it with cheap or extra attacks (Fast, Solitary), stack reactions into one member&#39;s turn, Pierce, dispel it (it&#39;s a Spell), Wither or Slashing.</td>\n</tr>\n<tr>\n<td>6</td>\n<td><strong>Snapshot</strong></td>\n<td>6</td>\n<td>35</td>\n<td>Launched mid-round, so it can only be hit with reactions (React, Burst, Shield Toss with RP, Lie in Wait).</td>\n</tr>\n<tr>\n<td>7</td>\n<td><strong>Veiled Wisp</strong> (veiled by Illusion, humming)</td>\n<td>6</td>\n<td>60</td>\n<td>Needs a Spot check (Moderate 10) to find; once spotted, Hearing gives its location. Unspotted attackers have Disadvantage, or Area-attack a guessed point. The veil is a Spell (Arcanomancy, Light&#39;s Dispersion).</td>\n</tr>\n<tr>\n<td>8</td>\n<td><strong>Festival Lantern</strong> (protect)</td>\n<td>2 (for allies targeting it)</td>\n<td>45</td>\n<td>Drifts for 2 rounds while breakers fire <strong>6 shots</strong>. Each shot has value 6, health 5, and deals 3d10 (~16), so the lantern survives two hits. Stop shots by shooting them down with reactions, or protect the lantern: Shield, Accretion, Block, Redirect, Dampen, Mend, or catch it with ~135 Force.</td>\n</tr>\n<tr>\n<td>9</td>\n<td><strong>Geode</strong> (stone core in a steel shell)</td>\n<td>6</td>\n<td>Core 40; shell 100</td>\n<td>The shell&#39;s Limit is 20 vs Physical and ~7 vs anything else, and only the core counts. Punching through with non-Physical damage, Pierce or Bash beats breaking the shell first.</td>\n</tr>\n<tr>\n<td>10</td>\n<td><strong>Heartstone</strong> (3 turns)</td>\n<td>3</td>\n<td>350–375</td>\n<td>Each turn a rune shows which damage category works (Physical, Elemental or Magical); a Spot check at DC 10 reads it. Matching hits deal full damage; others are doubly Weakened (×0.25). All Magic damage counts as Magical.</td>\n</tr>\n</tbody></table>\n<p>The order is yours; the Lantern is public, and the Scout results reveal the twists (roll them on <strong>Round 1: projectile twists</strong>). The projectiles are actors in <em>Round 1: Projectiles</em>.</p>\n"
+            "content": "<blockquote class=\"edr-callout edr-read\"><p><strong>Read aloud:</strong> A horn sounds from the launch towers. The herald&#39;s voice carries over the crowd: &quot;Ten launches, contestants! Break what flies, guard what we ask you to guard, and let no one say the crown&#39;s games were easy!&quot; The first machine creaks back on its spring.</p>\n</blockquote>\n<ol>\n<li><strong>Start combat</strong> with the party and roll initiative.</li>\n<li><strong>Top of each round, launch.</strong> Click <strong>Launch</strong> on the next slot. The projectile appears at the west end of the lane, 10 ft up, with health set for the party.</li>\n<li><strong>It flies.</strong> At the end of every turn it moves a step east. Mark, Palisade and the like trigger as it moves. When it reaches the east end, anything still up is a miss.</li>\n<li><strong>The party attacks it</strong> the normal way: target it and attack. Each projectile has a fixed dodge, so the system resolves the hit, the crit and the damage.</li>\n<li><strong>Record it.</strong> Click <strong>Got it</strong> or <strong>Missed</strong>. That clears the lane and updates the score.</li>\n<li><strong>Next round,</strong> launch the next one. There&#39;s no off-turn: Energy is the budget, so watch who&#39;s spending it.</li>\n</ol>\n<blockquote class=\"edr-callout edr-gm\"><p><strong>GM note:</strong> Snapshot is the exception: launch it mid-turn, not at the top of a round. It falls when that turn ends.</p>\n</blockquote>\n<p><strong>What runs itself</strong> (each adjustment is whispered to you):</p>\n<ul>\n<li><strong>Wardwing:</strong> Flit cancels the first hit each turn; Ward 15 soaks the next 15 that turn.</li>\n<li><strong>Snapshot:</strong> damage from the character whose turn it is doesn&#39;t count.</li>\n<li><strong>Geode:</strong> the shell soaks up to 20 of each Physical hit and 7 of anything else.</li>\n<li><strong>Heartstone:</strong> the rune rerolls each turn; the wrong category does a quarter.</li>\n<li><strong>Splitter:</strong> the first hit splits it into three shards.</li>\n<li><strong>Mirror Plate:</strong> its ward soaks first and comes back each round.</li>\n<li><strong>Projectiles never fall Unconscious or Prone.</strong></li>\n</ul>\n<p><strong>What&#39;s yours:</strong></p>\n<ul>\n<li><strong>Festival Lantern:</strong> click <strong>Breaker volley</strong> at the start of each of its 2 rounds and <strong>Shots land</strong> when they hit. Take Wards, Shields and Block on the lantern off by hand.</li>\n<li><strong>Veiled Wisp:</strong> <strong>Reveal</strong> it once someone spots it.</li>\n<li><strong>Smoke Gourd:</strong> <strong>Clear the smoke</strong> once someone clears or sees through it.</li>\n<li><strong>Mirror Plate:</strong> <strong>Strip the ward</strong> when someone dispels it.</li>\n<li><strong>Twin Flight:</strong> both discs must break in the same round.</li>\n<li>Pierce against the Geode&#39;s shell, and whether an attack on Snapshot from someone else was a reaction (it counts).</li>\n</ul>\n"
           },
           "ownership": {
             "default": -1
@@ -4583,8 +5081,8 @@
           "flags": {}
         },
         {
-          "_id": "TMIbfPzIDzySlil5",
-          "name": "Expected results",
+          "_id": "9p69fj4WHLCE1O26",
+          "name": "4. Scoring and the cut",
           "type": "text",
           "sort": 400000,
           "title": {
@@ -4593,7 +5091,25 @@
           },
           "text": {
             "format": 1,
-            "content": "<p>Tuned for a party of four starting characters (45/15, d15 attacks, Power 3, about 8 attacks a turn).</p>\n<table>\n<thead>\n<tr>\n<th>#</th>\n<th>Projectile</th>\n<th>A baseline party succeeds</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>Fieldstone</td>\n<td>99%</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Hailshot</td>\n<td>95% with one Area user making 2 Area attacks</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Ironheart</td>\n<td>85%; about 93% with one object-damage booster</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Skyglass</td>\n<td>68%; about 83% with one Advantage user</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Wardwing</td>\n<td>75%; about 95% with extra-attack builds</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Snapshot</td>\n<td>83% with 3–5 reactions</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Veiled Wisp</td>\n<td>82%</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Festival Lantern</td>\n<td>74%</td>\n</tr>\n<tr>\n<td>9</td>\n<td>Geode</td>\n<td>82%</td>\n</tr>\n<tr>\n<td>10</td>\n<td>Heartstone</td>\n<td>85% at 350 health; about 77% at 375</td>\n</tr>\n</tbody></table>\n<p>A baseline party lands around 8.2 of 10, and a party that uses its kit well lands 9–10. Under combat pacing, energy-hungry boosters show up less often, so real results run slightly lower.</p>\n<p><strong>The field and the cut:</strong> the other 63 teams, so the cut lands as described.</p>\n<table>\n<thead>\n<tr>\n<th>Score</th>\n<th>Teams</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>9</td>\n<td>1</td>\n</tr>\n<tr>\n<td>8</td>\n<td>3, including the favorites</td>\n</tr>\n<tr>\n<td>7</td>\n<td>6, including the College apprentices</td>\n</tr>\n<tr>\n<td>6</td>\n<td>14, including the Halflings and the Fire Walkers. Six of them advance on the Heartstone, the Halflings and the Fire Walkers among them (both broke it in 2 rounds)</td>\n</tr>\n<tr>\n<td>5 or less</td>\n<td>39</td>\n</tr>\n</tbody></table>\n<p><strong>Prize pot:</strong> 1st 2,500 shards; 2nd 1,500; 3rd 800; anyone else a 250 appearance fee. A 9 ties for first (the Heartstone decides it); a 10 takes it outright.</p>\n"
+            "content": "<ul>\n<li><p><strong>Score:</strong> one point per launch got. The panel tells you after the tenth whether the party advances.</p>\n</li>\n<li><p><strong>The cut:</strong> 7 by default; set it on the panel. One short goes through if the Heartstone broke in 2 rounds or fewer.</p>\n</li>\n<li><p><strong>First place:</strong> a 9 ties the field&#39;s best (the Heartstone decides it); a 10 takes it outright.</p>\n</li>\n<li><p><strong>Prize pot:</strong> 1st 2,500 shards; 2nd 1,500; 3rd 800; everyone else 250.</p>\n</li>\n<li><p><strong>The field</strong> (the other 63 teams, at a cut of 7):</p>\n<table>\n<thead>\n<tr>\n<th>Score</th>\n<th>Teams</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>9</td>\n<td>1</td>\n</tr>\n<tr>\n<td>8</td>\n<td>3, including the favorites</td>\n</tr>\n<tr>\n<td>7</td>\n<td>6, including the College apprentices</td>\n</tr>\n<tr>\n<td>6</td>\n<td>14, including the Halflings and the Fire Walkers: both through on the Heartstone</td>\n</tr>\n<tr>\n<td>5 or less</td>\n<td>39</td>\n</tr>\n</tbody></table>\n</li>\n<li><p><strong>If the party is cut,</strong> it joins the Commons Cup (<em>Days 1–4: The Festival</em>).</p>\n</li>\n</ul>\n"
+          },
+          "ownership": {
+            "default": -1
+          },
+          "flags": {}
+        },
+        {
+          "_id": "qyqyWpByrCh6HcyG",
+          "name": "Appendix: the launches",
+          "type": "text",
+          "sort": 500000,
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "format": 1,
+            "content": "<p>Health is for a party of 5; the panel sets it for yours (most launches scale with the party minus one). A value of 8 or more can&#39;t be crit on a d15.</p>\n<table>\n<thead>\n<tr>\n<th>Slot</th>\n<th>Launch</th>\n<th>Value</th>\n<th>Health (party of 5)</th>\n<th>What it tests</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>@UUID[Actor.EPE6Soh58lw2E6Ah]{Ironheart}</td>\n<td>4</td>\n<td>200</td>\n<td>The opener: slow and tanky. Big damage: Cleave, Rend, Heave, Melt, Corrode.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>@UUID[Actor.XeKK28DdN0PPGuex]{Hailshot pebble}</td>\n<td>5</td>\n<td>10 pebbles of 12 (2 per party member)</td>\n<td>Area attacks, Blast weapons and Force tricks: there are more pebbles than single attacks.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>@UUID[Actor.BsytbCbwfc0YCQz2]{Skyglass}</td>\n<td>12</td>\n<td>40</td>\n<td>No crits: Advantage, rerolls and attack volume.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Combat draw</td>\n<td></td>\n<td></td>\n<td>See below.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Support draw</td>\n<td></td>\n<td></td>\n<td>See below.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>@UUID[Actor.kCfVyyYWAYkWGRMl]{Snapshot}</td>\n<td>9</td>\n<td>40</td>\n<td>Reactions only.</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Support draw</td>\n<td></td>\n<td></td>\n<td>See below.</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Combat draw</td>\n<td></td>\n<td></td>\n<td>See below.</td>\n</tr>\n<tr>\n<td>9</td>\n<td>@UUID[Actor.1F7HLF6rhUaPnHHh]{Geode (core)}</td>\n<td>8</td>\n<td>core 80, shell 100</td>\n<td>The shell blunts Physical hits: Pierce, Bash or other damage types.</td>\n</tr>\n<tr>\n<td>10</td>\n<td>@UUID[Actor.DBvf6fJSjfCBpLsV]{Heartstone}</td>\n<td>6</td>\n<td>300, up 3 rounds</td>\n<td>Reading the rune and switching damage types.</td>\n</tr>\n</tbody></table>\n<p><strong>Combat pool</strong> (slots 4 and 8):</p>\n<table>\n<thead>\n<tr>\n<th>Launch</th>\n<th>Value</th>\n<th>Health (party of 5)</th>\n<th>What it tests</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>@UUID[Actor.RtdwVBmSGdDS3qz8]{Wardwing}</td>\n<td>8</td>\n<td>20</td>\n<td>Flit and Ward 15 each turn: bait it with cheap or extra attacks; it&#39;s living and a Spell.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.4Er1i5yb7Yzoa2yM]{Veiled Wisp}</td>\n<td>8</td>\n<td>60</td>\n<td>Spot (Moderate 10) to find it; unspotted attacks at Disadvantage.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.8TqZjyaZGAXJxGSg]{Splitter}</td>\n<td>6</td>\n<td>60, then 3 @UUID[Actor.yJfCpJCNmgZijXAC]{Splitter shard} of 20</td>\n<td>Splitting damage across targets.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.bGPKURFV48KaIHdx]{Gale Kite}</td>\n<td>10</td>\n<td>40</td>\n<td>Speed: it crosses in half a round, so Mark, reactions and initiative matter.</td>\n</tr>\n</tbody></table>\n<p><strong>Support pool</strong> (slots 5 and 7):</p>\n<table>\n<thead>\n<tr>\n<th>Launch</th>\n<th>Value</th>\n<th>Health (party of 5)</th>\n<th>What it tests</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>@UUID[Actor.xz82btDCEY61QB9X]{Twin Flight disc}</td>\n<td>7</td>\n<td>2 discs of 60</td>\n<td>Both must break in the same round: Haste, buffs, timing.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.nKPX2MsFBeQoZKRf]{Festival Lantern}</td>\n<td>2 (allies)</td>\n<td>75</td>\n<td>Protecting it from 8 @UUID[Actor.sRlIKAdgl8XLq39k]{Breaker shot} a round (value 12, 5 health, 3d10) for 2 rounds: Wards, Shields, Block, Mend.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.1dJEeAAMx84h2Mes]{Smoke Gourd}</td>\n<td>8</td>\n<td>60</td>\n<td>Clearing or seeing through smoke: wind, Light, a Spot (Hard 15), Area attacks.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.aLtYZwTqR3zj8sZr]{Mirror Plate}</td>\n<td>7</td>\n<td>60, ward 40 a round</td>\n<td>Stripping a ward: Dismiss a Wonder, Arcanomancy, Light&#39;s Dispersion, Cleave.</td>\n</tr>\n</tbody></table>\n<p><strong>Catching</strong> a projectile takes Force of about 3× its health. <strong>Summons count as living</strong>, so Death&#39;s Wither and Slashing&#39;s +4 work on the Wardwing.</p>\n"
           },
           "ownership": {
             "default": -1
@@ -10121,7 +10637,7 @@
       "_id": "XPoIWIQEZwpkmmBH",
       "name": "Round 1: projectile twists",
       "img": "icons/svg/d20-grey.svg",
-      "description": "<p>Scout results before Round 1: the first success draws one twist, the second draws two more, the third reveals the Heartstone (its rune reads with a Spot, DC 10). The Fieldstone, the Lantern and the Heartstone aren't on the table. Draws without replacement, so repeats can't come up: reset the table (its sheet's reset button) before the next draw.</p>",
+      "description": "<p>Scout results before Round 1: the first success draws one twist, the second draws two more, the third reveals the Heartstone (its rune reads with a Spot, DC 10). The Heartstone isn't on the table. Draws without replacement, so repeats can't come up: reset the table (its sheet's reset button) before the next draw.</p>",
       "results": [
         {
           "_id": "Wy6FSvILbVm3RDGI",
@@ -10142,7 +10658,7 @@
           "_id": "qmZAeQesujRNlyPc",
           "type": "text",
           "name": "Ironheart",
-          "description": "\"There's a slow iron ball that takes a real beating. Bring your heaviest hitter.\"",
+          "description": "\"They open with a slow iron ball that takes a real beating. Bring your heaviest hitter.\"",
           "img": "icons/svg/d20-black.svg",
           "documentUuid": null,
           "weight": 1,
@@ -10157,7 +10673,7 @@
           "_id": "5mFFVJUuXi6OGpCk",
           "type": "text",
           "name": "Skyglass",
-          "description": "\"A glass bead no bigger than a thumbnail. Hard to hit at all; two clean hits shatter it.\" (Advantage and rerolls shine.)",
+          "description": "\"A glass bead no bigger than a thumbnail. Hard to hit at all, and nothing lands a lucky blow on it.\" (Advantage and rerolls shine.)",
           "img": "icons/svg/d20-black.svg",
           "documentUuid": null,
           "weight": 1,
@@ -10171,8 +10687,8 @@
         {
           "_id": "NhWeOSMDHLLf2q3f",
           "type": "text",
-          "name": "Wardwing",
-          "description": "\"One of them is alive: a little summoned flier with its own ward, and it dodges the first hit each turn.\" (Bait it with cheap attacks.)",
+          "name": "Snapshot",
+          "description": "\"One goes up mid-round, when nobody's ready. Only quick reactions catch it.\"",
           "img": "icons/svg/d20-black.svg",
           "documentUuid": null,
           "weight": 1,
@@ -10186,8 +10702,8 @@
         {
           "_id": "C0tqFB3HZd2jEuBs",
           "type": "text",
-          "name": "Snapshot",
-          "description": "\"One goes up mid-round, when nobody's ready. Only quick reactions catch it.\"",
+          "name": "Geode",
+          "description": "\"A steel shell around a stone core, and only the core counts. Punch through, don't smash.\"",
           "img": "icons/svg/d20-black.svg",
           "documentUuid": null,
           "weight": 1,
@@ -10201,8 +10717,8 @@
         {
           "_id": "XixykNDTqwofQqiC",
           "type": "text",
-          "name": "Veiled Wisp",
-          "description": "\"One is hidden by an illusion. You'll hear it hum before you see it.\"",
+          "name": "A combat draw",
+          "description": "Tell them one of this run's two combat draws (the Launch Panel shows them): the Wardwing (\"it's alive and dodges the first hit\"), the Veiled Wisp (\"hidden by an illusion; you'll hear it hum\"), the Splitter (\"hit it and it becomes three\") or the Gale Kite (\"faster than anything else on the field\").",
           "img": "icons/svg/d20-black.svg",
           "documentUuid": null,
           "weight": 1,
@@ -10216,8 +10732,8 @@
         {
           "_id": "VyWAfHGpFImkY1OZ",
           "type": "text",
-          "name": "Geode",
-          "description": "\"A steel shell around a stone core, and only the core counts. Punch through, don't smash.\"",
+          "name": "A support draw",
+          "description": "Tell them one of this run's two support draws: Twin Flight (\"two discs; break both in the same breath\"), the Festival Lantern (\"one you protect instead of break\"), the Smoke Gourd (\"it flies in its own smoke\") or the Mirror Plate (\"its ward has to come off first\").",
           "img": "icons/svg/d20-black.svg",
           "documentUuid": null,
           "weight": 1,

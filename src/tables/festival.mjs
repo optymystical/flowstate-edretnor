@@ -33,12 +33,12 @@ export const FESTIVAL = [
 
   table("round1-twists", "Round 1: projectile twists", [
     { name: "Hailshot", text: "\"One launch is a fistful of pebbles fired together. Every last one has to break.\" (Area attacks shine.)" },
-    { name: "Ironheart", text: "\"There's a slow iron ball that takes a real beating. Bring your heaviest hitter.\"" },
-    { name: "Skyglass", text: "\"A glass bead no bigger than a thumbnail. Hard to hit at all; two clean hits shatter it.\" (Advantage and rerolls shine.)" },
-    { name: "Wardwing", text: "\"One of them is alive: a little summoned flier with its own ward, and it dodges the first hit each turn.\" (Bait it with cheap attacks.)" },
+    { name: "Ironheart", text: "\"They open with a slow iron ball that takes a real beating. Bring your heaviest hitter.\"" },
+    { name: "Skyglass", text: "\"A glass bead no bigger than a thumbnail. Hard to hit at all, and nothing lands a lucky blow on it.\" (Advantage and rerolls shine.)" },
     { name: "Snapshot", text: "\"One goes up mid-round, when nobody's ready. Only quick reactions catch it.\"" },
-    { name: "Veiled Wisp", text: "\"One is hidden by an illusion. You'll hear it hum before you see it.\"" },
-    { name: "Geode", text: "\"A steel shell around a stone core, and only the core counts. Punch through, don't smash.\"" }
+    { name: "Geode", text: "\"A steel shell around a stone core, and only the core counts. Punch through, don't smash.\"" },
+    { name: "A combat draw", text: "Tell them one of this run's two combat draws (the Launch Panel shows them): the Wardwing (\"it's alive and dodges the first hit\"), the Veiled Wisp (\"hidden by an illusion; you'll hear it hum\"), the Splitter (\"hit it and it becomes three\") or the Gale Kite (\"faster than anything else on the field\")." },
+    { name: "A support draw", text: "Tell them one of this run's two support draws: Twin Flight (\"two discs; break both in the same breath\"), the Festival Lantern (\"one you protect instead of break\"), the Smoke Gourd (\"it flies in its own smoke\") or the Mirror Plate (\"its ward has to come off first\")." }
   ], { folder: festival, sort: 200, replacement: false,
-    description: `<p>Scout results before Round 1: the first success draws one twist, the second draws two more, the third reveals the Heartstone (its rune reads with a Spot, DC 10). The Fieldstone, the Lantern and the Heartstone aren't on the table. ${NO_REPEATS}</p>` })
+    description: `<p>Scout results before Round 1: the first success draws one twist, the second draws two more, the third reveals the Heartstone (its rune reads with a Spot, DC 10). The Heartstone isn't on the table. ${NO_REPEATS}</p>` })
 ];
