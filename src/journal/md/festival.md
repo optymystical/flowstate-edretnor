@@ -32,7 +32,7 @@ Each day has four blocks: morning, midday, afternoon and evening. In each free b
 
 | Action | Blocks | What it does |
 |---|---|---|
-| **Festival activity** | 1 | Every character enters one activity in the block. Each can be won once per character. A cut team scores Commons Cup points. |
+| **Festival activity** | 1 | Every character enters one activity in the block: the player clicks its marker on the market scene. Each can be won once per character. A cut team scores Commons Cup points. |
 | **Shop** | 1 | The market (page 6): buy, sell, regrade, repair or order. Rare items are by commission (yours to price and time). |
 | **Scout** | 1 | Every character makes one Scout check; each success reveals the next entry for the next round (Appendix: Scout results). **Watching a heat** (Day 1 midday) reveals two Round 1 twists with no check. |
 | **Socialize** | 1 | Rival teams, locals, the tavern, the meet-and-greet. |
@@ -121,25 +121,25 @@ Edretnor is a city, and the festival has drawn every merchant in the region. Pri
 - Affixes: 200 Common, 400 Uncommon. Potions: Lesser 200, regular 500, Greater 1,200.
 
 ## Appendix: festival activities
-Three rounds against a festival regular rolling a d12; win 2 of 3. A starting character on a d15 wins about 2 times in 3. Stat contests roll the character's stat against the regular's, so a built-for-it character really is better. A win pays 50 shards and a Festival Token.
+Every activity is a contest against two festival regulars, and every character can win each one once. A win pays **50 shards** and the activity's **Festival Token** (3 uses, each Advantage on that kind of roll; spent, it's a keepsake), plus a Commons Cup point for a cut team.
 
-**Festival Token:** a brass coin stamped with the activity's sigil. 3 uses; each use gives Advantage on that kind of check. Spent, it's a keepsake, so the tokens matter mostly during the tournament.
+> **In Foundry:** each activity has a marker on the *The Festival Market* scene. A player clicks it and the module runs it with the system's own rolls, so trees, tokens and rerolls apply, and hands out the prize. The **Festival Activities** macro opens your panel: set each activity to **Open** (players run it), **Ask** (you're asked each time) or **Closed**, or close the whole festival during the rounds. Right-click a marker to cycle it. Tick **The party was cut** on the panel when it is, and the Commons Cup points count themselves.
 
-| Activity | Where | Tests | Token |
+| Activity | Tests | How it's won | Token |
 |---|---|---|---|
-| **The Lantern Hunt:** paper lanterns hidden through the old quarter | The old quarter | Perception (Spot) | Lantern Token |
-| **The Climbing Spire:** a greased festival pole topped with ribbons | The square | Athletics | Spire Token |
-| **The Masquerade:** fool three judges about who's behind your mask | The square (the judges' table) | Deception | Mask Token |
-| **The Crier's Stage:** win a crowd's vote with a speech or story | The square | Persuasion | Crier's Token |
-| **Hedge Maze Hide-and-Seek** | The fairground | Stealth | Hedge Token |
-| **The Bell Snatch:** first to grab a dropped bell | The square | Initiative | Bell Token |
-| **The Hall of Old Fears:** a haunted walk staged with Mental effects | The square | Resist Fear (needs 30 on Con, Will or Build) | Ember Token |
-| **The Drinking Horn:** each round is harder | The square | Constitution check | Horn Token |
-| **The Arm-Wrestling Table** | The square | Strength check | Iron Token |
-| **The Shooting Gallery:** static targets, a preview of Round 1 | The square | Attack roll vs. a fixed dodge | Feather Token, plus 20 ammunition |
-| **The Fortune-Teller's Tent:** catch her tells | The square | Insight (Read Intent) | No token. She's hiding something: a hint for the crawl, and foreshadowing. She also brings up Paan's severed finger without being asked (a hint for the hunt's temple). |
+| **The Lantern Hunt:** paper lanterns hidden through the old quarter | Spot (Perception) | Best of 3 rounds against two regulars' d12s; the highest roll takes a round, ties go to the character | Lantern Token |
+| **Hedge Maze Hide-and-Seek** | Stealth | As above | Hedge Token |
+| **The Masquerade:** fool three judges about who's behind your mask | Deception | As above | Mask Token |
+| **The Crier's Stage:** win a crowd's vote with a speech or story | Persuasion | As above | Crier's Token |
+| **The Bell Snatch:** first to grab a dropped bell | Initiative | As above | Bell Token |
+| **The Climbing Spire:** a greased festival pole topped with ribbons | Athletics | As above | Spire Token |
+| **The Shooting Gallery:** static targets, a preview of Round 1 | Attack roll (any weapon, spell or Wonder) | As above | Feather Token, plus 20 ammunition for an equipped ranged weapon |
+| **The Breaking Post:** an iron-banded post (@Actor[The Breaking Post], fixed dodge 6) | Damage dealt in one round | One round of combat to hit it as hard as possible; the most damage against two regulars' 5d20 wins | Anvil Token: Strengthened on the next outgoing damage |
+| **The Barrage:** padded shots from the throwers' platform | Damage taken in one round | One round to prepare (Wards, Shields, a stance), then 3 shots of 3d10 physical, no dodging; the least damage taken against two regulars' 6d10 wins. Healers restore HP and gear after | Bulwark Token: Weakened on the next incoming damage |
+| **The Hall of Old Fears:** a haunted walk staged with Mental effects | Resisting Fear (Con, Will or Build check) | Rooms needing 10, 15, 20, 25, 30; fail and you flee. Two regulars roll d30s. The last one in wins; if everyone left fails a room, the highest roll does | Ember Token |
+| **The Fortune-Teller's Tent** | — | No contest and no prize (for now). She's hiding something: a hint for the crawl, and foreshadowing. She also brings up Paan's severed finger without being asked (a hint for the hunt's temple). | — |
 
-> **In Foundry:** the square's activities each have a marked area (a Region) on the market scene, ready for later automation.
+> **GM note:** the Breaking Post and the Barrage run as a one-round combat on the market scene, one at a time. The character's token has to be on the scene; it's moved to the post or the chalk circle, and the round ends when the player ends their turn. Energy and anything else spent stays spent. Until the core system adds them, the Anvil and Bulwark Tokens ask which roll to set when first used.
 
 ## Appendix: rival teams
 | Team | Round 1 | The hunt | The run | Day 4 | In the crawl | Later |

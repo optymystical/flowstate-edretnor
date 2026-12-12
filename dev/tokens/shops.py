@@ -39,3 +39,12 @@ for k, sym in S.items():
     svg = token("shop", 0, sym)
     cairosvg.svg2png(bytestring=svg.encode(), write_to=f"{OUT}/shop_{k}.png", output_width=512, output_height=512)
     print(k)
+
+# The Breaking Post (the festival's damage activity): an iron-banded post on a stone footing
+POST = f'''<ellipse cx="256" cy="372" rx="120" ry="34" fill="#7a7468"/>
+<rect x="206" y="118" width="100" height="254" rx="14" fill="#8a6a44"/>
+<path d="M226,140 L226,350 M256,132 L256,356 M286,140 L286,350" stroke="#5a3d24" stroke-width="5"/>
+<rect x="194" y="168" width="124" height="26" rx="6" fill="#6a6a74"/><rect x="194" y="292" width="124" height="26" rx="6" fill="#6a6a74"/>
+<path d="M330,150 l40,-24 M336,196 l46,-6 M178,170 l-44,-18 M172,214 l-46,4" stroke="{ACC}" stroke-width="9"/>'''
+cairosvg.svg2png(bytestring=token("shop", 0, POST).encode(), write_to=f"{OUT}/festival_post.png", output_width=512, output_height=512)
+print("post")

@@ -678,6 +678,96 @@
       }
     },
     {
+      "_id": "E4xOwo2XICy1ee3f",
+      "name": "The Breaking Post",
+      "type": "npc",
+      "img": "modules/flowstate-edretnor/assets/tokens/festival_post.png",
+      "folder": "ptv6iYe0sEwhMWBz",
+      "sort": 900,
+      "ownership": {
+        "default": 0
+      },
+      "effects": [],
+      "flags": {
+        "flowstate": {
+          "npcWizard": true,
+          "fixedDodge": {
+            "on": true,
+            "value": 6
+          },
+          "object": true
+        },
+        "flowstate-edretnor": {
+          "key": "festival-post"
+        }
+      },
+      "system": {
+        "stats": {
+          "str": 0,
+          "dex": 0,
+          "con": 100,
+          "pon": 0,
+          "snap": 0,
+          "will": 0,
+          "reach": 0,
+          "grasp": 0,
+          "build": 0
+        },
+        "skillPoints": 0,
+        "unspentStats": 0,
+        "statCarry": 0,
+        "creation": false,
+        "size": 3,
+        "trees": {},
+        "freeTrees": {},
+        "abc": {},
+        "details": {
+          "sapience": "0"
+        },
+        "senses": {
+          "sight": "primary",
+          "hearing": "primary",
+          "smell": "secondary"
+        },
+        "supernatural": false,
+        "magical": false,
+        "currency": {},
+        "biography": "<p><em>The festival's damage activity: an iron-banded post on a stone footing.</em></p>\n<h3>How it works</h3>\n<p>An object (no Pain Threshold, never Unconscious or Prone, not living) with a fixed dodge of 6: an attack hits on 6 or more and crits on 12 or more. The Festival panel places it for a trial and counts the damage it takes in one round.</p>",
+        "hp": {
+          "value": 900,
+          "lost": 0
+        },
+        "energy": {
+          "value": 0
+        }
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "The Breaking Post",
+        "actorLink": false,
+        "disposition": 0,
+        "displayName": 50,
+        "displayBars": 0,
+        "bar1": {
+          "attribute": "hp"
+        },
+        "bar2": {
+          "attribute": "energy"
+        },
+        "width": 1,
+        "height": 1,
+        "texture": {
+          "src": "modules/flowstate-edretnor/assets/tokens/festival_post.png",
+          "scaleX": 1,
+          "scaleY": 1
+        },
+        "sight": {
+          "enabled": false
+        },
+        "flags": {}
+      }
+    },
+    {
       "_id": "EPE6Soh58lw2E6Ah",
       "name": "Ironheart",
       "type": "npc",
@@ -5291,7 +5381,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<table>\n<thead>\n<tr>\n<th>Macro</th>\n<th>When</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Edretnor Setup</strong></td>\n<td>Once before each run (it replaces the crawl map and restocks the shops).</td>\n</tr>\n<tr>\n<td><strong>Edretnor: Market Morning</strong></td>\n<td>The mornings of Days 2 and 3: new stock at the smith (the Uncommon rack), the jeweler and the apothecary.</td>\n</tr>\n<tr>\n<td><strong>Round 1: Launch Panel</strong></td>\n<td>Round 1: launches each projectile into the flight lane and keeps the score.</td>\n</tr>\n<tr>\n<td><strong>Round 3: Rail Panel</strong></td>\n<td>Round 3: pulls the rider 20 ft a round, brings out the waves on schedule, records the yards against the cut.</td>\n</tr>\n<tr>\n<td><strong>Conservatory: Light a Facet</strong></td>\n<td>The Final, each time the party lights a facet of the Lumen Core (and the Moon Lily bloom). The scene starts dark.</td>\n</tr>\n<tr>\n<td><strong>Edretnor: Crawl Panel</strong></td>\n<td>The escape: the map, the clock, searches, the convoy (<em>The Crawl</em>, page 3).</td>\n</tr>\n</tbody></table>\n<blockquote class=\"edr-callout edr-gm\"><p><strong>GM note:</strong> the macros only call the module. If one says the module isn&#39;t enabled, turn on <em>Flow State: The Fall of Edretnor</em> in Manage Modules.</p>\n</blockquote>\n"
+            "content": "<table>\n<thead>\n<tr>\n<th>Macro</th>\n<th>When</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Edretnor Setup</strong></td>\n<td>Once before each run (it replaces the crawl map and restocks the shops).</td>\n</tr>\n<tr>\n<td><strong>Festival Activities</strong></td>\n<td>During the festival: open, close or set to Ask each activity on the market scene, and track the Commons Cup.</td>\n</tr>\n<tr>\n<td><strong>Edretnor: Market Morning</strong></td>\n<td>The mornings of Days 2 and 3: new stock at the smith (the Uncommon rack), the jeweler and the apothecary.</td>\n</tr>\n<tr>\n<td><strong>Round 1: Launch Panel</strong></td>\n<td>Round 1: launches each projectile into the flight lane and keeps the score.</td>\n</tr>\n<tr>\n<td><strong>Round 3: Rail Panel</strong></td>\n<td>Round 3: pulls the rider 20 ft a round, brings out the waves on schedule, records the yards against the cut.</td>\n</tr>\n<tr>\n<td><strong>Conservatory: Light a Facet</strong></td>\n<td>The Final, each time the party lights a facet of the Lumen Core (and the Moon Lily bloom). The scene starts dark.</td>\n</tr>\n<tr>\n<td><strong>Edretnor: Crawl Panel</strong></td>\n<td>The escape: the map, the clock, searches, the convoy (<em>The Crawl</em>, page 3).</td>\n</tr>\n</tbody></table>\n<blockquote class=\"edr-callout edr-gm\"><p><strong>GM note:</strong> the macros only call the module. If one says the module isn&#39;t enabled, turn on <em>Flow State: The Fall of Edretnor</em> in Manage Modules.</p>\n</blockquote>\n"
           },
           "ownership": {
             "default": -1
@@ -5358,7 +5448,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<p>Each day has four blocks: morning, midday, afternoon and evening. In each free block the party does one thing together.</p>\n<table>\n<thead>\n<tr>\n<th>Action</th>\n<th>Blocks</th>\n<th>What it does</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Festival activity</strong></td>\n<td>1</td>\n<td>Every character enters one activity in the block. Each can be won once per character. A cut team scores Commons Cup points.</td>\n</tr>\n<tr>\n<td><strong>Shop</strong></td>\n<td>1</td>\n<td>The market (page 6): buy, sell, regrade, repair or order. Rare items are by commission (yours to price and time).</td>\n</tr>\n<tr>\n<td><strong>Scout</strong></td>\n<td>1</td>\n<td>Every character makes one Scout check; each success reveals the next entry for the next round (Appendix: Scout results). <strong>Watching a heat</strong> (Day 1 midday) reveals two Round 1 twists with no check.</td>\n</tr>\n<tr>\n<td><strong>Socialize</strong></td>\n<td>1</td>\n<td>Rival teams, locals, the tavern, the meet-and-greet.</td>\n</tr>\n<tr>\n<td><strong>Follow a lead</strong></td>\n<td>1, or 2 for the big ones</td>\n<td>Page 4.</td>\n</tr>\n</tbody></table>\n<p><strong>Splitting up</strong> is allowed. Each half takes its own action in the block; run one short scene per half, back to back. Each half only has its own characters for the checks and fights, and some things need the whole team (the temple in the hunt, a big lead).</p>\n<p>The evening events are fixed but optional. A party that skips the meet-and-greet or the play has that block for something else.</p>\n<h3>Day 1: registration and the tavern</h3>\n<blockquote class=\"edr-callout edr-read\"><p><strong>Read aloud:</strong> The gate is jammed with carts and banners. Past it, the square is one long shout: criers, stallholders, a band somewhere you can&#39;t see. At the registrar&#39;s tables, a clerk takes your name, drops a token in a jar, and tells you to wait for the draw.</p>\n</blockquote>\n<ul>\n<li><strong>Registration (morning):</strong> the registrar sorts solo entrants into teams of four or five by lot, and the party is drawn together. Each team gets a banner color and a sealed envelope with the public Round 1 format. The caravans and the preacher reach the party here (page 4).</li>\n<li><strong>The heats (midday and afternoon):</strong> sixty-four teams shoot in heats. The party&#39;s heat is in the afternoon; at midday it can watch another heat (two twists, no check), scout, shop or follow a lead.</li>\n<li><strong>Lore in the square:</strong> actors rehearse the sealing scene from the play on a side stage, the crowd behind &quot;Paan&quot; raising their hands; the tavern sings the pilgrimage as a drinking song. Both are hunt hints.</li>\n<li><strong>The tavern (evening):</strong> results are posted (16 advance) and the hunt&#39;s format is announced. Prompt each player: why did your character enter, and what would you ask the king for if you won? This plants the wish before anyone knows what it can do.</li>\n<li><strong>Rival drop-ins</strong> (one or two per evening, Days 1–3):<ul>\n<li>The favorites size the party up and are dismissive.</li>\n<li>The old-faith underdogs are refused service at the next table (a Mob justice preview).</li>\n<li>The College apprentices are curious and friendly, one of them a little too friendly.</li>\n</ul>\n</li>\n</ul>\n<h3>Day 2 evening: Blackwell&#39;s meet-and-greet</h3>\n<p>Results at the registrar, then the Royal Guard&#39;s Blackwell meets the remaining teams. The chalk circles lead is only open tonight, so following it costs this event.</p>\n<h3>Day 3 evening: the play, &quot;The Pilgrimage&quot;</h3>\n<p>Paan&#39;s twenty-year pilgrimage and the sealing of the southern Rift, the old tradition staged with new crystal-lantern stagecraft.</p>\n<ul>\n<li><strong>Lore:</strong> the Era of Claws, Paan and the Dusken curse in one scene.</li>\n<li><strong>The locals:</strong> at their most likeable, the night before everything burns.</li>\n<li><strong>Rivals:</strong> the Halfling crowd-pleasers, out of the tournament, perform the comic interlude.</li>\n<li><strong>Hook 10 seed:</strong> a Dusken in the crowd heckles the ending with the Umbra cult&#39;s claim that &quot;Umbra took him.&quot; A party that picked <em>Taken</em> at the temple during the hunt knows exactly how that lands.</li>\n<li><strong>Skipping it:</strong> the city is at the play, so it&#39;s the quietest evening to follow a lead.</li>\n</ul>\n<blockquote class=\"edr-callout edr-gm\"><p><strong>GM note:</strong> the Final&#39;s lockers hold whatever gear the party owns by Day 4 morning. Day 3 is the last chance to buy for it.</p>\n</blockquote>\n"
+            "content": "<p>Each day has four blocks: morning, midday, afternoon and evening. In each free block the party does one thing together.</p>\n<table>\n<thead>\n<tr>\n<th>Action</th>\n<th>Blocks</th>\n<th>What it does</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Festival activity</strong></td>\n<td>1</td>\n<td>Every character enters one activity in the block: the player clicks its marker on the market scene. Each can be won once per character. A cut team scores Commons Cup points.</td>\n</tr>\n<tr>\n<td><strong>Shop</strong></td>\n<td>1</td>\n<td>The market (page 6): buy, sell, regrade, repair or order. Rare items are by commission (yours to price and time).</td>\n</tr>\n<tr>\n<td><strong>Scout</strong></td>\n<td>1</td>\n<td>Every character makes one Scout check; each success reveals the next entry for the next round (Appendix: Scout results). <strong>Watching a heat</strong> (Day 1 midday) reveals two Round 1 twists with no check.</td>\n</tr>\n<tr>\n<td><strong>Socialize</strong></td>\n<td>1</td>\n<td>Rival teams, locals, the tavern, the meet-and-greet.</td>\n</tr>\n<tr>\n<td><strong>Follow a lead</strong></td>\n<td>1, or 2 for the big ones</td>\n<td>Page 4.</td>\n</tr>\n</tbody></table>\n<p><strong>Splitting up</strong> is allowed. Each half takes its own action in the block; run one short scene per half, back to back. Each half only has its own characters for the checks and fights, and some things need the whole team (the temple in the hunt, a big lead).</p>\n<p>The evening events are fixed but optional. A party that skips the meet-and-greet or the play has that block for something else.</p>\n<h3>Day 1: registration and the tavern</h3>\n<blockquote class=\"edr-callout edr-read\"><p><strong>Read aloud:</strong> The gate is jammed with carts and banners. Past it, the square is one long shout: criers, stallholders, a band somewhere you can&#39;t see. At the registrar&#39;s tables, a clerk takes your name, drops a token in a jar, and tells you to wait for the draw.</p>\n</blockquote>\n<ul>\n<li><strong>Registration (morning):</strong> the registrar sorts solo entrants into teams of four or five by lot, and the party is drawn together. Each team gets a banner color and a sealed envelope with the public Round 1 format. The caravans and the preacher reach the party here (page 4).</li>\n<li><strong>The heats (midday and afternoon):</strong> sixty-four teams shoot in heats. The party&#39;s heat is in the afternoon; at midday it can watch another heat (two twists, no check), scout, shop or follow a lead.</li>\n<li><strong>Lore in the square:</strong> actors rehearse the sealing scene from the play on a side stage, the crowd behind &quot;Paan&quot; raising their hands; the tavern sings the pilgrimage as a drinking song. Both are hunt hints.</li>\n<li><strong>The tavern (evening):</strong> results are posted (16 advance) and the hunt&#39;s format is announced. Prompt each player: why did your character enter, and what would you ask the king for if you won? This plants the wish before anyone knows what it can do.</li>\n<li><strong>Rival drop-ins</strong> (one or two per evening, Days 1–3):<ul>\n<li>The favorites size the party up and are dismissive.</li>\n<li>The old-faith underdogs are refused service at the next table (a Mob justice preview).</li>\n<li>The College apprentices are curious and friendly, one of them a little too friendly.</li>\n</ul>\n</li>\n</ul>\n<h3>Day 2 evening: Blackwell&#39;s meet-and-greet</h3>\n<p>Results at the registrar, then the Royal Guard&#39;s Blackwell meets the remaining teams. The chalk circles lead is only open tonight, so following it costs this event.</p>\n<h3>Day 3 evening: the play, &quot;The Pilgrimage&quot;</h3>\n<p>Paan&#39;s twenty-year pilgrimage and the sealing of the southern Rift, the old tradition staged with new crystal-lantern stagecraft.</p>\n<ul>\n<li><strong>Lore:</strong> the Era of Claws, Paan and the Dusken curse in one scene.</li>\n<li><strong>The locals:</strong> at their most likeable, the night before everything burns.</li>\n<li><strong>Rivals:</strong> the Halfling crowd-pleasers, out of the tournament, perform the comic interlude.</li>\n<li><strong>Hook 10 seed:</strong> a Dusken in the crowd heckles the ending with the Umbra cult&#39;s claim that &quot;Umbra took him.&quot; A party that picked <em>Taken</em> at the temple during the hunt knows exactly how that lands.</li>\n<li><strong>Skipping it:</strong> the city is at the play, so it&#39;s the quietest evening to follow a lead.</li>\n</ul>\n<blockquote class=\"edr-callout edr-gm\"><p><strong>GM note:</strong> the Final&#39;s lockers hold whatever gear the party owns by Day 4 morning. Day 3 is the last chance to buy for it.</p>\n</blockquote>\n"
           },
           "ownership": {
             "default": -1
@@ -5430,7 +5520,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<p>Three rounds against a festival regular rolling a d12; win 2 of 3. A starting character on a d15 wins about 2 times in 3. Stat contests roll the character&#39;s stat against the regular&#39;s, so a built-for-it character really is better. A win pays 50 shards and a Festival Token.</p>\n<p><strong>Festival Token:</strong> a brass coin stamped with the activity&#39;s sigil. 3 uses; each use gives Advantage on that kind of check. Spent, it&#39;s a keepsake, so the tokens matter mostly during the tournament.</p>\n<table>\n<thead>\n<tr>\n<th>Activity</th>\n<th>Where</th>\n<th>Tests</th>\n<th>Token</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>The Lantern Hunt:</strong> paper lanterns hidden through the old quarter</td>\n<td>The old quarter</td>\n<td>Perception (Spot)</td>\n<td>Lantern Token</td>\n</tr>\n<tr>\n<td><strong>The Climbing Spire:</strong> a greased festival pole topped with ribbons</td>\n<td>The square</td>\n<td>Athletics</td>\n<td>Spire Token</td>\n</tr>\n<tr>\n<td><strong>The Masquerade:</strong> fool three judges about who&#39;s behind your mask</td>\n<td>The square (the judges&#39; table)</td>\n<td>Deception</td>\n<td>Mask Token</td>\n</tr>\n<tr>\n<td><strong>The Crier&#39;s Stage:</strong> win a crowd&#39;s vote with a speech or story</td>\n<td>The square</td>\n<td>Persuasion</td>\n<td>Crier&#39;s Token</td>\n</tr>\n<tr>\n<td><strong>Hedge Maze Hide-and-Seek</strong></td>\n<td>The fairground</td>\n<td>Stealth</td>\n<td>Hedge Token</td>\n</tr>\n<tr>\n<td><strong>The Bell Snatch:</strong> first to grab a dropped bell</td>\n<td>The square</td>\n<td>Initiative</td>\n<td>Bell Token</td>\n</tr>\n<tr>\n<td><strong>The Hall of Old Fears:</strong> a haunted walk staged with Mental effects</td>\n<td>The square</td>\n<td>Resist Fear (needs 30 on Con, Will or Build)</td>\n<td>Ember Token</td>\n</tr>\n<tr>\n<td><strong>The Drinking Horn:</strong> each round is harder</td>\n<td>The square</td>\n<td>Constitution check</td>\n<td>Horn Token</td>\n</tr>\n<tr>\n<td><strong>The Arm-Wrestling Table</strong></td>\n<td>The square</td>\n<td>Strength check</td>\n<td>Iron Token</td>\n</tr>\n<tr>\n<td><strong>The Shooting Gallery:</strong> static targets, a preview of Round 1</td>\n<td>The square</td>\n<td>Attack roll vs. a fixed dodge</td>\n<td>Feather Token, plus 20 ammunition</td>\n</tr>\n<tr>\n<td><strong>The Fortune-Teller&#39;s Tent:</strong> catch her tells</td>\n<td>The square</td>\n<td>Insight (Read Intent)</td>\n<td>No token. She&#39;s hiding something: a hint for the crawl, and foreshadowing. She also brings up Paan&#39;s severed finger without being asked (a hint for the hunt&#39;s temple).</td>\n</tr>\n</tbody></table>\n<blockquote class=\"edr-callout edr-foundry\"><p><strong>In Foundry:</strong> the square&#39;s activities each have a marked area (a Region) on the market scene, ready for later automation.</p>\n</blockquote>\n"
+            "content": "<p>Every activity is a contest against two festival regulars, and every character can win each one once. A win pays <strong>50 shards</strong> and the activity&#39;s <strong>Festival Token</strong> (3 uses, each Advantage on that kind of roll; spent, it&#39;s a keepsake), plus a Commons Cup point for a cut team.</p>\n<blockquote class=\"edr-callout edr-foundry\"><p><strong>In Foundry:</strong> each activity has a marker on the <em>The Festival Market</em> scene. A player clicks it and the module runs it with the system&#39;s own rolls, so trees, tokens and rerolls apply, and hands out the prize. The <strong>Festival Activities</strong> macro opens your panel: set each activity to <strong>Open</strong> (players run it), <strong>Ask</strong> (you&#39;re asked each time) or <strong>Closed</strong>, or close the whole festival during the rounds. Right-click a marker to cycle it. Tick <strong>The party was cut</strong> on the panel when it is, and the Commons Cup points count themselves.</p>\n</blockquote>\n<table>\n<thead>\n<tr>\n<th>Activity</th>\n<th>Tests</th>\n<th>How it&#39;s won</th>\n<th>Token</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>The Lantern Hunt:</strong> paper lanterns hidden through the old quarter</td>\n<td>Spot (Perception)</td>\n<td>Best of 3 rounds against two regulars&#39; d12s; the highest roll takes a round, ties go to the character</td>\n<td>Lantern Token</td>\n</tr>\n<tr>\n<td><strong>Hedge Maze Hide-and-Seek</strong></td>\n<td>Stealth</td>\n<td>As above</td>\n<td>Hedge Token</td>\n</tr>\n<tr>\n<td><strong>The Masquerade:</strong> fool three judges about who&#39;s behind your mask</td>\n<td>Deception</td>\n<td>As above</td>\n<td>Mask Token</td>\n</tr>\n<tr>\n<td><strong>The Crier&#39;s Stage:</strong> win a crowd&#39;s vote with a speech or story</td>\n<td>Persuasion</td>\n<td>As above</td>\n<td>Crier&#39;s Token</td>\n</tr>\n<tr>\n<td><strong>The Bell Snatch:</strong> first to grab a dropped bell</td>\n<td>Initiative</td>\n<td>As above</td>\n<td>Bell Token</td>\n</tr>\n<tr>\n<td><strong>The Climbing Spire:</strong> a greased festival pole topped with ribbons</td>\n<td>Athletics</td>\n<td>As above</td>\n<td>Spire Token</td>\n</tr>\n<tr>\n<td><strong>The Shooting Gallery:</strong> static targets, a preview of Round 1</td>\n<td>Attack roll (any weapon, spell or Wonder)</td>\n<td>As above</td>\n<td>Feather Token, plus 20 ammunition for an equipped ranged weapon</td>\n</tr>\n<tr>\n<td><strong>The Breaking Post:</strong> an iron-banded post (@UUID[Actor.E4xOwo2XICy1ee3f]{The Breaking Post}, fixed dodge 6)</td>\n<td>Damage dealt in one round</td>\n<td>One round of combat to hit it as hard as possible; the most damage against two regulars&#39; 5d20 wins</td>\n<td>Anvil Token: Strengthened on the next outgoing damage</td>\n</tr>\n<tr>\n<td><strong>The Barrage:</strong> padded shots from the throwers&#39; platform</td>\n<td>Damage taken in one round</td>\n<td>One round to prepare (Wards, Shields, a stance), then 3 shots of 3d10 physical, no dodging; the least damage taken against two regulars&#39; 6d10 wins. Healers restore HP and gear after</td>\n<td>Bulwark Token: Weakened on the next incoming damage</td>\n</tr>\n<tr>\n<td><strong>The Hall of Old Fears:</strong> a haunted walk staged with Mental effects</td>\n<td>Resisting Fear (Con, Will or Build check)</td>\n<td>Rooms needing 10, 15, 20, 25, 30; fail and you flee. Two regulars roll d30s. The last one in wins; if everyone left fails a room, the highest roll does</td>\n<td>Ember Token</td>\n</tr>\n<tr>\n<td><strong>The Fortune-Teller&#39;s Tent</strong></td>\n<td>—</td>\n<td>No contest and no prize (for now). She&#39;s hiding something: a hint for the crawl, and foreshadowing. She also brings up Paan&#39;s severed finger without being asked (a hint for the hunt&#39;s temple).</td>\n<td>—</td>\n</tr>\n</tbody></table>\n<blockquote class=\"edr-callout edr-gm\"><p><strong>GM note:</strong> the Breaking Post and the Barrage run as a one-round combat on the market scene, one at a time. The character&#39;s token has to be on the scene; it&#39;s moved to the post or the chalk circle, and the round ends when the player ends their turn. Energy and anything else spent stays spent. Until the core system adds them, the Anvil and Bulwark Tokens ask which roll to set when first used.</p>\n</blockquote>\n"
           },
           "ownership": {
             "default": -1
@@ -7287,20 +7377,20 @@
         },
         {
           "_id": "LRhpyacwH2EJLHFS",
-          "name": "Arm-Wrestling",
+          "name": "The Barrage",
           "color": "#17a589",
           "shapes": [
             {
               "type": "polygon",
               "points": [
-                220,
-                2280,
-                680,
-                2280,
-                680,
-                2520,
-                220,
-                2520
+                2760,
+                1120,
+                3180,
+                1120,
+                3180,
+                1820,
+                2760,
+                1820
               ],
               "hole": false
             }
@@ -7314,20 +7404,20 @@
         },
         {
           "_id": "Iabj3h8luVaFfdIv",
-          "name": "The Drinking Horn",
+          "name": "The Breaking Post",
           "color": "#7f8c8d",
           "shapes": [
             {
               "type": "polygon",
               "points": [
-                760,
-                2300,
-                1560,
-                2300,
-                1560,
-                2660,
-                760,
-                2660
+                220,
+                2260,
+                660,
+                2260,
+                660,
+                2560,
+                220,
+                2560
               ],
               "hole": false
             }
@@ -7341,8 +7431,62 @@
         },
         {
           "_id": "W549hCFERWcqsmF7",
-          "name": "Bell Snatch",
+          "name": "The Lantern Hunt",
           "color": "#c0392b",
+          "shapes": [
+            {
+              "type": "polygon",
+              "points": [
+                220,
+                2640,
+                680,
+                2640,
+                680,
+                2860,
+                220,
+                2860
+              ],
+              "hole": false
+            }
+          ],
+          "behaviors": [],
+          "flags": {
+            "flowstate-edretnor": {
+              "kind": "activity"
+            }
+          }
+        },
+        {
+          "_id": "HtoTtabPzzpiQrOB",
+          "name": "Hedge Maze",
+          "color": "#2e86c1",
+          "shapes": [
+            {
+              "type": "polygon",
+              "points": [
+                800,
+                2260,
+                1540,
+                2260,
+                1540,
+                2800,
+                800,
+                2800
+              ],
+              "hole": false
+            }
+          ],
+          "behaviors": [],
+          "flags": {
+            "flowstate-edretnor": {
+              "kind": "activity"
+            }
+          }
+        },
+        {
+          "_id": "LYKsPg48ol9fPEDg",
+          "name": "Bell Snatch",
+          "color": "#28b463",
           "shapes": [
             {
               "type": "polygon",
@@ -7367,9 +7511,9 @@
           }
         },
         {
-          "_id": "HtoTtabPzzpiQrOB",
+          "_id": "8J7r5Ye9nMCfsVgd",
           "name": "The Crier's Stage",
-          "color": "#2e86c1",
+          "color": "#d4ac0d",
           "shapes": [
             {
               "type": "polygon",
@@ -7394,9 +7538,9 @@
           }
         },
         {
-          "_id": "LYKsPg48ol9fPEDg",
+          "_id": "6jn5quIfEz14Chfz",
           "name": "Masquerade",
-          "color": "#28b463",
+          "color": "#8e44ad",
           "shapes": [
             {
               "type": "polygon",
@@ -7421,9 +7565,9 @@
           }
         },
         {
-          "_id": "8J7r5Ye9nMCfsVgd",
+          "_id": "u310JOcZGhL9tHS5",
           "name": "Climbing Spire",
-          "color": "#d4ac0d",
+          "color": "#ca6f1e",
           "shapes": [
             {
               "type": "polygon",
@@ -7448,9 +7592,9 @@
           }
         },
         {
-          "_id": "6jn5quIfEz14Chfz",
+          "_id": "YHPjQefcn31qYKpZ",
           "name": "Fortune-Teller",
-          "color": "#8e44ad",
+          "color": "#17a589",
           "shapes": [
             {
               "type": "polygon",
@@ -7470,14 +7614,14 @@
           "behaviors": [],
           "flags": {
             "flowstate-edretnor": {
-              "kind": "activity"
+              "kind": "story"
             }
           }
         },
         {
-          "_id": "u310JOcZGhL9tHS5",
+          "_id": "t8MF6BFGVg8Z027D",
           "name": "Hall of Old Fears",
-          "color": "#ca6f1e",
+          "color": "#7f8c8d",
           "shapes": [
             {
               "type": "polygon",
@@ -21086,6 +21230,20 @@
       "command": "const api = game.modules.get(\"flowstate-edretnor\")?.api;\nif (!api) ui.notifications.error(\"Enable the Flow State: The Fall of Edretnor module first.\");\nelse await api.openRound2Panel();",
       "folder": "UYiaWAbm8KJ3EGQ0",
       "sort": 160,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "FZJrCNEfHPwN1l1p",
+      "name": "Festival Activities",
+      "type": "script",
+      "scope": "global",
+      "img": "modules/flowstate-edretnor/assets/tokens/festival_post.png",
+      "command": "const api = game.modules.get(\"flowstate-edretnor\")?.api;\nif (!api) ui.notifications.error(\"Enable the Flow State: The Fall of Edretnor module first.\");\nelse await api.openFestivalPanel();",
+      "folder": "UYiaWAbm8KJ3EGQ0",
+      "sort": 190,
       "ownership": {
         "default": 0
       },

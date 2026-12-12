@@ -3,6 +3,14 @@
 New or changed UI in this module, newest first, for the UI designer. (The designer is working on the core system for now; this list is kept
 so module UI can be handed over later.)
 
+## 0.11.0 (2026-12-12)
+- **Festival activity markers** (new, `scripts/festival.mjs` `drawStations`): drawn on the canvas over the Festival Market (like the Atlas's
+  labels): a dark disc with a gold centre, ringed green (Open), amber (Ask) or grey (Closed), with the activity's name under it. Clickable by
+  players; right-click cycles it for the GM.
+- **Festival Activities panel** (new, GM): a list of activities with Open / Ask / Closed buttons, the festival switch, the Commons Cup line.
+- **Festival dialogs and chat cards** (new): an entry dialog per activity, a GM approval prompt, and result cards (`.edr-festival`, a table
+  of rounds) from "The Festival".
+
 ## 0.10.0 (2026-12-12)
 - **Journal callouts** (unchanged styles) are now used in every journal, not just Round 1.
 - **Shop tokens** (new art, `assets/tokens/shop_*.png`): five round tokens in the monster-token frame with a gold ring, for the festival

@@ -8,6 +8,7 @@
  */
 import { registerCrawlSettings, CrawlPanel, newCrawl, getCrawl } from "./crawl-panel.mjs";
 import { prepareRun, marketMorning, placeShopTokens, lightFacet, lightFacetDialog } from "./setup.mjs";
+import { registerFestivalSettings, registerFestivalHooks, FestivalPanel, finishTrial, STATIONS } from "./festival.mjs";
 import { registerRound2Settings, registerRound2Hooks, Round2Panel } from "./round2.mjs";
 import { registerRound1Settings, registerRound1Hooks, Round1Panel, launch, clearLaunch, landShots, revealWisp, drawRun, breakerVolley, clearSmoke, stripWard } from "./round1.mjs";
 
@@ -55,12 +56,15 @@ Hooks.once("init", () => {
   // "" = never asked, "imported", or "declined".
   game.settings.register(MODULE_ID, "importState", { scope: "world", config: false, type: String, default: "" });
   registerCrawlSettings();
+  registerFestivalSettings();
+  registerFestivalHooks();
   registerRound1Settings();
   registerRound1Hooks();
   registerRound2Settings();
   registerRound2Hooks();
   const mod = game.modules.get(MODULE_ID);
   if (mod) mod.api = { applyWorldSettings, openImporter, WORLD_SETTINGS, prepareRun, marketMorning, placeShopTokens, lightFacet, lightFacetDialog,
+    openFestivalPanel: () => FestivalPanel.open(), finishTrial, festivalStations: STATIONS,
     openCrawlPanel: () => CrawlPanel.open(), newCrawl, getCrawl,
     openRound1Panel: () => Round1Panel.open(), openRound2Panel: () => Round2Panel.open(), launch, clearLaunch, landShots, revealWisp, drawRun, breakerVolley, clearSmoke, stripWard };
 });

@@ -38,6 +38,7 @@ The Omens' abilities and tactics are in their actor biographies.
 | Macro | When |
 |---|---|
 | **Edretnor Setup** | Once before each run (it replaces the crawl map and restocks the shops). |
+| **Festival Activities** | During the festival: open, close or set to Ask each activity on the market scene, and track the Commons Cup. |
 | **Edretnor: Market Morning** | The mornings of Days 2 and 3: new stock at the smith (the Uncommon rack), the jeweler and the apothecary. |
 | **Round 1: Launch Panel** | Round 1: launches each projectile into the flight lane and keeps the score. |
 | **Round 3: Rail Panel** | Round 3: pulls the rider 20 ft a round, brings out the waves on schedule, records the yards against the cut. |

@@ -7,6 +7,7 @@ import { CRAWL } from "./actors/crawl.mjs";
 import { OMENS } from "./actors/omens.mjs";
 import { PROJECTILES } from "./actors/projectiles.mjs";
 import { SHOPS } from "./actors/shops.mjs";
+import { FESTIVAL_ACTORS } from "./actors/festival.mjs";
 import { FESTIVAL } from "./tables/festival.mjs";
 import { CONSERVATORY } from "./tables/conservatory.mjs";
 import { CRAWL_TABLES } from "./tables/crawl.mjs";
@@ -14,7 +15,7 @@ import { SCENES } from "./scenes.mjs";
 import { MACROS } from "./macros.mjs";
 
 export function buildAdventure() {
-  const actors = [...SHOPS, ...PROJECTILES, ...ROUND2, ...CRAWL, ...OMENS];
+  const actors = [...SHOPS, ...FESTIVAL_ACTORS, ...PROJECTILES, ...ROUND2, ...CRAWL, ...OMENS];
   const tables = [...FESTIVAL, ...CONSERVATORY, ...CRAWL_TABLES];
   return {
     _id: stableId("adventure:edretnor"),

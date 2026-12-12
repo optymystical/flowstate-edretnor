@@ -12,7 +12,8 @@ The Flow State starter campaign ("The Fall of Edretnor") as a Foundry v14 conten
   copy from `Compendium.flowstate.*` with the UUIDs in its `docs/PACK_IDS.md`). System rules (potions, tokens, statuses) live in the
   system, not here.
 - **Runtime code** is `scripts/edretnor.mjs` (world settings on import, `game.modules.get("flowstate-edretnor").api`), `scripts/setup.mjs`
-  (the Setup, Market Morning and facet-light macros) and `scripts/crawl-panel.mjs` (the Crawl Panel), with the crawl's rules as plain
+  (the Setup, Market Morning and facet-light macros), `scripts/festival.mjs` (the festival activities: markers, the panel, contests; its
+  `STATIONS` must match `dev/maps/market.py`) and `scripts/crawl-panel.mjs` (the Crawl Panel), with the crawl's rules as plain
   functions in `scripts/crawl-rules.mjs` (testable in node). Macros only call the API.
 - **Shops** are the system's Shop actors (`src/actors/shops.mjs`); their daily stock is drawn from the market tables by `marketMorning`
   (`scripts/setup.mjs`) through `game.flowstate.shops`.

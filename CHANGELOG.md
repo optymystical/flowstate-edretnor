@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.11.0
+- **Festival activities are automated** (`scripts/festival.mjs`): each has a clickable marker on the Festival Market. A player clicks it and
+  the module runs the contest with the system's own rolls, then pays the prize (50 shards and the activity's Festival Token, once per
+  character; a Commons Cup point for a cut team).
+  - Checks and accuracy: the character and two regulars rolling d12s, best of 3 rounds.
+  - **The Hall of Old Fears:** rooms needing 10, 15, 20, 25 and 30; two regulars roll d30s; the last one in wins.
+  - **The Breaking Post** (new, damage) and **the Barrage** (new, protection): one round of combat on the market scene, against two
+    regulars' totals from a fixed band (5d20 dealt; 6d10 taken).
+- **The Festival Activities panel** (new macro): each activity Open, Ask (the GM is asked each time) or Closed, a switch for the whole
+  festival, and the Commons Cup (the party cut or not, and its points). Right-click a marker to cycle it.
+- **Cut:** the Drinking Horn and the Arm-Wrestling Table (stat checks). The fortune-teller stays as a story scene with no contest for now.
+- **The market scene** is re-laid in the south: the Breaking Post, the Lantern Hunt booth, the Hedge Maze, and the Barrage beside the
+  fountain. New actor and token: *The Breaking Post*.
+- The module now uses a socket (players ask the GM's client to run trials and approve entries).
+
 ## 0.10.3
 - **Shop tokens:** one Festival Market token (in the aisle between the stalls) instead of two; the smith's moved off the "Uncommon rack"
   label; shop names always shown. A market scene laid out by an earlier version has its shop tokens moved once (and the extra market token
