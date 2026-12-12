@@ -3,6 +3,10 @@
 New or changed UI in this module, newest first, for the UI designer. (The designer is working on the core system for now; this list is kept
 so module UI can be handed over later.)
 
+## 0.11.3 (2026-12-12)
+- **Festival activity markers** moved onto their props; the label is now "<name> (<test>)", with the state ("Ask the GM", "Closed") on a
+  second line. The map no longer paints the activity names.
+
 ## 0.11.0 (2026-12-12)
 - **Festival activity markers** (new, `scripts/festival.mjs` `drawStations`): drawn on the canvas over the Festival Market (like the Atlas's
   labels): a dark disc with a gold centre, ringed green (Open), amber (Ask) or grey (Closed), with the activity's name under it. Clickable by

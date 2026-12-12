@@ -149,7 +149,6 @@ for k in range(4):
     for r, c in [(0.55, (236, 226, 200)), (0.4, (176, 52, 44)), (0.25, (236, 226, 200)), (0.1, (176, 52, 44))]: m.circle(41.4, ty, r, c, lw=0.02, shadow=0.1 if r > 0.5 else 0)
     m.line([(34.2, ty), (40.6, ty)], (236, 232, 220), 0.03, alpha=0.4)
 m.plank(41.9, 15, 7.4, a=math.pi / 2, w=0.3, col=(96, 68, 42))
-text(m, 37.6, 19.3, "Shooting Gallery", 0.36)
 
 # ---- the south: festival activities ----
 # the Breaking Post (damage): an iron-banded post on a stone footing, splinters around it
@@ -158,14 +157,12 @@ m.circle(4.4, 24.0, 0.55, (104, 76, 48), lw=0.06, shadow=0.35, ctx=m.t)
 for r in (0.42, 0.28): m.circle(4.4, 24.0, r, (70, 70, 78), outline=None, shadow=0, ctx=m.t, alpha=0.0)
 m.circle(4.4, 24.0, 0.48, (70, 70, 78), outline=(40, 40, 44), lw=0.06, shadow=0, ctx=m.t, alpha=0.0)
 for k in range(7): m.plank(4.4 + 1.2 * math.cos(k * 0.9), 24.0 + 1.2 * math.sin(k * 0.9), 0.35, w=0.07, col=(150, 112, 70))
-text(m, 4.4, 25.45, "The Breaking Post", 0.28)
 # the Lantern Hunt booth (spot): a stall hung with paper lanterns; the hunt itself runs through the old quarter
 m.poly(m.rect(2.4, 26.8, 4.2, 1.0), (110, 80, 52), lw=0.05, shadow=0.2)
 for k in range(5):
     lx = 2.8 + 0.85 * k
     m.circle(lx, 27.3, 0.22, (236, 160, 70), lw=0.03, shadow=0, ctx=m.t); m.glow_at(lx, 27.3, 0.6, (255, 190, 100), 0.25)
 m.line([(2.4, 26.75), (6.6, 26.75)], (80, 60, 40), 0.04, ctx=m.t)
-text(m, 4.5, 28.3, "The Lantern Hunt", 0.28)
 # the hedge maze (stealth)
 HX, HY, HW, HH = 8.0, 22.6, 7.4, 5.4
 m.poly(m.rect(HX, HY, HW, HH), (92, 120, 70), outline=None, shadow=0)
@@ -176,36 +173,30 @@ for seg in [((HX, HY), (HX + HW, HY)), ((HX, HY + HH), (HX + 3.0, HY + HH)), ((H
             ((HX + 2.8, HY + 3.6), (HX + 4.2, HY + 3.6))]:
     hedge(*seg)
 m.circle(HX + 4.9, HY + 3.1, 0.25, (200, 180, 120), lw=0.03, shadow=0)
-text(m, HX + HW / 2, HY - 0.35, "Hedge Maze", 0.3)
 
 # the bell snatch: a bell hung from a frame
 for x in (18.0, 20.6): m.circle(x, 23.0, 0.16, (80, 58, 36), shadow=0.2)
 m.plank(19.3, 23.0, 2.8, a=0, w=0.16, col=(98, 70, 44)); m.circle(19.3, 23.0, 0.32, (200, 170, 70), lw=0.04, shadow=0, ctx=m.t)
-text(m, 19.3, 23.85, "Bell Snatch", 0.3)
 # the crier's stage
 m.poly(m.rect(18.2, 26.6, 8.6, 3.6), (120, 88, 56), lw=0.07, shadow=0.4)
 m.floor_boards(18.4, 26.8, 8.2, 3.2, (136, 100, 64), horiz=False)
 m.poly(m.rect(21.4, 25.8, 2.2, 0.8), (110, 80, 52), lw=0.04, shadow=0.15)                            # steps
 for x in (18.6, 26.4): banner(m, x, 26.5, (128, 34, 40), a=-math.pi / 2)
-text(m, 22.5, 28.4, "The Crier's Stage", 0.42)
 crowd(m, 18.2, 22.2 + 2.2, 8.6, 1.3, 16, seed=5)
 # the masquerade: the judges' table
 m.poly(m.rect(28.2, 22.6, 3.0, 1.0), (60, 40, 70), lw=0.05, shadow=0.25)
 for k in range(3): m.circle(28.7 + 1.0 * k, 22.2, 0.28, (90, 64, 40), lw=0.04, shadow=0.12)
 for k, c in enumerate([(236, 226, 200), (176, 52, 44), (200, 170, 70)]): m.circle(28.7 + 1.0 * k, 23.1, 0.16, c, lw=0.02, shadow=0)
-text(m, 29.7, 24.15, "Masquerade Judges", 0.28)
 # the climbing spire: a greased pole in a ring of straw
 m.circle(34.2, 21.4, 1.3, (196, 170, 96), lw=0.04, shadow=0.1, alpha=0.8)
 m.circle(34.2, 21.4, 0.22, (120, 84, 50), lw=0.04, shadow=0.35, ctx=m.t)
 for k, c in enumerate([(176, 52, 44), (58, 84, 140), (200, 170, 70), (70, 120, 72)]):
     a = k * math.pi / 2 + 0.4; m.line([(34.2, 21.4), (34.2 + 1.6 * math.cos(a), 21.4 + 1.6 * math.sin(a))], c, 0.06, ctx=m.t)
-text(m, 34.2, 23.2, "Climbing Spire", 0.28)
 # the fortune-teller's tent
 tent(m, 29.4, 26.4, 3.4, 3.0, (96, 52, 120), (200, 170, 80))
 text(m, 31.1, 29.85, "Fortune-Teller", 0.28)
 # the Hall of Old Fears
 tent(m, 35.6, 24.6, 6.4, 5.2, (40, 36, 44), (90, 30, 30))
-text(m, 38.8, 29.95, "Hall of Old Fears", 0.3)
 
 # ---- the Barrage (protection): ball-throwers on a platform, a chalk circle to stand in ----
 m.poly(m.rect(27.8, 11.4, 3.8, 1.3), (120, 88, 56), lw=0.06, shadow=0.35)
@@ -215,7 +206,6 @@ for k in range(9): m.circle(28.6 + 0.35 * (k % 3), 13.6 + 0.3 * (k // 3), 0.1, (
 m.line([(29.7, 12.8), (29.7, 16.6)], (236, 232, 220), 0.04, alpha=0.4)
 m.circle(29.7, 17.3, 0.7, (236, 232, 220), outline=None, shadow=0, alpha=0.18)
 m.circle(29.7, 17.3, 0.7, (236, 232, 220), outline=(236, 232, 220), lw=0.07, shadow=0, alpha=0.0)
-text(m, 29.7, 18.4, "The Barrage", 0.3)
 
 # ---- dressing: banners, lamps, a light crowd ----
 for x in range(4, 42, 5): banner(m, x, 9.9, [(58, 84, 140), (176, 60, 48), (70, 120, 72), (176, 140, 54)][(x // 5) % 4])
@@ -240,9 +230,10 @@ REG = [("The Smith", "shop", [(2, 1), (12, 1), (12, 8.3), (2, 8.3)]),
        ("Climbing Spire", "activity", [(32.9, 20.1), (35.5, 20.1), (35.5, 22.7), (32.9, 22.7)]),
        ("Fortune-Teller", "story", [(29.4, 26.4), (32.8, 26.4), (32.8, 29.4), (29.4, 29.4)]),
        ("Hall of Old Fears", "activity", [(35.6, 24.6), (42.0, 24.6), (42.0, 29.8), (35.6, 29.8)])]
-# The festival activities' clickable markers (scripts/festival.mjs STATIONS must match), and where a trial puts the character.
-STATIONS = [("spot", 6.0, 29.2), ("stealth", 11.7, 21.6), ("deception", 32.2, 22.7), ("persuasion", 26.0, 25.3), ("initiative", 21.9, 22.9),
-            ("athletics", 36.1, 21.4), ("accuracy", 32.4, 13.4), ("damage", 6.2, 22.4), ("protection", 31.3, 18.9), ("fear", 38.8, 23.9)]
+# The festival activities' clickable markers, each on its prop (scripts/festival.mjs STATIONS must match; the markers carry the names, so
+# the activities have no painted labels), and where a trial puts the character.
+STATIONS = [("spot", 4.5, 27.3), ("stealth", 11.7, 25.3), ("deception", 29.7, 23.1), ("persuasion", 22.5, 28.4), ("initiative", 19.3, 23.0),
+            ("athletics", 34.2, 21.4), ("accuracy", 37.6, 15.0), ("damage", 4.4, 24.0), ("protection", 29.7, 12.05), ("fear", 38.8, 27.2)]
 for key, x, y in STATIONS: m.marks.append({"name": f"station:{key}", "x": x, "y": y})
 m.marks += [{"name": "trial:damage-post", "x": 4.4, "y": 24.0}, {"name": "trial:damage-stand", "x": 5.6, "y": 24.0},
             {"name": "trial:protection-stand", "x": 29.7, "y": 17.3}]

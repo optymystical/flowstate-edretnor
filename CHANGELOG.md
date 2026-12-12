@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.3
+- **Festival markers sit on their props** (the post, the lantern booth, the maze, the throwers' platform, the gallery, the bell, the stage,
+  the judges' table, the spire, the Hall's tent), and each names its test: "The Bell Snatch (Initiative)", with "Ask the GM" or "Closed"
+  under it. The activities' painted names are gone from the map (the markers carry them); the fortune-teller keeps hers.
+- A running trial's marker steps aside, so the Breaking Post's token can stand on its spot.
+
 ## 0.11.2
 - **Fixed: tokens the module makes were invisible on imported scenes.** In Foundry v14 an imported scene's level gets a fresh id, but a
   token made from an actor defaults to the level `defaultLevel0000`, which those scenes don't have. Every token the module creates (the

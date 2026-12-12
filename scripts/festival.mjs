@@ -16,27 +16,27 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": 
 const gmIds = () => game.users.filter(u => u.isGM).map(u => u.id);
 const roll = async f => (await new Roll(f).evaluate()).total;
 
-// Where the markers and trial spots are, in squares (dev/maps/market.py STATIONS and "trial:" marks must match).
+// Where the markers (each on its activity's prop) and trial spots are, in squares (dev/maps/market.py STATIONS and "trial:" marks must match).
 export const STATIONS = {
-  spot: { name: "The Lantern Hunt", test: "Spot (Perception)", kind: "check", check: "Perception", token: "perception", tokenName: "Lantern Token", at: [6.0, 29.2],
+  spot: { name: "The Lantern Hunt", short: "Spot", test: "Spot (Perception)", kind: "check", check: "Perception", token: "perception", tokenName: "Lantern Token", at: [4.5, 27.3],
     blurb: "Paper lanterns hidden through the old quarter. Find them before the other two do." },
-  stealth: { name: "Hedge Maze Hide-and-Seek", test: "Stealth", kind: "check", check: "Stealth", token: "stealth", tokenName: "Hedge Token", at: [11.7, 21.6],
+  stealth: { name: "Hedge Maze Hide-and-Seek", short: "Stealth", test: "Stealth", kind: "check", check: "Stealth", token: "stealth", tokenName: "Hedge Token", at: [11.7, 25.3],
     blurb: "Hide in the maze; the seekers count to fifty." },
-  deception: { name: "The Masquerade", test: "Deception", kind: "check", check: "Deception", token: "deception", tokenName: "Mask Token", at: [32.2, 22.7],
+  deception: { name: "The Masquerade", short: "Deception", test: "Deception", kind: "check", check: "Deception", token: "deception", tokenName: "Mask Token", at: [29.7, 23.1],
     blurb: "Fool three judges about who's behind your mask." },
-  persuasion: { name: "The Crier's Stage", test: "Persuasion", kind: "check", check: "Persuasion", token: "persuasion", tokenName: "Crier's Token", at: [26.0, 25.3],
+  persuasion: { name: "The Crier's Stage", short: "Persuasion", test: "Persuasion", kind: "check", check: "Persuasion", token: "persuasion", tokenName: "Crier's Token", at: [22.5, 28.4],
     blurb: "Win the crowd's vote with a speech or a story." },
-  initiative: { name: "The Bell Snatch", test: "Initiative", kind: "check", check: "Initiative", token: "initiative", tokenName: "Bell Token", at: [21.9, 22.9],
+  initiative: { name: "The Bell Snatch", short: "Initiative", test: "Initiative", kind: "check", check: "Initiative", token: "initiative", tokenName: "Bell Token", at: [19.3, 23.0],
     blurb: "A bell drops; the first hand on it wins." },
-  athletics: { name: "The Climbing Spire", test: "Athletics", kind: "check", check: "Athletics", token: "athletics", tokenName: "Spire Token", at: [36.1, 21.4],
+  athletics: { name: "The Climbing Spire", short: "Athletics", test: "Athletics", kind: "check", check: "Athletics", token: "athletics", tokenName: "Spire Token", at: [34.2, 21.4],
     blurb: "A greased festival pole topped with ribbons." },
-  accuracy: { name: "The Shooting Gallery", test: "Attack roll", kind: "attack", token: "attack", tokenName: "Feather Token", at: [32.4, 13.4], ammo: 20,
+  accuracy: { name: "The Shooting Gallery", short: "Attack roll", test: "Attack roll", kind: "attack", token: "attack", tokenName: "Feather Token", at: [37.6, 15.0], ammo: 20,
     blurb: "Static targets, a taste of Round 1. Weapons, spells or Wonders: anything that makes an attack roll." },
-  damage: { name: "The Breaking Post", test: "Damage in one round", kind: "damage", token: "damage", tokenName: "Anvil Token", at: [6.2, 22.4],
+  damage: { name: "The Breaking Post", short: "Damage", test: "Damage in one round", kind: "damage", token: "damage", tokenName: "Anvil Token", at: [4.4, 24.0],
     blurb: "One round to do as much damage as you can to an iron-banded post. The two regulars before you set the marks to beat." },
-  protection: { name: "The Barrage", test: "Damage taken in one round", kind: "protection", token: "protection", tokenName: "Bulwark Token", at: [31.3, 18.9],
+  protection: { name: "The Barrage", short: "Protection", test: "Damage taken in one round", kind: "protection", token: "protection", tokenName: "Bulwark Token", at: [29.7, 12.05],
     blurb: "Take your round to prepare, then stand in the chalk circle while the throwers let fly: three padded shots, no dodging. Least damage taken wins." },
-  fear: { name: "The Hall of Old Fears", test: "Resisting Fear (Con, Will or Build)", kind: "fear", token: "fear", tokenName: "Ember Token", at: [38.8, 23.9],
+  fear: { name: "The Hall of Old Fears", short: "Fear", test: "Resisting Fear (Con, Will or Build)", kind: "fear", token: "fear", tokenName: "Ember Token", at: [38.8, 27.2],
     blurb: "A haunted walk staged with Mental effects. Each room is worse than the last; the last one still inside wins." }
 };
 const TRIAL_SPOTS = { damagePost: [4.4, 24.0], damageStand: [5.6, 24.0], protectionStand: [29.7, 17.3] };
@@ -50,7 +50,8 @@ const DEFAULT = { open: true, stations: {}, cut: false, cup: 0 };
 export function registerFestivalSettings() {
   game.settings.register(MODULE_ID, "festival", { scope: "world", config: false, type: Object, default: DEFAULT,
     onChange: () => { drawStations(); FestivalPanel.instance?.render(); } });
-  game.settings.register(MODULE_ID, "festivalTrial", { scope: "world", config: false, type: Object, default: {} });
+  game.settings.register(MODULE_ID, "festivalTrial", { scope: "world", config: false, type: Object, default: {},
+    onChange: () => { drawStations(); FestivalPanel.instance?.render(); } });
 }
 const state = () => ({ ...DEFAULT, ...foundry.utils.deepClone(game.settings.get(MODULE_ID, "festival") ?? {}) });
 const save = s => game.settings.set(MODULE_ID, "festival", s);
@@ -113,7 +114,9 @@ export function drawStations() {
   layer.eventMode = "passive"; layer.zIndex = 900;
   const s = state();
   const ring = { open: 0x5cb85c, ask: 0xe0a030, closed: 0x6a6a6a };
+  const busy = trialState().key;
   for (const [key, st] of Object.entries(STATIONS)) {
+    if (key === busy) continue;                         // a running trial's marker steps aside (the Breaking Post stands on its spot)
     const mode = modeOf(key, s);
     const c = new PIXI.Container();
     c.position.set(st.at[0] * G, st.at[1] * G);
@@ -124,7 +127,7 @@ export function drawStations() {
     else g.circle(0, 0, 24).fill({ color: 0x2a2418, alpha: 0.92 }).stroke({ width: 6, color: ring[mode] }).circle(0, 0, 9).fill({ color: 0xc9a45c });
     c.addChild(g);
     const T = foundry.canvas?.containers?.PreciseText ?? globalThis.PreciseText ?? PIXI.Text;
-    const label = new T(`${st.name}${mode === "closed" ? " (closed)" : mode === "ask" ? " (ask the GM)" : ""}`, new PIXI.TextStyle({
+    const label = new T(`${st.name} (${st.short})${mode === "closed" ? "\nClosed" : mode === "ask" ? "\nAsk the GM" : ""}`, new PIXI.TextStyle({
       fontFamily: ["Signika", "serif"], fontSize: 20, fontWeight: "bold", fill: "#f4ead2", stroke: "#1e1812", strokeThickness: 5, align: "center" }));
     label.anchor?.set(0.5, 0); label.y = 28;
     c.addChild(label);
