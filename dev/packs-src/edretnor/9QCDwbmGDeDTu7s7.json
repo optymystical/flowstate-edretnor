@@ -21114,7 +21114,7 @@
       "name": "Round 3: Rail Panel",
       "type": "script",
       "scope": "global",
-      "img": "icons/environment/settlement/fence-wooden-gate.webp",
+      "img": "modules/flowstate-edretnor/assets/tokens/kings_guard_halberdier.png",
       "command": "const api = game.modules.get(\"flowstate-edretnor\")?.api;\nif (!api) ui.notifications.error(\"Enable the Flow State: The Fall of Edretnor module first.\");\nelse await api.openRound2Panel();",
       "folder": "UYiaWAbm8KJ3EGQ0",
       "sort": 160,

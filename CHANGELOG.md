@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.2
+- The shop tokens are placed on a Festival Market scene imported with 0.10.0 too (the spots are built into the module), and the console
+  says how many were placed.
+- The Round 3: Rail Panel macro's icon was missing in v14; it uses the Halberdier token now.
+
 ## 0.10.1
 - **Shop tokens** are placed on the Festival Market by the module (after import, whenever a GM opens the world, and with Setup and
   Market Morning) instead of being baked into the scene: Foundry v14's import dropped them. Tokens already there aren't doubled.

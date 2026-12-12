@@ -19,6 +19,9 @@ const roll = async f => (await new Roll(f).evaluate()).total;
 // ---- the festival market's shops (src/actors/shops.mjs; the system's game.flowstate.shops, 0.107+) ----
 const shopActor = key => game.actors.find(a => a.type === "shop" && a.flags?.[MODULE_ID]?.shop === key);
 
+// Where the shop tokens go on the Festival Market, in pixels (the "token:" marks in dev/maps/market.py; the 0.10.1 scene also carries them
+// in its flags). Used when a scene from 0.10.0 doesn't have them.
+const SHOP_SPOTS = [{ shop: "market", x: 420, y: 1430 }, { shop: "market", x: 1420, y: 1980 }, { shop: "smith", x: 600, y: 430 }, { shop: "jeweler", x: 1700, y: 350 }, { shop: "apothecary", x: 2650, y: 350 }, { shop: "watch", x: 3720, y: 450 }];
 /**
  * Put the shops' tokens on the Festival Market scene at their spots (the scene's flags.<module>.shopTokens), skipping any already there.
  * Runs after import, on a GM's ready, and with Setup and Market Morning. Returns how many it placed.
@@ -26,7 +29,8 @@ const shopActor = key => game.actors.find(a => a.type === "shop" && a.flags?.[MO
 export async function placeShopTokens({ notify = false } = {}) {
   if (!game.user.isGM) return 0;
   const scene = game.scenes.find(s => s.flags?.[MODULE_ID]?.market);
-  const spots = scene?.flags[MODULE_ID].shopTokens ?? [];
+  if (!scene) { if (notify) ui.notifications.warn("Edretnor: the Festival Market scene isn't in this world."); return 0; }
+  const spots = scene.flags[MODULE_ID].shopTokens ?? SHOP_SPOTS;
   const data = [];
   for (const { shop, x, y } of spots) {
     const actor = shopActor(shop); if (!actor) continue;
@@ -35,6 +39,7 @@ export async function placeShopTokens({ notify = false } = {}) {
     data.push(td.toObject());
   }
   if (data.length) await scene.createEmbeddedDocuments("Token", data);
+  console.log(`${MODULE_ID} | shop tokens: ${data.length} placed, ${spots.length - data.length} already there or without a shop`);
   if (notify) ui.notifications.info(data.length ? `Edretnor: placed ${data.length} shop tokens on the Festival Market.` : "Edretnor: the shop tokens are already on the Festival Market.");
   return data.length;
 }
