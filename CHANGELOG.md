@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.12.0
+- **The fortune-teller** (a marker on her tent): a player asks any question and pays 20 shards; the GM gets the question and deals three
+  cards (a fixed spread, or any three); the player reads them in order with Spot at DC 5, 10 and 15, and a miss ends the reading. Each
+  result is whispered to the GM with the card's meaning. No prize; the GM says what a read card shows.
+- **Her deck:** twenty cards, one per Mental domain (ten Dream, ten Nightmare), each with a short, vague meaning; one fixed spread (Dark,
+  Below, Fortune) for any question about the tournament, the festival, the city's future or the king. The festival journal gains
+  *Appendix: the fortune-teller*.
+- The map's "Fortune-Teller" label is gone (her marker carries the name).
+
 ## 0.11.3
 - **Festival markers sit on their props** (the post, the lantern booth, the maze, the throwers' platform, the gallery, the bell, the stage,
   the judges' table, the spire, the Hall's tent), and each names its test: "The Bell Snatch (Initiative)", with "Ask the GM" or "Closed"

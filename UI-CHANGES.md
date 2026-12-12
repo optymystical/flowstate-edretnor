@@ -3,6 +3,11 @@
 New or changed UI in this module, newest first, for the UI designer. (The designer is working on the core system for now; this list is kept
 so module UI can be handed over later.)
 
+## 0.12.0 (2026-12-12)
+- **Fortune-teller** (new): a question prompt (player), a dealing dialog (GM: a fixed-spread select and three card selects), and a reading
+  window with three cards drawn in HTML (`.edr-card`: blue gradient for Dream, purple for Nightmare, gold border) and a Read button on the
+  next card.
+
 ## 0.11.3 (2026-12-12)
 - **Festival activity markers** moved onto their props; the label is now "<name> (<test>)", with the state ("Ask the GM", "Closed") on a
   second line. The map no longer paints the activity names.

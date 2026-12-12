@@ -36,9 +36,42 @@ export const STATIONS = {
     blurb: "One round to do as much damage as you can to an iron-banded post. The two regulars before you set the marks to beat." },
   protection: { name: "The Barrage", short: "Protection", test: "Damage taken in one round", kind: "protection", token: "protection", tokenName: "Bulwark Token", at: [29.7, 12.05],
     blurb: "Take your round to prepare, then stand in the chalk circle while the throwers let fly: three padded shots, no dodging. Least damage taken wins." },
+  fortune: { name: "The Fortune-Teller", short: "Tarot", test: "A reading: Spot to read each card (DC 5, then 10, then 15)", kind: "fortune", token: null, tokenName: null, at: [31.1, 27.9], fee: 20,
+    blurb: "Ask her anything. She turns three cards from a domain deck and says nothing you can hold her to." },
   fear: { name: "The Hall of Old Fears", short: "Fear", test: "Resisting Fear (Con, Will or Build)", kind: "fear", token: "fear", tokenName: "Ember Token", at: [38.8, 27.2],
     blurb: "A haunted walk staged with Mental effects. Each room is worse than the last; the last one still inside wins." }
 };
+// The fortune-teller's deck: one card for each Mental domain (system wonders, 10 Dream and 10 Nightmare). The meanings are vague on
+// purpose; a reading is never a certainty, since the party can change what's coming.
+export const DECK = {
+  life: { name: "Life", dream: true, means: "Something lives that might not have. Healing; a life spared; a debt of breath." },
+  order: { name: "Order", dream: true, means: "A rule holds, or a promise is kept. Structure; the law; things in their place." },
+  beyond: { name: "Beyond", dream: true, means: "A door outward. Distance, a journey, a sign from far away, a view from above." },
+  creation: { name: "Creation", dream: true, means: "Something is made. An answer built rather than found; a new beginning by hand." },
+  peace: { name: "Peace", dream: true, means: "A truce, or the calm before or after. A hand offered; a quarrel that can end." },
+  light: { name: "Light", dream: true, means: "Truth comes out. Something seen clearly; a secret that won't stay one." },
+  adaptation: { name: "Adaptation", dream: true, means: "Bend so you don't break. Change to survive; the plan that has to give way." },
+  earth: { name: "Earth", dream: true, means: "Solid ground. Home, foundations, endurance; what holds when the rest moves." },
+  growth: { name: "Growth", dream: true, means: "Small becomes large. Patience rewarded; something tended slowly." },
+  fortune: { name: "Fortune", dream: true, means: "The wheel turns. Luck, chance; nothing about the outcome is fixed yet." },
+  death: { name: "Death", dream: false, means: "An ending. Something has to finish so something else can start." },
+  chaos: { name: "Chaos", dream: false, means: "It comes apart. The unexpected; plans that won't survive the day." },
+  below: { name: "Below", dream: false, means: "What's under. Buried things, hidden depths, a way down." },
+  destruction: { name: "Destruction", dream: false, means: "Something breaks, by force. Fire, a fall, a wall that won't stand." },
+  war: { name: "War", dream: false, means: "Sides are drawn. A fight coming; a rival; blood owed." },
+  dark: { name: "Dark", dream: false, means: "What's hidden stays hidden. Night; a secret kept; a face behind a mask." },
+  perfection: { name: "Perfection", dream: false, means: "One purpose, flawless and cruel. Obsession; the price of being the best." },
+  sea: { name: "Sea", dream: false, means: "A tide that won't be held. Depths, drowning, being carried away." },
+  stagnation: { name: "Stagnation", dream: false, means: "Nothing changes. Waiting too long; a habit that becomes a cage." },
+  ruin: { name: "Ruin", dream: false, means: "After the fall. Loss, and what's left standing in it." }
+};
+// Fixed spreads: the same three cards for the same question, every time (the festival journal's fortune-teller page).
+export const SPREADS = {
+  city: { name: "The tournament, the festival or the city's future", cards: ["dark", "below", "fortune"],
+    lines: ["A dark moon is rising over the lanterns.", "What waits under the stones is already awake.", "The wheel hasn't stopped. Hands can still turn it."] }
+};
+const FORTUNE_DCS = [5, 10, 15];
+
 const TRIAL_SPOTS = { damagePost: [4.4, 24.0], damageStand: [5.6, 24.0], protectionStand: [29.7, 17.3] };
 // The regulars' fixed bands (tune from play): damage dealt in one round to the post (fixed dodge 6), damage taken from the Barrage.
 export const BANDS = { damage: "5d20", protection: "6d10", shots: 3, shot: "3d10", fearRooms: [10, 15, 20, 25, 30], rivalCheck: "1d12", rivalFear: "1d30" };
@@ -79,6 +112,7 @@ async function handle(type, data, from) {
     return DialogV2.confirm({ window: { title: "Festival activity" }, rejectClose: false,
       content: `<p><strong>${esc(user?.name)}</strong> wants <strong>${esc(data.actor)}</strong> to try <strong>${esc(st?.name)}</strong> (${esc(st?.test)}). Allow it?</p>` });
   }
+  if (type === "fortune") return dealCards(data, user);
   if (type === "trial") return startTrial(data.key, data.actorUuid, from);
   if (type === "finish") return finishTrial();
   if (type === "cup") { const s = state(); s.cup = (s.cup ?? 0) + 1; await save(s); return s.cup; }
@@ -171,10 +205,11 @@ export async function openStation(key) {
   const won = wonBy(actor).includes(key);
   const go = await DialogV2.confirm({ window: { title: st.name, icon: "fa-solid fa-flag" }, rejectClose: false, yes: { label: "Enter" }, no: { label: "Not now" },
     content: `<p><em>${esc(st.blurb)}</em></p><p><strong>Tests:</strong> ${esc(st.test)}.</p>
-      <p><strong>Prize:</strong> 50 shards and a ${esc(st.tokenName)} (Advantage on that kind of roll, 3 uses)${st.ammo ? `, plus ${st.ammo} ammunition` : ""}.
-      ${won ? `<br><strong>${esc(actor.name)} has already won this one:</strong> play for fun, no prize.` : ""}</p>
-      ${mode === "ask" && !game.user.isGM ? "<p>The GM will be asked first.</p>" : ""}` });
+      ${st.fee ? `<p><strong>Her fee:</strong> ${st.fee} shards, paid when she turns the cards.</p>` : `<p><strong>Prize:</strong> 50 shards and a ${esc(st.tokenName)} (Advantage on that kind of roll, 3 uses)${st.ammo ? `, plus ${st.ammo} ammunition` : ""}.
+      ${won ? `<br><strong>${esc(actor.name)} has already won this one:</strong> play for fun, no prize.` : ""}</p>`}
+      ${mode === "ask" && !game.user.isGM && !st.fee ? "<p>The GM will be asked first.</p>" : ""}` });
   if (!go) return;
+  if (st.kind === "fortune") return askFortune(actor, key);
   if (mode === "ask" && !game.user.isGM) {
     const ok = await askGM("ask", { key, actor: actor.name });
     if (!ok) return ui.notifications.info(`The GM said not now (${st.name}).`);
@@ -263,6 +298,83 @@ async function hallOfFears(actor, key) {
     <table><tr><th>Room</th><th>Needs</th><th>${name(0)}</th><th>${name(1)}</th><th>${name(2)}</th></tr>${rows.join("")}</table>
     <p><strong>${winner === 0 ? `${name(0)} wins!` : `${name(winner ?? 1)} is the last one in.`}</strong></p>`);
   if (winner === 0) await award(actor, key);
+}
+
+/* ---------------- the fortune-teller ---------------- */
+const cardHTML = (key, extra = "") => { const c = DECK[key]; return `<div class="edr-card ${c?.dream ? "dream" : "nightmare"}"><div class="edr-card-kind">${c?.dream ? "Dream" : "Nightmare"}</div><div class="edr-card-name">${esc(c?.name ?? key)}</div>${extra}</div>`; };
+const CARD_CSS = `<style>.edr-cards { display: flex; gap: 8px; justify-content: center; margin: 6px 0; }
+  .edr-card { width: 120px; min-height: 170px; border-radius: 8px; padding: 8px; text-align: center; display: flex; flex-direction: column; justify-content: space-between;
+    border: 3px solid #c9a45c; box-shadow: inset 0 0 0 2px #2a2418; color: #f4ead2; font-family: Signika, serif; }
+  .edr-card.dream { background: linear-gradient(160deg, #3a5a8a, #1e2c48); } .edr-card.nightmare { background: linear-gradient(160deg, #5a2a5a, #241228); }
+  .edr-card-kind { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; opacity: .8; } .edr-card-name { font-size: 20px; font-weight: bold; }
+  .edr-card button { width: 100%; } .edr-card .ok { color: #9f9; } .edr-card .no { color: #f99; } .edr-card.unread { filter: saturate(.6); }</style>`;
+
+/** A player asks the fortune-teller a question; the GM deals three cards; the player then tries to read them. */
+async function askFortune(actor, key) {
+  const st = STATIONS[key];
+  const have = Number(actor.system.currency?.c0) || 0;
+  if (have < st.fee) return ui.notifications.warn(`${actor.name} needs ${st.fee} shards for a reading.`);
+  const question = await DialogV2.prompt({ window: { title: st.name }, rejectClose: false,
+    content: `<p>What does ${esc(actor.name)} ask her?</p><textarea name="q" rows="3" style="width:100%"></textarea><p><small>Only you and the GM see the question.</small></p>`,
+    ok: { label: "Ask", callback: (e, b) => b.form.elements.q.value.trim() } });
+  if (!question) return;
+  ui.notifications.info("She shuffles the deck...");
+  const res = await askGM("fortune", { actor: actor.name, actorUuid: actor.uuid, question }, 15 * 60000);
+  if (!res?.cards?.length) return ui.notifications.info("She waves you away. No reading today.");
+  await actor.update({ "system.currency.c0": Math.max(0, (Number(actor.system.currency?.c0) || 0) - st.fee) });
+  await ChatMessage.create({ speaker: { alias: st.name }, whisper: [...new Set([...gmIds(), game.user.id])],
+    content: `<div class="edr-festival"><p><strong>${esc(actor.name)}</strong> asks: <em>${esc(question)}</em></p><p>She turns three cards: <strong>${res.cards.map(k => esc(DECK[k]?.name ?? k)).join(", ")}</strong>${res.spread ? ` (the ${esc(SPREADS[res.spread]?.name ?? "")} spread)` : ""}.</p></div>` });
+  new FortuneReading(actor, question, res.cards, res.spread).render({ force: true });
+}
+
+/** The GM's side: three cards for the question (a fixed spread, or any three), or turn them away. */
+async function dealCards(data, user) {
+  const opts = Object.entries(DECK).map(([k, c]) => `<option value="${k}">${esc(c.name)} (${c.dream ? "Dream" : "Nightmare"})</option>`).join("");
+  const sel = i => `<div class="form-group"><label>Card ${i + 1} (DC ${FORTUNE_DCS[i]})</label><select name="c${i}">${opts}</select></div>`;
+  const spreads = Object.entries(SPREADS).map(([k, sp]) => `<option value="${k}">${esc(sp.name)}: ${sp.cards.map(c => DECK[c].name).join(", ")}</option>`).join("");
+  const out = await DialogV2.wait({ window: { title: "The Fortune-Teller: deal three cards" }, rejectClose: false, position: { width: 480 },
+    content: `<p><strong>${esc(user?.name)}</strong> asks for <strong>${esc(data.actor)}</strong>:</p><blockquote>${esc(data.question)}</blockquote>
+      <div class="form-group"><label>Fixed spread</label><select name="spread"><option value="">None: deal the three below</option>${spreads}</select></div>
+      ${[0, 1, 2].map(sel).join("")}
+      <p><small>A fixed spread overrides the three cards. Meanings and the spreads' lines are in the festival journal (Appendix: the fortune-teller).
+      The player reads the cards in order (Spot, DC 5, 10, 15); a miss ends the reading. Each result comes back to you to answer.</small></p>`,
+    buttons: [{ action: "deal", label: "Deal", default: true, callback: (e, b) => {
+      const f = b.form.elements, spread = f.spread.value;
+      return spread ? { cards: SPREADS[spread].cards, spread } : { cards: [f.c0.value, f.c1.value, f.c2.value], spread: null };
+    } }, { action: "no", label: "Turn them away", callback: () => null }] });
+  return out ?? null;
+}
+
+class FortuneReading extends foundry.applications.api.ApplicationV2 {
+  static DEFAULT_OPTIONS = { tag: "section", classes: ["edretnor-fortune"], window: { title: "The Fortune-Teller's cards", icon: "fa-solid fa-moon" },
+    position: { width: 440, height: "auto" }, actions: { read: FortuneReading.#read } };
+  constructor(actor, question, cards, spread) { super(); Object.assign(this, { actor, question, cards, spread, results: [], over: false }); }
+  async _renderHTML() {
+    const next = this.results.length;
+    const cards = this.cards.map((k, i) => {
+      const r = this.results[i];
+      const extra = r ? `<div class="${r.ok ? "ok" : "no"}">${r.ok ? "Read" : "It blurs"} (${r.roll} vs ${FORTUNE_DCS[i]})</div>`
+        : i === next && !this.over ? `<button data-action="read">Read it (Spot, DC ${FORTUNE_DCS[i]})</button>` : `<div><small>DC ${FORTUNE_DCS[i]}</small></div>`;
+      return cardHTML(k, extra).replace("edr-card ", `edr-card ${r?.ok ? "" : "unread "}`);
+    }).join("");
+    const done = this.over || this.results.length === 3;
+    return `${CARD_CSS}<p><em>${esc(this.question)}</em></p><div class="edr-cards">${cards}</div>
+      <p><small>${done ? "The reading is over. What the cards meant is for the GM to tell." : "Read them in order. Each card is harder to read than the last; miss one and the rest stay closed."}</small></p>`;
+  }
+  _replaceHTML(result, content) { content.innerHTML = result; }
+  static async #read() {
+    const i = this.results.length; if (this.over || i >= 3) return;
+    const roll = await captureResult(this.actor, () => A().rollCheck(this.actor, "Perception", { label: `Reading the ${DECK[this.cards[i]]?.name} card (DC ${FORTUNE_DCS[i]})` }));
+    if (roll === null) return;
+    const ok = roll >= FORTUNE_DCS[i];
+    this.results.push({ ok, roll });
+    if (!ok) this.over = true;
+    const sp = SPREADS[this.spread], line = ok && sp ? `<br>Spread line: <em>${esc(sp.lines[i])}</em>` : "";
+    await ChatMessage.create({ speaker: { alias: "The Fortune-Teller" }, whisper: gmIds(),
+      content: `<div class="edr-festival"><p><strong>${esc(this.actor.name)}</strong> ${ok ? "reads" : "can't read"} card ${i + 1}, <strong>${esc(DECK[this.cards[i]]?.name)}</strong> (${roll} vs DC ${FORTUNE_DCS[i]}).
+        ${ok ? `<br>Meaning: <em>${esc(DECK[this.cards[i]]?.means)}</em>${line}<br>Tell them what they see.` : " The reading ends here."}</p></div>` });
+    this.render();
+  }
 }
 
 /* ---------------- damage and protection: a one-round trial (runs on the GM's client) ---------------- */

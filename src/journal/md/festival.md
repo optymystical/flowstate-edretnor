@@ -137,9 +137,49 @@ Every activity is a contest against two festival regulars, and every character c
 | **The Breaking Post:** an iron-banded post (@Actor[The Breaking Post], fixed dodge 6) | Damage dealt in one round | One round of combat to hit it as hard as possible; the most damage against two regulars' 5d20 wins | Anvil Token: Strengthened on the next outgoing damage |
 | **The Barrage:** padded shots from the throwers' platform | Damage taken in one round | One round to prepare (Wards, Shields, a stance), then 3 shots of 3d10 physical, no dodging; the least damage taken against two regulars' 6d10 wins. Healers restore HP and gear after | Bulwark Token: Weakened on the next incoming damage |
 | **The Hall of Old Fears:** a haunted walk staged with Mental effects | Resisting Fear (Con, Will or Build check) | Rooms needing 10, 15, 20, 25, 30; fail and you flee. Two regulars roll d30s. The last one in wins; if everyone left fails a room, the highest roll does | Ember Token |
-| **The Fortune-Teller's Tent** | — | No contest and no prize (for now). She's hiding something: a hint for the crawl, and foreshadowing. She also brings up Paan's severed finger without being asked (a hint for the hunt's temple). | — |
+| **The Fortune-Teller's Tent** | A reading | No contest and no prize. A player asks her anything (20 shards); you deal three cards; they try to read them. See Appendix: the fortune-teller | — |
 
 > **GM note:** the Breaking Post and the Barrage run as a one-round combat on the market scene, one at a time. The character's token has to be on the scene; it's moved to the post or the chalk circle, and the round ends when the player ends their turn. Energy and anything else spent stays spent.
+
+## Appendix: the fortune-teller
+She reads a deck of twenty cards, one for each domain a Mental draws on: ten Dream, ten Nightmare. Decks like hers turn up across Uropia, always with the same twenty faces (and, if more domains are ever found, more cards). Her readings are true the way weather is true: they point, they never promise. The party can still change what's coming, so nothing she says is a certainty, and she never says it as one.
+
+> **In Foundry:** a player clicks her tent, types a question and pays **20 shards**. You get a pop-up with the question: pick a fixed spread, or any three cards, then **Deal** (or turn them away, which costs nothing). The player sees the three cards and reads them in order with **Spot**: **DC 5, then 10, then 15**. A miss ends the reading; the rest stay closed. Each result is whispered to you with the card's meaning. A starting character (d15) reads all three about 2 times in 100.
+
+> **GM note:** what a read card tells the player is yours to say, in her voice: images and riddles, never instructions. For questions about the player's own life, deal whatever feels right and keep the answer personal; the meanings below are a starting point.
+
+**The fixed spread.** Any question about how the tournament will go, the festival, the future of Edretnor, or the king gets the same three cards, every time, from every player.
+
+| Card | DC | What she says when it's read |
+|---|---|---|
+| Dark | 5 | "A dark moon is rising over the lanterns." Something is hidden behind the celebration. |
+| Below | 10 | "What waits under the stones is already awake." The danger is beneath the city, and it's already here. |
+| Fortune | 15 | "The wheel hasn't stopped. Hands can still turn it." It can be stopped, and the party can be the ones to stop it. |
+
+**The deck.**
+
+| Card | Side | Meaning |
+|---|---|---|
+| Life | Dream | Something lives that might not have. Healing; a life spared; a debt of breath. |
+| Order | Dream | A rule holds, or a promise is kept. Structure; the law; things in their place. |
+| Beyond | Dream | A door outward. Distance, a journey, a sign from far away, a view from above. |
+| Creation | Dream | Something is made. An answer built rather than found; a new beginning by hand. |
+| Peace | Dream | A truce, or the calm before or after. A hand offered; a quarrel that can end. |
+| Light | Dream | Truth comes out. Something seen clearly; a secret that won't stay one. |
+| Adaptation | Dream | Bend so you don't break. Change to survive; the plan that has to give way. |
+| Earth | Dream | Solid ground. Home, foundations, endurance; what holds when the rest moves. |
+| Growth | Dream | Small becomes large. Patience rewarded; something tended slowly. |
+| Fortune | Dream | The wheel turns. Luck, chance; nothing about the outcome is fixed yet. |
+| Death | Nightmare | An ending. Something has to finish so something else can start. |
+| Chaos | Nightmare | It comes apart. The unexpected; plans that won't survive the day. |
+| Below | Nightmare | What's under. Buried things, hidden depths, a way down. |
+| Destruction | Nightmare | Something breaks, by force. Fire, a fall, a wall that won't stand. |
+| War | Nightmare | Sides are drawn. A fight coming; a rival; blood owed. |
+| Dark | Nightmare | What's hidden stays hidden. Night; a secret kept; a face behind a mask. |
+| Perfection | Nightmare | One purpose, flawless and cruel. Obsession; the price of being the best. |
+| Sea | Nightmare | A tide that won't be held. Depths, drowning, being carried away. |
+| Stagnation | Nightmare | Nothing changes. Waiting too long; a habit that becomes a cage. |
+| Ruin | Nightmare | After the fall. Loss, and what's left standing in it. |
 
 ## Appendix: rival teams
 | Team | Round 1 | The hunt | The run | Day 4 | In the crawl | Later |

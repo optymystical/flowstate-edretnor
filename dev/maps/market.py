@@ -194,7 +194,6 @@ for k, c in enumerate([(176, 52, 44), (58, 84, 140), (200, 170, 70), (70, 120, 7
     a = k * math.pi / 2 + 0.4; m.line([(34.2, 21.4), (34.2 + 1.6 * math.cos(a), 21.4 + 1.6 * math.sin(a))], c, 0.06, ctx=m.t)
 # the fortune-teller's tent
 tent(m, 29.4, 26.4, 3.4, 3.0, (96, 52, 120), (200, 170, 80))
-text(m, 31.1, 29.85, "Fortune-Teller", 0.28)
 # the Hall of Old Fears
 tent(m, 35.6, 24.6, 6.4, 5.2, (40, 36, 44), (90, 30, 30))
 
@@ -228,12 +227,13 @@ REG = [("The Smith", "shop", [(2, 1), (12, 1), (12, 8.3), (2, 8.3)]),
        ("The Crier's Stage", "activity", [(18.2, 25.8), (26.8, 25.8), (26.8, 30.2), (18.2, 30.2)]),
        ("Masquerade", "activity", [(27.8, 21.6), (31.6, 21.6), (31.6, 23.8), (27.8, 23.8)]),
        ("Climbing Spire", "activity", [(32.9, 20.1), (35.5, 20.1), (35.5, 22.7), (32.9, 22.7)]),
-       ("Fortune-Teller", "story", [(29.4, 26.4), (32.8, 26.4), (32.8, 29.4), (29.4, 29.4)]),
+       ("Fortune-Teller", "activity", [(29.4, 26.4), (32.8, 26.4), (32.8, 29.4), (29.4, 29.4)]),
        ("Hall of Old Fears", "activity", [(35.6, 24.6), (42.0, 24.6), (42.0, 29.8), (35.6, 29.8)])]
 # The festival activities' clickable markers, each on its prop (scripts/festival.mjs STATIONS must match; the markers carry the names, so
 # the activities have no painted labels), and where a trial puts the character.
 STATIONS = [("spot", 4.5, 27.3), ("stealth", 11.7, 25.3), ("deception", 29.7, 23.1), ("persuasion", 22.5, 28.4), ("initiative", 19.3, 23.0),
-            ("athletics", 34.2, 21.4), ("accuracy", 37.6, 15.0), ("damage", 4.4, 24.0), ("protection", 29.7, 12.05), ("fear", 38.8, 27.2)]
+            ("athletics", 34.2, 21.4), ("accuracy", 37.6, 15.0), ("damage", 4.4, 24.0), ("protection", 29.7, 12.05), ("fear", 38.8, 27.2),
+            ("fortune", 31.1, 27.9)]
 for key, x, y in STATIONS: m.marks.append({"name": f"station:{key}", "x": x, "y": y})
 m.marks += [{"name": "trial:damage-post", "x": 4.4, "y": 24.0}, {"name": "trial:damage-stand", "x": 5.6, "y": 24.0},
             {"name": "trial:protection-stand", "x": 29.7, "y": 17.3}]
