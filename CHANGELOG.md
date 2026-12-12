@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.12.1
+- **Nine fixed spreads** for the fortune-teller, one per festival thread: the city's future, the cult, the king, the Final, the rivals, the
+  College and the officials, the missing, the old faith, and the Royal Guard's run. Each has her three lines and what they point to (for
+  the GM); a read card's whisper now carries both.
+
 ## 0.12.0
 - **The fortune-teller** (a marker on her tent): a player asks any question and pays 20 shards; the GM gets the question and deals three
   cards (a fixed spread, or any three); the player reads them in order with Spot at DC 5, 10 and 15, and a miss ends the reading. Each

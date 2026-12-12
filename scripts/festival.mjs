@@ -67,8 +67,33 @@ export const DECK = {
 };
 // Fixed spreads: the same three cards for the same question, every time (the festival journal's fortune-teller page).
 export const SPREADS = {
-  city: { name: "The tournament, the festival or the city's future", cards: ["dark", "below", "fortune"],
-    lines: ["A dark moon is rising over the lanterns.", "What waits under the stones is already awake.", "The wheel hasn't stopped. Hands can still turn it."] }
+  city: { name: "The tournament, the festival, the city's future", asks: "How will the tournament go; will the festival end well; what's coming for Edretnor", cards: ["dark", "below", "fortune"],
+    lines: ["A dark moon is rising over the lanterns.", "What waits under the stones is already awake.", "The wheel hasn't stopped. Hands can still turn it."],
+    points: ["Something is hidden behind the celebration.", "The danger is beneath the city, and it's already here.", "It can be stopped, and the party can be the ones to stop it."] },
+  cult: { name: "The cult, the chalk circles, the preacher, the caravans", asks: "Who's behind the chalk; what's in the caravans; who the preacher is for", cards: ["below", "death", "light"],
+    lines: ["Many hands, one mouth, and it's hungry.", "Chalk on the stones, and the dead will answer it.", "Say it aloud in the square and it loses its teeth."],
+    points: ["The Maw: many cells, one purpose.", "The circles are rites; the dead are part of them.", "Exposing it, loudly and early, is how it's beaten."] },
+  king: { name: "The king, the royal box, the crown", asks: "Is the king all right; what's wrong in the royal box; who rules here", cards: ["order", "dark", "beyond"],
+    lines: ["The crown sits where it should.", "The face beneath it is borrowed.", "The true one watches from somewhere you aren't looking."],
+    points: ["The crown and the Guard are in their places.", "The king in the box is a double.", "The real king is elsewhere, and safe for now."] },
+  final: { name: "The Final, the last round", asks: "What's the last round; what will we face at the end", cards: ["growth", "below", "life"],
+    lines: ["Old roots, new branches.", "You'll go down with nothing in your hands.", "Something is kept alive behind glass, and it isn't grateful."],
+    points: ["The theme.", "It's underground, and the gear is taken at the door.", "The specimen in the night garden."] },
+  rivals: { name: "The other teams, our chances", asks: "Who will beat us; who should we watch; who can we trust", cards: ["war", "perfection", "peace"],
+    lines: ["Four banners, and only one in front.", "The best of them would sooner break than lose.", "A hand offered across the line is worth more than the prize."],
+    points: ["The field is close.", "The favorites: proud and dangerous when they're losing.", "Allies among the rivals (the Fire Walkers, the Halflings) matter later."] },
+  college: { name: "The College apprentices, the Elves, officials", asks: "Can we trust the apprentices; what are the Elves up to", cards: ["dark", "order", "light"],
+    lines: ["The friendliest smile at the table is a mask.", "A seal of office opened the gate.", "Watch who watches the Guard."],
+    points: ["The sleeper among the apprentices.", "An official helped the cult in (the Sympathizer).", "The royal box lead: the Elven official watching the Royal Guard."] },
+  missing: { name: "The missing people, the missing rival", asks: "Where did they go; will they come back", cards: ["below", "stagnation", "fortune"],
+    lines: ["They're closer than the notices say. Under your feet.", "Waiting for the Watch won't bring anyone home.", "Not every story ends where it seems to. Look while you can."],
+    points: ["They're in the city, underground.", "The Watch won't solve it in time.", "Following the lead while it's open is what counts; what's found is yours to decide."] },
+  faith: { name: "The old faith, Paan, the temple, the Fire Walkers", asks: "Is the old faith true; what happened to Paan; why do they hate the Fire Walkers", cards: ["earth", "war", "light"],
+    lines: ["The oldest faith in the city still stands on its own feet.", "The crowd has already picked who to blame.", "Every statue has ten fingers. Count them."],
+    points: ["The old faith is real and rooted.", "Mob justice; the Fire Walkers are the scapegoats.", "The temple's door (the hunt): Paan's severed finger."] },
+  guard: { name: "The Royal Guard, the run's last stretch", asks: "What closes the run; how do we protect our rider", cards: ["order", "destruction", "adaptation"],
+    lines: ["A Guardsman closes the last stretch.", "Steel won't turn what he swings.", "Change what you wear, not how hard you fight."],
+    points: ["Blackwell ends the Protection Run.", "His damage is Supernatural: ordinary armor won't stop it.", "Cold Iron, Silver, Shielding, Wards, Shrouds or temp HP will (the Watch quartermaster)."] }
 };
 const FORTUNE_DCS = [5, 10, 15];
 
@@ -331,7 +356,7 @@ async function askFortune(actor, key) {
 async function dealCards(data, user) {
   const opts = Object.entries(DECK).map(([k, c]) => `<option value="${k}">${esc(c.name)} (${c.dream ? "Dream" : "Nightmare"})</option>`).join("");
   const sel = i => `<div class="form-group"><label>Card ${i + 1} (DC ${FORTUNE_DCS[i]})</label><select name="c${i}">${opts}</select></div>`;
-  const spreads = Object.entries(SPREADS).map(([k, sp]) => `<option value="${k}">${esc(sp.name)}: ${sp.cards.map(c => DECK[c].name).join(", ")}</option>`).join("");
+  const spreads = Object.entries(SPREADS).map(([k, sp]) => `<option value="${k}" title="${esc(sp.asks)}">${esc(sp.name)}: ${sp.cards.map(c => DECK[c].name).join(", ")}</option>`).join("");
   const out = await DialogV2.wait({ window: { title: "The Fortune-Teller: deal three cards" }, rejectClose: false, position: { width: 480 },
     content: `<p><strong>${esc(user?.name)}</strong> asks for <strong>${esc(data.actor)}</strong>:</p><blockquote>${esc(data.question)}</blockquote>
       <div class="form-group"><label>Fixed spread</label><select name="spread"><option value="">None: deal the three below</option>${spreads}</select></div>
@@ -369,7 +394,7 @@ class FortuneReading extends foundry.applications.api.ApplicationV2 {
     const ok = roll >= FORTUNE_DCS[i];
     this.results.push({ ok, roll });
     if (!ok) this.over = true;
-    const sp = SPREADS[this.spread], line = ok && sp ? `<br>Spread line: <em>${esc(sp.lines[i])}</em>` : "";
+    const sp = SPREADS[this.spread], line = ok && sp ? `<br>She says: <em>${esc(sp.lines[i])}</em><br>It points to: ${esc(sp.points[i])}` : "";
     await ChatMessage.create({ speaker: { alias: "The Fortune-Teller" }, whisper: gmIds(),
       content: `<div class="edr-festival"><p><strong>${esc(this.actor.name)}</strong> ${ok ? "reads" : "can't read"} card ${i + 1}, <strong>${esc(DECK[this.cards[i]]?.name)}</strong> (${roll} vs DC ${FORTUNE_DCS[i]}).
         ${ok ? `<br>Meaning: <em>${esc(DECK[this.cards[i]]?.means)}</em>${line}<br>Tell them what they see.` : " The reading ends here."}</p></div>` });

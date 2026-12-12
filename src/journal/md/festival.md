@@ -148,13 +148,81 @@ She reads a deck of twenty cards, one for each domain a Mental draws on: ten Dre
 
 > **GM note:** what a read card tells the player is yours to say, in her voice: images and riddles, never instructions. For questions about the player's own life, deal whatever feels right and keep the answer personal; the meanings below are a starting point.
 
-**The fixed spread.** Any question about how the tournament will go, the festival, the future of Edretnor, or the king gets the same three cards, every time, from every player.
+**The fixed spreads.** A question on one of these threads gets the same three cards every time, from every player. Pick it from the list in the dealing pop-up. The lines are what she says when a card is read; the last column is for you.
 
-| Card | DC | What she says when it's read |
-|---|---|---|
-| Dark | 5 | "A dark moon is rising over the lanterns." Something is hidden behind the celebration. |
-| Below | 10 | "What waits under the stones is already awake." The danger is beneath the city, and it's already here. |
-| Fortune | 15 | "The wheel hasn't stopped. Hands can still turn it." It can be stopped, and the party can be the ones to stop it. |
+*The tournament, the festival, the city's future* ("How will the tournament go; will the festival end well; what's coming for Edretnor")
+
+| Card | DC | She says | It points to |
+|---|---|---|---|
+| Dark | 5 | "A dark moon is rising over the lanterns." | Something is hidden behind the celebration. |
+| Below | 10 | "What waits under the stones is already awake." | The danger is beneath the city, and it's already here. |
+| Fortune | 15 | "The wheel hasn't stopped. Hands can still turn it." | It can be stopped, and the party can be the ones to stop it. |
+
+*The cult, the chalk circles, the preacher, the caravans* ("Who's behind the chalk; what's in the caravans; who the preacher is for")
+
+| Card | DC | She says | It points to |
+|---|---|---|---|
+| Below | 5 | "Many hands, one mouth, and it's hungry." | The Maw: many cells, one purpose. |
+| Death | 10 | "Chalk on the stones, and the dead will answer it." | The circles are rites; the dead are part of them. |
+| Light | 15 | "Say it aloud in the square and it loses its teeth." | Exposing it, loudly and early, is how it's beaten. |
+
+*The king, the royal box, the crown* ("Is the king all right; what's wrong in the royal box; who rules here")
+
+| Card | DC | She says | It points to |
+|---|---|---|---|
+| Order | 5 | "The crown sits where it should." | The crown and the Guard are in their places. |
+| Dark | 10 | "The face beneath it is borrowed." | The king in the box is a double. |
+| Beyond | 15 | "The true one watches from somewhere you aren't looking." | The real king is elsewhere, and safe for now. |
+
+*The Final, the last round* ("What's the last round; what will we face at the end")
+
+| Card | DC | She says | It points to |
+|---|---|---|---|
+| Growth | 5 | "Old roots, new branches." | The theme. |
+| Below | 10 | "You'll go down with nothing in your hands." | It's underground, and the gear is taken at the door. |
+| Life | 15 | "Something is kept alive behind glass, and it isn't grateful." | The specimen in the night garden. |
+
+*The other teams, our chances* ("Who will beat us; who should we watch; who can we trust")
+
+| Card | DC | She says | It points to |
+|---|---|---|---|
+| War | 5 | "Four banners, and only one in front." | The field is close. |
+| Perfection | 10 | "The best of them would sooner break than lose." | The favorites: proud and dangerous when they're losing. |
+| Peace | 15 | "A hand offered across the line is worth more than the prize." | Allies among the rivals (the Fire Walkers, the Halflings) matter later. |
+
+*The College apprentices, the Elves, officials* ("Can we trust the apprentices; what are the Elves up to")
+
+| Card | DC | She says | It points to |
+|---|---|---|---|
+| Dark | 5 | "The friendliest smile at the table is a mask." | The sleeper among the apprentices. |
+| Order | 10 | "A seal of office opened the gate." | An official helped the cult in (the Sympathizer). |
+| Light | 15 | "Watch who watches the Guard." | The royal box lead: the Elven official watching the Royal Guard. |
+
+*The missing people, the missing rival* ("Where did they go; will they come back")
+
+| Card | DC | She says | It points to |
+|---|---|---|---|
+| Below | 5 | "They're closer than the notices say. Under your feet." | They're in the city, underground. |
+| Stagnation | 10 | "Waiting for the Watch won't bring anyone home." | The Watch won't solve it in time. |
+| Fortune | 15 | "Not every story ends where it seems to. Look while you can." | Following the lead while it's open is what counts; what's found is yours to decide. |
+
+*The old faith, Paan, the temple, the Fire Walkers* ("Is the old faith true; what happened to Paan; why do they hate the Fire Walkers")
+
+| Card | DC | She says | It points to |
+|---|---|---|---|
+| Earth | 5 | "The oldest faith in the city still stands on its own feet." | The old faith is real and rooted. |
+| War | 10 | "The crowd has already picked who to blame." | Mob justice; the Fire Walkers are the scapegoats. |
+| Light | 15 | "Every statue has ten fingers. Count them." | The temple's door (the hunt): Paan's severed finger. |
+
+*The Royal Guard, the run's last stretch* ("What closes the run; how do we protect our rider")
+
+| Card | DC | She says | It points to |
+|---|---|---|---|
+| Order | 5 | "A Guardsman closes the last stretch." | Blackwell ends the Protection Run. |
+| Destruction | 10 | "Steel won't turn what he swings." | His damage is Supernatural: ordinary armor won't stop it. |
+| Adaptation | 15 | "Change what you wear, not how hard you fight." | Cold Iron, Silver, Shielding, Wards, Shrouds or temp HP will (the Watch quartermaster). |
+
+Add your own as the campaign goes: each is a name, three cards and three lines (`SPREADS` in `scripts/festival.mjs`, or tell Claude).
 
 **The deck.**
 
