@@ -1,3 +1,4 @@
+import { onLevel } from "./levels.mjs";
 // The festival activities on the Festival Market (project doc festival-layer, "Festival activities"). Each activity is a clickable marker
 // on the market scene. A player clicks it; the GM's setting for that activity (Open, Ask, Closed, on the Festival panel) decides whether
 // it runs. Contests use the system's own rolls, so trees, Festival Tokens and rerolls apply:
@@ -278,7 +279,7 @@ async function startTrial(key, actorUuid, userId) {
     const postActor = game.actors.find(a => a.flags?.[MODULE_ID]?.key === "festival-post");
     if (!postActor) return { error: "The Breaking Post actor is missing: re-import the Adventure." };
     const td = await postActor.getTokenDocument(px(TRIAL_SPOTS.damagePost));
-    [post] = await scene.createEmbeddedDocuments("Token", [td.toObject()]);
+    [post] = await scene.createEmbeddedDocuments("Token", [onLevel(td.toObject(), scene)]);
   }
   const combat = await Combat.create({ scene: scene.id, active: true, flags: { [MODULE_ID]: { trial: key } } });
   await combat.createEmbeddedDocuments("Combatant", [{ tokenId: tok.id, sceneId: scene.id, actorId: actor.id, initiative: 1 }]);

@@ -1,3 +1,4 @@
+import { onLevel } from "./levels.mjs";
 // The Round 3 panel (GM; the protection run, Day 3): the rail pulls the rider 20 ft at the start of every round, the waves come out of
 // their pens on schedule (rounds 3, 6 and 9, Blackwell at 13), and the run's distance is recorded against the cut. The rider acts freely
 // but can only step sideways, up to 10 ft either side of the rail; Force can't move them. (Settings and flags keep the old "round2" keys.)
@@ -47,7 +48,7 @@ async function spawn(s, wave) {
     const a = actorFor(key); if (!a) continue;
     const [x, y] = spots[i]; const w = a.prototypeToken.width * G;
     const td = await a.getTokenDocument({ x: Math.round(x * G - w / 2), y: Math.round(y * G - w / 2) });
-    data.push(foundry.utils.mergeObject(td.toObject(), { flags: { [MODULE_ID]: { round2Wave: wave.round } } }));
+    data.push(onLevel(foundry.utils.mergeObject(td.toObject(), { flags: { [MODULE_ID]: { round2Wave: wave.round } } }), sc));
   }
   const made = await sc.createEmbeddedDocuments("Token", data);
   if (wave.pen) await openPen(wave.pen);

@@ -1,4 +1,5 @@
 // The GM's setup tools: roll a run's variables, stock the festival market's shops each morning, and the Conservatory's lights.
+import { onLevel, offLevel } from "./levels.mjs";
 import { draw, findTable, newCrawl } from "./crawl-panel.mjs";
 import { drawRun } from "./round1.mjs";
 
@@ -41,8 +42,9 @@ export async function placeShopTokens({ notify = false } = {}) {
     const spots = SHOP_SPOTS.filter(p => p.shop === key), have = scene.tokens.filter(t => t.actorId === actor.id);
     for (const [i, { x, y }] of spots.entries()) {
       const t = have[i];
-      if (!t) create.push((await actor.getTokenDocument({ x, y })).toObject());
-      else if (relayout) update.push({ _id: t.id, x, y, displayName: CONST.TOKEN_DISPLAY_MODES.ALWAYS });
+      if (!t) create.push(onLevel((await actor.getTokenDocument({ x, y })).toObject(), scene));
+      else if (relayout) update.push({ _id: t.id, x, y, displayName: CONST.TOKEN_DISPLAY_MODES.ALWAYS, ...(offLevel(t, scene) ? onLevel({}, scene) : {}) });
+      else if (offLevel(t, scene)) update.push(onLevel({ _id: t.id }, scene));     // made before 0.11.2 on a level this scene doesn't have
     }
     if (relayout) remove.push(...have.slice(spots.length).map(t => t.id));
   }

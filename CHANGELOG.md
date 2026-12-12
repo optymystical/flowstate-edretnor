@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.2
+- **Fixed: tokens the module makes were invisible on imported scenes.** In Foundry v14 an imported scene's level gets a fresh id, but a
+  token made from an actor defaults to the level `defaultLevel0000`, which those scenes don't have. Every token the module creates (the
+  shop tokens, Round 1's launches, Round 3's waves, the Breaking Post) now goes on its scene's own level (`scripts/levels.mjs`), and shop
+  tokens already stranded on a missing level are moved onto the real one when a GM opens the world.
+
 ## 0.11.1
 - **Needs Flow State 0.109.0 or later.** Festival prizes are the system's own Festival Token for each kind (Damage and Protection
   included, so the Anvil and Bulwark Tokens work from the first use); the activities read results straight from the system's rolls.

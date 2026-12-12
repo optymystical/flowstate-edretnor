@@ -1,3 +1,4 @@
+import { onLevel } from "./levels.mjs";
 // The Round 1 panel (GM): draw the run's line-up, launch each projectile into the flight lane at the top of a round, fly it across the
 // field one step per turn (so Mark and the like trigger), record whether the party got it, and keep the score.
 const MODULE_ID = "flowstate-edretnor";
@@ -86,7 +87,7 @@ export async function launch(key, { count = 1, hidden = false, at = null, flight
   const data = [];
   for (const [x, y] of spots) {
     const t = await actor.getTokenDocument({ x: Math.round(x * G - w / 2), y: Math.round(y * G - w / 2), hidden, elevation: ELEVATION });
-    const obj = foundry.utils.mergeObject(t.toObject(), { flags: { [MODULE_ID]: { round1Launch: key, turn: turnKey(), flight } } });
+    const obj = onLevel(foundry.utils.mergeObject(t.toObject(), { flags: { [MODULE_ID]: { round1Launch: key, turn: turnKey(), flight } } }), scene);
     if (!actor.prototypeToken.actorLink) obj.delta = foundry.utils.mergeObject(obj.delta ?? {}, { system: { hp: hpUpd } });
     data.push(obj);
   }
