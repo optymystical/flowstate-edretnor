@@ -262,9 +262,13 @@ export function registerRound1Hooks() {
       splitNow().catch(err => console.error(`${MODULE_ID} | Round 1`, err));
   });
   // Projectiles are objects: they never fall Unconscious or Prone (the Pain Threshold doesn't apply to them).
+  // The system's Object tick (0.107) keeps every projectile out of Unconscious and Prone. Two gaps are left: no projectile sleeps (Dormant), and
+  // the Wardwing, which stays living for Wither and Slashing, isn't an object, so it is kept up here.
   Hooks.on("preCreateActiveEffect", effect => {
-    const actor = effect.parent;
-    if (actor?.flags?.[MODULE_ID]?.projectile && [...(effect.statuses ?? [])].some(s => ["unconscious", "prone", "dormant"].includes(s))) return false;
+    const actor = effect.parent, key = actor?.flags?.[MODULE_ID]?.projectile;
+    if (!key) return;
+    const blocked = key === "wardwing" ? ["unconscious", "prone", "dormant"] : ["dormant"];
+    if ([...(effect.statuses ?? [])].some(s => blocked.includes(s))) return false;
   });
 }
 

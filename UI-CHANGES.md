@@ -3,6 +3,12 @@
 New or changed UI in this module, newest first, for the UI designer. (The designer is working on the core system for now; this list is kept
 so module UI can be handed over later.)
 
+## 0.10.0 (2026-12-12)
+- **Journal callouts** (unchanged styles) are now used in every journal, not just Round 1.
+- **Shop tokens** (new art, `assets/tokens/shop_*.png`): five round tokens in the monster-token frame with a gold ring, for the festival
+  market's shops. The shop window itself is the core system's.
+- **The Festival Market scene** (new map, `assets/scenes/festival-market.webp`): labels are painted into the art.
+
 ## 0.9.0 (2026-12-07)
 - **Journal callouts** (`styles/edretnor.css`, new): three boxed styles in journal pages: *Read aloud* (parchment, serif italic), *GM note*
   (red edge) and *In Foundry* (blue edge). Written in Markdown as a blockquote opening with `**Read aloud:**`, `**GM note:**` or `**In Foundry:**`.

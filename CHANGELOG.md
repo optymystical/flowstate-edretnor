@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.10.0
+- **Needs Flow State 0.107.0 or later** (objects and shops).
+- **The Festival Market** (new scene): Edretnor's town square during the festival, with the smith, the jeweler, the apothecary and the
+  Watch post along the north side, the market stalls, the fountain, and the square's festival activities (the shooting gallery,
+  arm-wrestling, the drinking horn, the bell snatch, the crier's stage, the masquerade judges, the climbing spire, the fortune-teller and
+  the Hall of Old Fears), each marked with a Region for later.
+- **Shops** (system Shop actors, with tokens on the scene; players double-click to trade): *The Festival Market* (orders anything Common
+  up to Grade 20; ammunition always in stock), *The Smith* (the Uncommon rack; regrades and repairs Common and Uncommon gear up to
+  Grade 20), *The Jeweler*, *The Apothecary* (Greater potions on show, by commission) and *The Watch Quartermaster* (closed until the
+  third Round 3 Scout result). New shop tokens.
+- **Market Morning** now stocks the shops instead of whispering a list: the smith's rack (4 draws, no repeats, Grade 5), the jeweler's
+  1d3 gems and the apothecary's potions. The Setup macro does it for Day 1. The market tables name their catalog items, through new
+  inner tables (*The Market: stock*), so a shop's own Restock button works too.
+- **Import** also switches shop prices to the Market formula.
+- **Round 1 projectiles are objects** (the system's Object tick): no Pain Threshold, never Unconscious or Prone, not living. The Wardwing
+  stays living. The module's own guard now only keeps projectiles from going Dormant (and the Wardwing out of Unconscious and Prone).
+- **Journals:** every journal is in the run-book layout (1. At a glance, 2. Before the session, then running it, how it ends, and
+  appendices), with read-aloud, GM-note and In Foundry boxes. *Start Here* is now Markdown like the rest. The festival journal gains a
+  page on the market and its shops.
+- **Fixed:** scene thumbnails and background colour were lost to a comment since 0.4.1.
+
 ## 0.9.0
 - **Round 1 re-tuned** from the first full playtest (the Friday party): values raised (several at 8+, which a d15 can't crit), health
   re-fitted so the whole party succeeds about 70–90% of the time, ramping up across the ten, and scaled to the party (most launches:

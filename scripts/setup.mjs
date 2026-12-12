@@ -1,4 +1,4 @@
-// The GM's setup tools: roll a run's variables, the market's morning stock, and the Conservatory's lights.
+// The GM's setup tools: roll a run's variables, stock the festival market's shops each morning, and the Conservatory's lights.
 import { draw, findTable, newCrawl } from "./crawl-panel.mjs";
 import { drawRun } from "./round1.mjs";
 
@@ -16,14 +16,57 @@ async function quiet(key, n = 1, { reset = false } = {}) {
 }
 const roll = async f => (await new Roll(f).evaluate()).total;
 
-/** The market's stock for one morning: the Uncommon rack, the jeweler and the apothecary. */
+// ---- the festival market's shops (src/actors/shops.mjs; the system's game.flowstate.shops, 0.107+) ----
+const shopActor = key => game.actors.find(a => a.type === "shop" && a.flags?.[MODULE_ID]?.shop === key);
+
+/** The stock rows one drawn result stands for: its own flags.flowstate.shop, an inner table rolled, or an Item to copy. */
+async function rowsOf(result) {
+  const want = result.flags?.flowstate?.shop;
+  if (want?.key) return [{ key: want.key, grade: want.grade ?? 1, quantity: want.quantity ?? 1 }];
+  const doc = result.documentUuid ? await fromUuid(result.documentUuid) : null;
+  if (doc?.documentName === "RollTable") {
+    const { results } = await doc.roll();
+    return (await Promise.all(results.map(rowsOf))).flat();
+  }
+  if (doc?.documentName === "Item") return [{ uuid: doc.uuid }];
+  return [];
+}
+/** Draw a table n times without repeats (when it draws without replacement) and turn the results into stock rows. */
+async function drawRows(key, n) {
+  const table = findTable(key); if (!table) return [];
+  if (!table.replacement) await table.resetResults();
+  const rows = [];
+  for (let i = 0; i < n; i++) {
+    const { results } = await table.draw({ displayChat: false, recursive: false });
+    for (const r of results) rows.push(...await rowsOf(r));
+  }
+  return rows;
+}
+
+/**
+ * One morning at the market: the smith's Uncommon rack (4 draws, no repeats, Grade 5), the jeweler's 1d3 Common gems, and the
+ * apothecary's potions (1d4 of each Lesser, 1d2 of each regular; Greater on show, by commission). Replaces yesterday's stock on those three
+ * shops; the market stalls and the Watch quartermaster keep theirs. Whispers the GM what's on the shelves.
+ */
 export async function marketMorning({ post = true } = {}) {
-  const rack = await quiet("market-uncommon-rack", 4, { reset: true });
-  const gems = await quiet("gem-common", await roll("1d3"));
+  if (!game.user.isGM) return "";
+  const shops = game.flowstate?.shops;
+  if (!shops) { ui.notifications.error("Edretnor: the market needs Flow State system 0.107 or later (its shops)."); return ""; }
+  const smith = shopActor("smith"), jeweler = shopActor("jeweler"), apothecary = shopActor("apothecary");
+  if (!smith || !jeweler || !apothecary) { ui.notifications.warn("Edretnor: import the Adventure's Festival Market shops first."); return ""; }
+  await shops.stock(smith, await drawRows("market-uncommon-rack", 4), { replace: true });
+  await shops.stock(jeweler, await drawRows("gem-common", await roll("1d3")), { replace: true });
   const [lh, le, h, e] = [await roll("1d4"), await roll("1d4"), await roll("1d2"), await roll("1d2")];
-  const html = `<h3>The market this morning</h3><p><strong>Uncommon rack (Grade 5):</strong> ${rack.join("; ")}.</p>
-    <p><strong>The jeweler (200 each):</strong> ${gems.join(", ")}.</p>
-    <p><strong>The apothecary:</strong> ${lh} Lesser Health, ${le} Lesser Energy (200 each); ${h} Health, ${e} Energy (500 each). Greater potions by commission (1,200, ready next morning).</p>`;
+  await shops.stock(apothecary, [
+    { key: "potion.healthLesser", quantity: lh }, { key: "potion.energyLesser", quantity: le },
+    { key: "potion.health", quantity: h }, { key: "potion.energy", quantity: e },
+    { key: "potion.healthGreater", quantity: 1, buyable: false }, { key: "potion.energyGreater", quantity: 1, buyable: false }
+  ], { replace: true });
+  const shelf = a => a.items.map(i => `${i.name}${i.system.grade > 1 ? ` (Grade ${i.system.grade})` : ""}`).join("; ") || "nothing";
+  const link = a => `@UUID[${a.uuid}]{${a.name}}`;
+  const html = `<h3>The market this morning</h3><p><strong>${link(smith)}, the Uncommon rack:</strong> ${shelf(smith)}.</p>
+    <p><strong>${link(jeweler)}:</strong> ${shelf(jeweler)}.</p>
+    <p><strong>${link(apothecary)}:</strong> ${lh} Lesser Health, ${le} Lesser Energy, ${h} Health, ${e} Energy. Greater potions by commission (on show; hand them over the next morning).</p>`;
   if (post) await ChatMessage.create({ content: html, whisper: gmIds(), speaker: { alias: "Edretnor Market" } });
   return html;
 }
@@ -33,7 +76,7 @@ export async function prepareRun() {
   if (!game.user.isGM) return;
   const players = await DialogV2.prompt({
     window: { title: "Edretnor Setup" },
-    content: `<p>This rolls the Conservatory's variants, generates a new Edretnor for the crawl (replacing any current one) and stocks the Day 1 market.</p>
+    content: `<p>This rolls the Conservatory's variants, draws Round 1's launches, generates a new Edretnor for the crawl (replacing any current one) and stocks the festival market's shops for Day 1.</p>
       <label>Players (one Seed Vault each): <input type="number" name="n" value="4" min="1" max="5"></label>`,
     ok: { label: "Roll the run", callback: (event, button) => button.form.elements.n.valueAsNumber }, rejectClose: false
   });
@@ -55,7 +98,7 @@ export async function prepareRun() {
     <li><strong>Valves:</strong> ${describe("r3-valve-order", valves)}</li>
     <li><strong>Living seed:</strong> ${jar}.</li><li><strong>Specimen:</strong> ${specimen}.</li><li><strong>Bloom condition:</strong> ${bloom}.</li></ul>
     <h2>The crawl</h2><p>A new Edretnor: the king is in the cistern at <strong>${king}</strong>. Everything else is on the Crawl Panel (the <em>Edretnor: Crawl Panel</em> macro).</p>
-    <h2>Day 1</h2>${market}<p>Run <em>Edretnor: Market Morning</em> again on Days 2 and 3.</p>`;
+    <h2>Day 1</h2>${market}<p>Run <em>Edretnor: Market Morning</em> each morning after (Days 2 and 3) to restock the shops.</p>`;
   await writeRunJournal(html);
   ui.notifications.info("Edretnor: the run is rolled. See the journal \"Edretnor: This Run\".");
 }

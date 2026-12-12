@@ -16,12 +16,14 @@ Object.assign(F, {
   actorsCity: sub("actors-city", "The Crawl: Edretnor", F.actors, 300),
   actorsRound1: sub("actors-round1", "Round 1: Projectiles", F.actors, 50),
   actorsOmens: sub("actors-omens", "Omens", F.actors, 400),
+  actorsMarket: sub("actors-market", "The Festival Market", F.actors, 40),
   tablesFestival: sub("tables-festival", "Festival", F.tables, 100),
   tablesConservatory: sub("tables-conservatory", "The Final: The Conservatory", F.tables, 200),
   tablesCrawl: sub("tables-crawl", "The Crawl", F.tables, 300)
 });
 Object.assign(F, {
   tablesMarket: sub("tables-market", "The Market", F.tablesFestival, 100),
+  tablesMarketStock: sub("tables-market-stock", "The Market: stock (rolled by the shops)", F.tablesFestival, 150),
   tablesCrawlEvents: sub("tables-crawl-events", "Surface events by category", F.tablesCrawl, 100),
   tablesCrawlFinds: sub("tables-crawl-finds", "Finds by category", F.tablesCrawl, 200),
   tablesCrawlLoot: sub("tables-crawl-loot", "Loot", F.tablesCrawl, 300)

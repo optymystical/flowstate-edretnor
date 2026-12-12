@@ -1,4 +1,20 @@
-## How the crawl runs
+## 1. At a glance
+- **When:** Day 4, from the moment the Steward goes silent in the Conservatory (or the attack reaches the square, for a cut party).
+- **What happens:** the Maw's attack has begun. The party crosses a burning Edretnor tile by tile to find the king, who is hidden in one of four cisterns, gathering civilians, finds and intel on the way. The city gets worse by the hour.
+- **How it ends:** the king recalls the party at the end of Phase 2, or the party kills the Cell Master, which ends the attack. What they did decides the audience (*After the Escape*).
+- **Table time:** 2–3 sessions, with the audience.
+- **What it teaches:** exploration, stealth, resource and time pressure, and that some fights aren't worth taking.
+
+> **In Foundry:** the *The Crawl: Edretnor* scene and the **Edretnor: Crawl Panel** macro (GM only). The panel tracks the map, the clock, searches and the convoy.
+
+## 2. Before the session
+1. **Run Edretnor Setup** if it hasn't been run for this group: it builds a fresh city (the king's cistern, the barracks, the gathering zone, the circles and every tile's finds) and fogs the scene.
+2. **Have backup characters ready.** Death in the crawl is permanent; a replacement joins as another contestant found in the city.
+3. **Note the Conservatory's exit time** (or, for a cut party, the moment the attack reaches the square): it sets the crawl clock.
+
+## 3. Running the crawl
+> **Read aloud:** Smoke is rising from the center of the city. The bells are ringing out of time with each other, and under them, close by, a lot of people are running.
+
 - **The map** is 11×11: a rounded 9×9 city inside a ring of walls and wilderness.
 - **Fixed tiles:**
   - the town square at the center, with Town Hall one tile north
@@ -42,8 +58,8 @@ A Large band at the barracks can form a militia.
 
 Each small circle destroyed lowers every later count by 1. Killing the Cell Master ends the attack, and the king grants a wish for it.
 
+**In Foundry:**
 
-## Running it in Foundry
 Everything the crawl tracks lives in the **Crawl Panel** (the *Edretnor: Crawl Panel* macro, GM only), on the *The Crawl: Edretnor* scene.
 
 - **Setting up:** the *Edretnor Setup* macro generates a fresh city: it picks the king's cistern (and the empty and occupied ones), hides the barracks, places the Phase 1 gathering zone near the square and the four small circles, and rolls each tile's hidden finds. It also covers every city and wilderness tile with fog on the scene.
@@ -54,7 +70,19 @@ Everything the crawl tracks lives in the **Crawl Panel** (the *Edretnor: Crawl P
 - **Convoy:** set the civilian count with the + and − buttons; the band follows. **Delivered** moves them to the king's count (which decides the second wish and the Elven path).
 - **Circles and the head:** **Destroy circle** on a tile with a found circle; **Cell Master killed** ends the attack and fizzles every circle.
 
-## Threats without statblocks
+## 4. Rulings
+- **PC death:** death in the crawl is permanent. The player makes a replacement character, who enters as another tournament contestant found in the city.
+- **Convoy stealth (this scenario only, not a general rule):** a convoy can only sneak through once every PC has succeeded on their own stealth, clearing the path, and is directing the civilians. The convoy then makes one group stealth check on a d20: Advantage for a Small band, a straight roll for Medium, Disadvantage (or more) for Large. If any PC failed, the convoy can't sneak through.
+- **A Herald** isn't a fight to win, and the Royal Guard cleanup member wins every fight he's in: see Appendix: threats without statblocks.
+
+> **GM note:** a gathering zone is telegraphed from adjacent tiles by chanting and a column of black flame. Say so every time the party is next to one.
+
+## 5. How it ends
+- **The recall:** at the end of Phase 2 (hour 6) the king recalls the party. Only civilians delivered to his cistern before then count.
+- **The Cell Master killed:** the attack ends, every circle fizzles, and the king grants a wish for it. The party always gets an audience.
+- **The audience:** how many civilians were delivered, whether the party reached the king on its own, and whether it was cut before the Final decide the wishes and the Elven path (*After the Escape*, page 3).
+
+## Appendix: threats without statblocks
 **Shared rules:**
 - **Size 3.** HP = (Con + Will + Build) × 9. Pain Threshold (PT) = half of HP.
 - **Background trees** unlock trees only. Unless listed, a Background is a trade with no combat effect.
@@ -99,11 +127,7 @@ A carrion-shape knitting itself together out of the dead.
 - **Warning:** don't fight it. It's telegraphed from adjacent tiles by chanting and a column of black flame.
 
 
-## Rulings
-- **PC death:** death in the crawl is permanent. The player makes a replacement character, who enters as another tournament contestant found in the city.
-- **Convoy stealth (this scenario only, not a general rule):** a convoy can only sneak through once every PC has succeeded on their own stealth, clearing the path, and is directing the civilians. The convoy then makes one group stealth check on a d20: Advantage for a Small band, a straight roll for Medium, Disadvantage (or more) for Large. If any PC failed, the convoy can't sneak through.
-
-## Loot and potions
+## Appendix: loot and potions
 **Potions:**
 - **Health potions:** Lesser restores half the health a rest would; regular restores what a rest would; Greater restores twice that.
 - **Energy potions:** Lesser grants half your max energy; regular grants your max energy; Greater grants twice your max energy. The energy goes into a separate pool that lasts up to a minute or until used, so it can take you over your cap.

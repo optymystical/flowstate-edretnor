@@ -2,9 +2,9 @@
  * Flow State: The Fall of Edretnor. The module's runtime code.
  * - The first time a GM opens a world with the module enabled, it offers to import the Adventure (once; the GM can decline).
  * - When the Edretnor Adventure is imported, the world gets the arc's settings (Shards with a 100 starting purse,
- *   Common Grade 3 starting gear).
+ *   Common Grade 3 starting gear, shop prices by the Market formula).
  * - game.modules.get("flowstate-edretnor").api exposes these steps, plus the run tools the macros call: prepareRun (the Setup
- *   macro), marketMorning, the Crawl Panel (crawl-panel.mjs, rules in crawl-rules.mjs) and the Conservatory's facet lights.
+ *   macro), marketMorning (stocks the festival market's shops), the Crawl Panel (crawl-panel.mjs, rules in crawl-rules.mjs) and the Conservatory's facet lights.
  */
 import { registerCrawlSettings, CrawlPanel, newCrawl, getCrawl } from "./crawl-panel.mjs";
 import { prepareRun, marketMorning, lightFacet, lightFacetDialog } from "./setup.mjs";
@@ -30,7 +30,12 @@ export async function applyWorldSettings({ notify = true } = {}) {
     try { await game.settings.set("flowstate", key, value); }
     catch (err) { console.warn(`${MODULE_ID} | could not set flowstate.${key}`, err); }
   }
-  if (notify) ui.notifications.info("The Fall of Edretnor: world set to Shards (100 starting purse) and Common Grade 3 starting gear.");
+  // Shop prices by the Market formula (system 0.107+), keeping any other pricing the GM has changed.
+  try {
+    const pricing = game.settings.get("flowstate", "shopPricing");
+    if (pricing?.mode !== "market") await game.settings.set("flowstate", "shopPricing", { ...pricing, mode: "market" });
+  } catch (err) { console.warn(`${MODULE_ID} | could not set the Market formula (needs Flow State 0.107+)`, err); }
+  if (notify) ui.notifications.info("The Fall of Edretnor: world set to Shards (100 starting purse), Common Grade 3 starting gear and Market-formula shop prices.");
   return true;
 }
 

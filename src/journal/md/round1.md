@@ -12,7 +12,7 @@
 1. **Draw the run.** The Setup macro draws it with everything else; or open the Launch Panel and click **Draw a new run**. Four of the ten launches come from two pools: two combat launches (slots 4 and 8) and two support launches (slots 5 and 7).
 2. **Open the scene** and drag the party's tokens onto the contestant line (the south edge of the lane).
 3. **Check the party size** on the panel. It counts the player characters in the combat; set it by hand if someone is sitting out.
-4. **Have the Scout results ready** if the party scouted (*Days 1–4: The Festival*, Scout results).
+4. **Have the Scout results ready** if the party scouted (*Days 1–4: The Festival*, Appendix: Scout results).
 
 ## 3. Running the round
 > **Read aloud:** A horn sounds from the launch towers. The herald's voice carries over the crowd: "Ten launches, contestants! Break what flies, guard what we ask you to guard, and let no one say the crown's games were easy!" The first machine creaks back on its spring.
@@ -33,7 +33,7 @@
 - **Heartstone:** the rune rerolls each turn; the wrong category does a quarter.
 - **Splitter:** the first hit splits it into three shards.
 - **Mirror Plate:** its ward soaks first and comes back each round.
-- **Projectiles never fall Unconscious or Prone.**
+- **Projectiles are objects** (the system's Object tick): no Pain Threshold, never Unconscious or Prone, not living. The Wardwing is the exception: it's living.
 
 **What's yours:**
 - **Festival Lantern:** click **Breaker volley** at the start of each of its 2 rounds and **Shots land** when they hit. Take Wards, Shields and Block on the lantern off by hand.

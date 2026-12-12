@@ -35,7 +35,7 @@ export const count = (lo, hi) => `[[1d${hi - lo + 1}${lo > 1 ? `+${lo - 1}` : ""
 
 /**
  * A RollTable. Each result: { name, text?, weight? | range?, table? (key of another table in this Adventure, drawn automatically),
- * uuid? (any document, e.g. a system compendium item), img? }. Ranges run in order from the weights unless given.
+ * uuid? (any document, e.g. a system compendium item), img?, flags? }. A shop reads `flags.flowstate.shop = { key, grade }` as the catalog item to stock. Ranges run in order from the weights unless given.
  */
 export function table(key, name, results, { folder = null, sort = 0, description = "", replacement = true, formula = null, img = "icons/svg/d20-grey.svg" } = {}) {
   let n = 0;
@@ -46,7 +46,7 @@ export function table(key, name, results, { folder = null, sort = 0, description
     return {
       _id: stableId(`result:${key}:${i}`), type: doc ? "document" : "text", name: r.name, description: r.text ?? "",
       img: r.img ?? (r.table ? "icons/svg/d20-grey.svg" : "icons/svg/d20-black.svg"), documentUuid: doc,
-      weight: range[1] - range[0] + 1, range, drawn: false, flags: {}
+      weight: range[1] - range[0] + 1, range, drawn: false, flags: r.flags ?? {}
     };
   });
   return { _id: tableId(key), name, img, description, results: rs, formula: formula ?? `1d${n}`, replacement, displayRoll: true,

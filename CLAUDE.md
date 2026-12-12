@@ -14,6 +14,8 @@ The Flow State starter campaign ("The Fall of Edretnor") as a Foundry v14 conten
 - **Runtime code** is `scripts/edretnor.mjs` (world settings on import, `game.modules.get("flowstate-edretnor").api`), `scripts/setup.mjs`
   (the Setup, Market Morning and facet-light macros) and `scripts/crawl-panel.mjs` (the Crawl Panel), with the crawl's rules as plain
   functions in `scripts/crawl-rules.mjs` (testable in node). Macros only call the API.
+- **Shops** are the system's Shop actors (`src/actors/shops.mjs`); their daily stock is drawn from the market tables by `marketMorning`
+  (`scripts/setup.mjs`) through `game.flowstate.shops`.
 - **Scenes** are rendered by `dev/maps/*.py` (the project's battlemap renderer, `bm.py`, plus `kit.py`): each writes
   `assets/scenes/<name>.webp`, a thumb, and `dev/maps/out/<name>.json` (walls, lights, regions) that `src/scenes.mjs` reads. Rerun the
   script after a layout change. The crawl map's city outline must match `CITY` in `scripts/crawl-rules.mjs`.

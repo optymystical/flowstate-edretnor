@@ -1,20 +1,34 @@
-## How it works
-Day 2, sixteen teams. The round that sends the party into the town, and the one that tests what the other rounds leave out: Persuasion, Deception, Disguise, Con and Stealth.
+## 1. At a glance
+- **When:** Day 2, morning bell to evening bell (morning, midday and afternoon).
+- **The field:** 16 teams; the top 8 go to the Protection Run.
+- **What happens:** each team gets a ledger of six sites around Edretnor, one medallion per team at each. The party collects what it can and brings them back to the registrar.
+- **To advance:** **4 medallions**. Together the party reaches three sites, one short, so it has to split up or find a quicker way through a site.
+- **Table time:** a session.
+- **What it teaches:** the skills the other rounds leave out: Persuasion, Deception, Disguise, Con and Stealth.
 
-- **The ledger:** at the morning bell each team gets a ledger listing six sites around Edretnor. Each site holds one medallion per team.
-- **The clock:** teams have until the evening bell to bring medallions back to the registrar. That's three blocks: morning, midday and afternoon.
-- **Each site costs one block,** travel included.
-- **Scoring:** medallions returned. Ties go to whoever returned first. **The top 8 advance; the party needs 4.**
+> **In Foundry:** there's no scene of its own. The hunt fits on the crawl's city as it is before the attack: the square, the market and Town Hall at the center, the temple near them, the bell tower and the trade gate's yard toward the walls. Place the sites where they suit your Edretnor.
+
+## 2. Before the session
+1. **Check the Scout results** the party earned on Day 1 (*Days 1–4: The Festival*, Appendix: Scout results).
+2. **Check the backstory hints** for the temple went out (page 5, Where the hints come from).
+3. **Decide which site the favorites stripped** at dawn: that's site 6.
+4. **Have a block tracker handy:** three blocks, and who is where in each.
+
+## 3. Running the hunt
+> **Read aloud:** The morning bell is still ringing when the registrar's clerks hand each captain a ledger: six names, six places, and a seal at the bottom. "One medallion per team at each. Back here by the evening bell. And the Watch is out today, so mind your manners."
+
+- **The clock:** three blocks (morning, midday, afternoon). **Each site costs one block,** travel included.
+- **Scoring:** medallions returned. Ties go to whoever returned first.
 - **Rules:**
   - Taking medallions from other teams is allowed.
   - Harming a citizen disqualifies the team.
   - The Watch breaks up brawls between contestants, so fights are short and nobody dies.
+- **Splitting up:** each group takes its own site in a block; run one short scene per group, back to back. The temple needs the whole team at once, so it has to be done in a block they spend together.
+- **Difficulties** use the standard table (Easy 5, Moderate 10, Hard 15, Very Hard 25), rolled on d15 by starting characters. A team thrown out of a site can try again in a later block.
 
-**Why the party has to choose.** Together, the party reaches three sites, one short of the cut. To get four or more it splits up, or finds a quicker way through a site. Splitting means two smaller groups handling the checks, and the temple needs the whole team at once, so it has to be done in a block they spend together.
+> **GM note:** the caravan yard only admits the public at midday. A party that plans around it without the Scout result should still find the gate shut in the morning.
 
-**Difficulties** use the standard table (Easy 5, Moderate 10, Hard 15, Very Hard 25), rolled on d15 by starting characters. A team thrown out of a site can try again in a later block.
-
-## The sites
+## 4. The sites
 ### 1. The merchant (Persuasion)
 A cloth merchant in the market holds the medallions and wants a favor before handing one over.
 - **Talk him round:** Persuade (Hard). A promise to do him a good turn later works.
@@ -37,7 +51,7 @@ The medallions are in the archive on the upper floor, and the clerks keep contes
 - **The lead:** the missing-person notices are on the board in the lobby, whatever the party does upstairs.
 
 ### 4. The temple: the Pilgrim's Door (hard)
-See the next page.
+See page 5.
 
 ### 5. The caravan yard (time window)
 The medallions are with the customs officer at the trade gate's caravan yard, and the yard only admits the public **at midday**, while customs runs. Outside that block the gates are shut to contestants.
@@ -51,14 +65,16 @@ The favorites raided this site at dawn and took every medallion in it, so it's o
 - **Talk one loose:** Persuade (Very Hard). They're arrogant, but a party that impressed them in Round 1 (a 9 or 10) gets the check at Hard.
 - **A brawl:** allowed, briefly. The Watch breaks it up after 2 rounds; a team that hurt a bystander is disqualified.
 
-## The Pilgrim's Door
+## 5. The Pilgrim's Door
+> **Read aloud:** The temple is cool and quiet after the street. Seven carved panels stand on stone plinths before a statue of a man with his hands open. Beside him, a glass case holds a single finger, and three pedestals wait in a row, each with one word cut into it.
+
 A shrine to Paan (Edretnor's faith is Paana) with the medallion in a sealed reliquary. In front of it:
 - seven carved panels on turning plinths, with no captions;
 - a statue of Paan;
 - a relic case holding a single severed finger;
 - three pedestals inscribed in Elvish: *Vanished*, *Ascended* and *Taken*.
 
-**No check solves any part of this.** Insight, Spot and lore rolls only tell the players what's in the room. Knowing the answer comes from backstory.
+> **GM note:** no check solves any part of this. Insight, Spot and lore rolls only tell the players what's in the room. Knowing the answer comes from backstory.
 
 ### Step 1: his life in order
 Six panels are real and one is a decoy. In order, the real six are:
@@ -96,7 +112,7 @@ Each gives a fact, never the answer.
 
 **Seeds.** The Taken trap sets up the Dusken heckler at the play. The keepers quietly hold the "he walked away" view: a small lead toward the hidden truth, though nothing here confirms it.
 
-## The field and the cut
+## 6. Scoring and the cut
 The other fifteen teams' results, so the cut lands at 4:
 
 | Medallions | Teams |
@@ -109,4 +125,4 @@ The other fifteen teams' results, so the cut lands at 4:
 - **The party advances with 4 or more.** On 4 it ties five other teams for the last six places, so it's through. On 3 it's out, with the Halflings, and joins the Commons Cup.
 - **The prize pot** pays by placing as in every round: 1st 2,500; 2nd 1,500; 3rd 800; everyone else 250. Six medallions takes first outright; five ties the favorites, and return time decides it.
 - **Evening:** results at the registrar, then Blackwell's meet-and-greet.
-- **On the map:** the hunt fits on the city as the crawl map shows it, before the attack: the square and Town Hall at the center, the market and temple near them, the bell tower and the trade gate's yard toward the walls. Place the sites where they suit your Edretnor.
+- **If the party is cut,** it joins the Commons Cup (*Days 1–4: The Festival*).

@@ -1,4 +1,17 @@
-## The audience and the wishes
+## 1. At a glance
+- **When:** after the crawl: the king's recall at the end of Phase 2, or the Cell Master's death.
+- **What happens:** the party has an audience with the king and wishes to spend, or gets a paltry reward from the Elves and is turned loose (the Elven path). Either way, this is where the campaign's hooks are handed out.
+- **Wishes:** 1 on the king's path; a 2nd for 30+ civilians delivered or for killing the Cell Master.
+- **What it sets up:** the campaign after Edretnor (hooks 1–10), and three slow threads under all of them.
+
+## 2. Before the session
+1. **Tally the crawl** from the Crawl Panel: civilians delivered to the king before the recall, and whether the Cell Master died.
+2. **Check the Elven path's three conditions** (page 3): cut before the Final, fewer than 10 delivered, never reached the king on their own.
+3. **Prep the likely hooks.** Look at what the party followed in the festival and the crawl (Appendix: seeds the crawl already plants) and read those hooks.
+
+## 3. The audience and the wishes
+> **Read aloud:** The Royal Guard brings you before the king. He is young, and he looks like he hasn't slept. "You came here for a wish," he says. "Let me tell you what one can really do."
+
 - **How many wishes:** a party on the king's path gets 1. It gets a 2nd for delivering **30+ civilians** to the king before the recall, or for killing the Cell Master. Both can't happen in practice, since killing him means there's no one left to save, so 2 is the maximum.
 - **What a wish can be:**
   - The head start on one of hooks 1–7. Only one hook, even with two wishes: the party can only go one way.
@@ -18,13 +31,15 @@
   | Takes most | 17 | 9% | 25% |
   | Mostly ignores them | 0 | 1% | 78% |
 
-## The clock under every hook
+> **GM note:** information wishes cost nothing if the Royal Guard doesn't know the answer. Say so before the party spends one.
+
+## 4. The clock under every hook
 The campaign starts around 1639, and the Maw kills the Prophet in 1648: a nine-year slide into the Great Cult Uprising. Three slow threads run under whichever hook the party picks:
 - **The Maw's road to 1648.** Edretnor was its first large strike. Every hook can show the cult growing; party action can delay or change the assassination.
 - **The Watchers notice them.** They look for people of exceptional potential, the in-world reason PCs stand out. Royal Guard favor, a first-place finish or Blackwell's interest are early signs of a slow recruitment arc.
 - **Edretnor won't stay buried.** The Death Herald rises in the ruins a few days later, and the Sympathizer's letter shows someone in Elven government helped plan the attack.
 
-## How the hooks are delivered
+## 5. How the hooks are delivered
 - **King's path:** at the audience, the king explains what the wish can really do, lays out the troubles facing the kingdom and the world, and offers a head start on any of hooks 1–7. The wish is the delivery mechanism, not a separate hook.
 - **Elven path:** a paltry reward, then turned loose. Locals, refugees and character backstory drive hooks 8–10.
 - **Shared arcs, two entry points:** the Maw arc (2 and 8) and the Umbra arc (3 and 10) are built once. Only the patron, contacts and starting position change, so the first sessions of each need writing for both entries.
@@ -118,7 +133,7 @@ The campaign starts around 1639, and the Maw kills the Prophet in 1648: a nine-y
 - **Delivered by:** Dusken or Elven PCs, or locals, who link the artificial night to the Dusken. That's right for the wrong reason: the Abyss is the Maw's rite, but the technique came from Umbra's defector.
 - **Where it leads:** the Dusklands as outsiders. Same arc as hook 3 (truth first, then the two Far Cry sides), with no king's contacts. Being outsiders is what speeds up the timeline.
 
-## Seeds the crawl already plants
+## Appendix: seeds the crawl already plants
 | Crawl find or event | Leads to |
 |---|---|
 | Sympathizer's letter | Hook 4, the Edretnor thread |
@@ -130,11 +145,11 @@ The campaign starts around 1639, and the Maw kills the Prophet in 1648: a nine-y
 | Omen remains, Dark fragments | The Elven College of Magic; materials once trades return |
 | Death Omens forming | The Death Herald |
 
-## Links between hooks
+## Appendix: links between hooks
 - **The old faith** connects hooks 2, 5 and 9: the faction inside the cult, the Red Tusks, the Fire Walker refugees.
 - **The defector** connects hooks 3 and 10 to the head of the Royal Guard.
 - **The corruption trail** connects hooks 4 and 8.
 
-## Later openings (not starting hooks)
+## Appendix: later openings (not starting hooks)
 The head of the Royal Guard's spirit gem; Gos; the Dwarves' Scarred Moon and whether constructs have minds; the Candlekind tunnels and the dragon king's; rift shards (Lancel); the Prophet's soul chain; the Halfling tournament circuit and recurring rivals; Paan alive as a hermit.
 

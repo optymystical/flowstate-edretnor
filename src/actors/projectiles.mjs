@@ -7,6 +7,7 @@ import { F } from "../folders.mjs";
 import { MODULE_ID } from "../common.mjs";
 
 const folder = F.actorsRound1._id;
+const OBJECT = "An object: no Pain Threshold, never Unconscious or Prone, not a living target. ";
 const RULE = "Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).";
 const MAX_SHOOTERS = 7;   // built for a party of up to 8
 
@@ -14,12 +15,14 @@ const MAX_SHOOTERS = 7;   // built for a party of up to 8
 const hpWords = h => h.fixed ? `${h.fixed}` : h.per ? `${h.per} × (party − 1)` : `${h.member} × party size`;
 const hpMax = h => h.fixed ?? (h.per ? h.per * MAX_SHOOTERS : h.member * (MAX_SHOOTERS + 1));
 
-function projectile({ key, name, value, hp, size, disposition = -1, token = 0.5, sort, role, notes, linked = false }) {
+function projectile({ key, name, value, hp, size, disposition = -1, token = 0.5, sort, role, notes, linked = false, object = true }) {
   const max = hpMax(hp), mult = size * 3, con = Math.ceil(max / mult);
   const a = npc({ key: `projectile-${key}`, name, img: `projectile_${key}`, folder, sort, size, sp: 0, stats: { con }, sapience: 0,
-    disposition, trees: {}, bio: bio(role, { "How it works": `Fixed dodge <strong>${value}</strong>; health <strong>${hpWords(hp)}</strong> (set on launch). ${RULE}`, ...notes }) });
+    disposition, trees: {}, bio: bio(role, { "How it works": `Fixed dodge <strong>${value}</strong>; health <strong>${hpWords(hp)}</strong> (set on launch). ${object ? OBJECT : ""}${RULE}`, ...notes }) });
   a.system.hp = { value: max, lost: con * mult - max };
   a.flags.flowstate.fixedDodge = { on: true, value };
+  // A thing, not a creature (system 0.107): no Pain Threshold, never Unconscious or Prone, not a living target. The Wardwing is the exception.
+  if (object) a.flags.flowstate.object = true;
   a.flags[MODULE_ID] = { ...a.flags[MODULE_ID], projectile: key, r1hp: hp };
   const sq = Math.max(token, a.prototypeToken.width);
   Object.assign(a.prototypeToken, { width: sq, height: sq, displayBars: 30, displayName: 30, actorLink: linked });
@@ -41,7 +44,7 @@ export const PROJECTILES = [
   projectile({ linked: true, key: "heartstone", name: "Heartstone", value: 6, hp: { per: 75 }, size: 3, token: 1, sort: 1000, role: "Launch 10: stays up 3 rounds.",
     notes: { Gimmick: "Each turn a rune shows which damage category works (Physical, Elemental or Magical); a Spot (DC 10) reads it. Matching hits deal full damage; others are doubly Weakened (×0.25). Both are automatic: the rune rerolls each turn and is whispered to you. Physical is Physical; heat, cold, acid and radiation are Elemental; arcane, supernatural and any spell are Magical. How many rounds it took breaks a tie at the cut." } }),
   // ---- the combat pool (two are drawn each run: slots 4 and 8) ----
-  projectile({ linked: true, key: "wardwing", name: "Wardwing", value: 8, hp: { per: 5 }, size: 1, sort: 400, role: "Combat pool: a small summoned flier (living, and a Spell).",
+  projectile({ linked: true, object: false, key: "wardwing", name: "Wardwing", value: 8, hp: { per: 5 }, size: 1, sort: 400, role: "Combat pool: a small summoned flier (living, and a Spell).",
     notes: { Gimmick: ["<strong>Flit</strong> (reaction): cancels the first hit each turn. <strong>Ward 15</strong>: soaks the next 15 damage that turn. Both reset each turn and are automatic. Bait it with cheap or extra attacks (Fast, Solitary), stack reactions into one turn, Pierce.",
       "It counts as <strong>living</strong> for this round (Death's Wither, Slashing's +4), and as a <strong>Spell</strong>: dispelling it works (Arcanomancy, Light's Dispersion)."] } }),
   projectile({ key: "veiledwisp", name: "Veiled Wisp", value: 8, hp: { per: 15 }, size: 1, sort: 450, role: "Combat pool: hidden by an illusion, humming.",

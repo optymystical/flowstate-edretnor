@@ -1,5 +1,9 @@
-## Schedule
-Four days, a tournament round on each. The party is a team from the first morning and does everything together, one time block at a time.
+## 1. At a glance
+- **When:** Days 1 to 4, a tournament round each day.
+- **The field:** 64 teams. Each round cuts it: 16 after Round 1, 8 after the hunt, 4 after the run.
+- **What happens:** the party is a team from the first morning. Between rounds it spends free time blocks on festival activities, shopping, scouting, rivals and the mystery's leads.
+- **Table time:** a day is about a session.
+- **What it teaches:** the non-combat side of the system (checks, contests, shops), and that time is the party's scarcest resource.
 
 | Day | Morning | Midday | Afternoon | Evening |
 |---|---|---|---|---|
@@ -8,36 +12,63 @@ Four days, a tournament round on each. The party is a team from the first mornin
 | 3 | Free | **Round 3:** the party's protection run | Free | The play, "The Pilgrimage" |
 | 4 | **The Final** (the Conservatory), or the Commons Cup final in the square | The attack | | |
 
-The evening events are fixed but optional: a party that skips the meet-and-greet or the play has that block for something else. The play is the quietest evening in the city to follow a lead, because everyone is at the play.
-
-## The bracket
-Sixty-four teams enter. Each round cuts the field, and the Final is decided by what happens when the attack begins.
-
 | Round | Day | Field | Advance | The party advances with |
 |---|---|---|---|---|
-| 1: the Projectile Shoot | 1 | 64 teams, in heats | 16 | **7 or more**. On a 6, the Heartstone breaks the tie: broken within 2 rounds advances |
+| 1: the Projectile Shoot | 1 | 64 teams, in heats | 16 | **7 or more** (one short goes through if the Heartstone broke in 2 rounds or fewer) |
 | 2: the City Hunt | 2 | 16 | 8 | **4 medallions** |
 | 3: the Protection Run | 3 | 8 | 4 | **70 yards** (at exactly 70, less damage taken than the College apprentices' 140) |
-| The Final: the Clockwork Conservatory | 4 | 4, in four identical domes at once | — | The attack interrupts it; the end scene decides first place |
+| The Final | 4 | 4, in four identical domes at once | — | The attack interrupts it; the end scene decides first place |
 
-- **A team that's cut** joins the Commons Cup (below), so it still has a competition, rewards, and a place to be when the attack comes.
-- **The field:** the other teams' results are set in Rival teams and each round's journal, so the cut lines above hold.
+> **In Foundry:** the *The Festival Market* scene is the town square, with the shops and the square's festival activities on it. The **Edretnor Setup** macro stocks the shops for Day 1; **Edretnor: Market Morning** restocks them on Days 2 and 3.
 
-## Time
+## 2. Before the session
+1. **Run Edretnor Setup** once before the first session. It draws Round 1, rolls the Final's variants, builds the crawl map and stocks the market. The results go in a new journal, *Edretnor: This Run*.
+2. **Give out the backstory hints** for the temple (see *Round 2: The City Hunt*, The Pilgrim's Door). They work best handed out at character creation.
+3. **Open the Festival Market scene** and place the party's tokens near the fountain.
+4. **Each later morning** (Days 2 and 3), run **Edretnor: Market Morning** before the party shops.
+
+## 3. Running a day
 Each day has four blocks: morning, midday, afternoon and evening. In each free block the party does one thing together.
 
 | Action | Blocks | What it does |
 |---|---|---|
-| **Festival activity** | 1 | The activities stand side by side at the fairground: in one block every character enters one. Each can be won once per character. A cut team scores Commons Cup points. |
-| **Shop** | 1 | The market: buy, sell or regrade gear. Edretnor is a city: Common items up to Grade 20, Uncommon in stock, Rare by commission. |
-| **Scout** | 1 | Every character can make one Scout check in the block; each success reveals the next entry for the next round. **Watching a heat** (Day 1 midday) reveals two Round 1 twists with no check. |
+| **Festival activity** | 1 | Every character enters one activity in the block. Each can be won once per character. A cut team scores Commons Cup points. |
+| **Shop** | 1 | The market (page 6): buy, sell, regrade, repair or order. Rare items are by commission (yours to price and time). |
+| **Scout** | 1 | Every character makes one Scout check; each success reveals the next entry for the next round (Appendix: Scout results). **Watching a heat** (Day 1 midday) reveals two Round 1 twists with no check. |
 | **Socialize** | 1 | Rival teams, locals, the tavern, the meet-and-greet. |
-| **Follow a lead** | 1, or 2 for the big ones | See The mystery. |
+| **Follow a lead** | 1, or 2 for the big ones | Page 4. |
 
-**Splitting up** is allowed. Each half takes its own action in the block; run one short scene per half, back to back. The cost is that each half only has its own characters for the checks and fights, and some things need the whole team (the temple in the hunt, a big lead).
+**Splitting up** is allowed. Each half takes its own action in the block; run one short scene per half, back to back. Each half only has its own characters for the checks and fights, and some things need the whole team (the temple in the hunt, a big lead).
 
-## The mystery
-The leads come to the party. Each one is put in front of them in a scene they're already in, never behind a Socialize check. Following one costs a block, and each has a window: when it closes the lead is gone, and what it would have shown happens off-screen. That puts the mystery in direct competition with the tournament for the same hours.
+The evening events are fixed but optional. A party that skips the meet-and-greet or the play has that block for something else.
+
+### Day 1: registration and the tavern
+> **Read aloud:** The gate is jammed with carts and banners. Past it, the square is one long shout: criers, stallholders, a band somewhere you can't see. At the registrar's tables, a clerk takes your name, drops a token in a jar, and tells you to wait for the draw.
+
+- **Registration (morning):** the registrar sorts solo entrants into teams of four or five by lot, and the party is drawn together. Each team gets a banner color and a sealed envelope with the public Round 1 format. The caravans and the preacher reach the party here (page 4).
+- **The heats (midday and afternoon):** sixty-four teams shoot in heats. The party's heat is in the afternoon; at midday it can watch another heat (two twists, no check), scout, shop or follow a lead.
+- **Lore in the square:** actors rehearse the sealing scene from the play on a side stage, the crowd behind "Paan" raising their hands; the tavern sings the pilgrimage as a drinking song. Both are hunt hints.
+- **The tavern (evening):** results are posted (16 advance) and the hunt's format is announced. Prompt each player: why did your character enter, and what would you ask the king for if you won? This plants the wish before anyone knows what it can do.
+- **Rival drop-ins** (one or two per evening, Days 1–3):
+  - The favorites size the party up and are dismissive.
+  - The old-faith underdogs are refused service at the next table (a Mob justice preview).
+  - The College apprentices are curious and friendly, one of them a little too friendly.
+
+### Day 2 evening: Blackwell's meet-and-greet
+Results at the registrar, then the Royal Guard's Blackwell meets the remaining teams. The chalk circles lead is only open tonight, so following it costs this event.
+
+### Day 3 evening: the play, "The Pilgrimage"
+Paan's twenty-year pilgrimage and the sealing of the southern Rift, the old tradition staged with new crystal-lantern stagecraft.
+- **Lore:** the Era of Claws, Paan and the Dusken curse in one scene.
+- **The locals:** at their most likeable, the night before everything burns.
+- **Rivals:** the Halfling crowd-pleasers, out of the tournament, perform the comic interlude.
+- **Hook 10 seed:** a Dusken in the crowd heckles the ending with the Umbra cult's claim that "Umbra took him." A party that picked *Taken* at the temple during the hunt knows exactly how that lands.
+- **Skipping it:** the city is at the play, so it's the quietest evening to follow a lead.
+
+> **GM note:** the Final's lockers hold whatever gear the party owns by Day 4 morning. Day 3 is the last chance to buy for it.
+
+## 4. The mystery
+The leads come to the party. Each one is put in front of them in a scene they're already in, never behind a Socialize check. Following one costs a block, and each has a window: when it closes the lead is gone, and what it would have shown happens off-screen. The mystery competes with the tournament for the same hours.
 
 | Lead | How it reaches the party | Open | What following it shows |
 |---|---|---|---|
@@ -52,59 +83,65 @@ The leads come to the party. Each one is put in front of them in a scene they're
 
 What the party learns should pay off in the crawl: a party that saw the caravan crates knows the cult is already inside the walls when the screaming starts. What each lead uncovers beyond this table is yours to write.
 
-## The Commons Cup
+## 5. The Commons Cup
 Every team cut from the tournament enters the Commons Cup (a working name; yours to change), the festival's own competition for the also-rans.
 
 - **Scoring:** every festival activity a character wins scores the team a point, on top of the usual 50 shards and token. Points carry over from day to day.
 - **The field:** the Halfling crowd-pleasers lead it from Day 2 on (6 points by Day 4 morning) and the Fire Walkers join on Day 3 afternoon (2 points). The party reaches the final with **3 or more points**.
-- **The final:** Day 4 morning, on a stage in the town square, while the finalists are underground. The crowd draws three activities; the four best teams play them, best of three as teams.
+- **The final:** Day 4 morning, on the crier's stage in the square, while the finalists are underground. The crowd draws three activities; the four best teams play them, best of three as teams.
 - **The prize:** 800 shards. The attack cuts the final short, so as in the Conservatory, the end scene decides who really comes first.
 - **Why it matters:** a cut party is in the square, where the attack lands, with the crowd, the Halflings and the Fire Walkers around them, while the finalists come up out of the domes. Both lead into the end scene; plan for either way in.
 
-## Money
-- **Starting purse:** 100 shards each.
-- **Prize pot per round (Rounds 1–3, party):** 1st 2,500; 2nd 1,500; 3rd 800; every other team that competes 250 appearance fee. The Final pays nothing (the attack cuts it short); the audience with the king is the prize.
-- **Festival activity win:** 50 shards plus a Festival Token.
-- **Reference prices (Market formula):**
+## 6. The market
+Edretnor is a city, and the festival has drawn every merchant in the region. Prices use the Market formula with no festival markup; Barter's Haggle applies as normal.
 
-  | Option | Cost |
-  |---|---|
-  | Regrade a Common item Grade 3 → 5 | 80 (light weapon, Icon, Foci, Shroud, Light armor); 120 (heavy weapon); 160 (Medium armor) |
-  | New Uncommon Grade 5 item | 480 (light weapon, Icon, Foci, Shroud); 720 (heavy weapon); 960 (Medium armor) |
-  | Affix | 200 Common; 400 Uncommon |
+> **In Foundry:** each shop is a Shop actor with a token on the *The Festival Market* scene. Players double-click a shop's token to open it, then buy, sell, regrade, repair or order there. Their money comes off their sheet. The shops are in the actors folder *The Festival Market*.
 
-- The Final's lockers hold whatever gear the party owns by then.
+| Shop | Sells | Also |
+|---|---|---|
+| @Actor[The Festival Market] (the stalls) | **Orders:** anything Common at any Grade up to 20 (every weapon and armor type, Common Icon Forms, every Foci and Shroud). **In stock:** ammunition of each type, 20 for 20 shards. | Buys gear at half price. |
+| @Actor[The Smith] | **The Uncommon rack:** four Grade 5 pieces, new each morning. | Regrades Common and Uncommon gear up to Grade 20 (ready by the next morning). Repairs. |
+| @Actor[The Jeweler] | 1d3 Common affix gems a day, 200 each. | Uncommon affixes turn up on the smith's rack. |
+| @Actor[The Apothecary] | 1d4 of each Lesser potion and 1d2 of each regular potion a day. | Greater potions by commission (on show; ready next morning). |
+| @Actor[The Watch Quartermaster] | One Cold Iron Heavy Defender shield (Grade 5, 720) and one set of Silver Light armor (Grade 5, 480). | **Closed** until the party has the third Round 3 Scout result and lands a Persuade (Moderate 10). Then open it on its sheet. It's the guaranteed answer to Blackwell. |
 
-## Festival activities
-Three rounds against a festival regular rolling a d12; win 2 of 3. A starting character on a d15 wins about 2 times in 3. Stat contests roll the character's stat against the regular's, so a built-for-it character really is better. In an activity block, every character enters one.
+> **GM note:** a Greater potion is paid for on the day and handed over the next morning: take the money, then drag one from the catalog onto the buyer's sheet when it's ready.
+
+**Reference prices** (normal-work materials; the shops work them out):
+
+| Item | Grade 3 | Grade 5 |
+|---|---|---|
+| Light weapon, Light armor, Icon, Foci, Shroud | 160 | 240 |
+| Heavy weapon | 240 | 360 |
+| Medium armor | 320 | 480 |
+| Heavy armor | 480 | 720 |
+
+- Half-work materials (Softwood, Copper, Cloth, Hide, Titanium) cost half; double-work (Bone, Stone) cost double. Uncommon costs double again.
+- Regrading a Common item from Grade 3 to 5: 80 (light weapon, Icon, Foci, Shroud, Light armor); 120 (heavy weapon); 160 (Medium armor).
+- Affixes: 200 Common, 400 Uncommon. Potions: Lesser 200, regular 500, Greater 1,200.
+
+## Appendix: festival activities
+Three rounds against a festival regular rolling a d12; win 2 of 3. A starting character on a d15 wins about 2 times in 3. Stat contests roll the character's stat against the regular's, so a built-for-it character really is better. A win pays 50 shards and a Festival Token.
 
 **Festival Token:** a brass coin stamped with the activity's sigil. 3 uses; each use gives Advantage on that kind of check. Spent, it's a keepsake, so the tokens matter mostly during the tournament.
 
-| Activity | Tests | Token |
-|---|---|---|
-| **The Lantern Hunt:** paper lanterns hidden through the old quarter | Perception (Spot) | Lantern Token |
-| **The Climbing Spire:** a greased festival pole topped with ribbons | Athletics | Spire Token |
-| **The Masquerade:** fool three judges about who's behind your mask | Deception | Mask Token |
-| **The Crier's Stage:** win a crowd's vote with a speech or story | Persuasion | Crier's Token |
-| **Hedge Maze Hide-and-Seek** | Stealth | Hedge Token |
-| **The Bell Snatch:** first to grab a dropped bell | Initiative | Bell Token |
-| **The Hall of Old Fears:** a haunted walk staged with Mental effects | Resist Fear (needs 30 on Con, Will or Build) | Ember Token |
-| **The Drinking Horn:** each round is harder | Constitution check | Horn Token |
-| **The Arm-Wrestling Table** | Strength check | Iron Token |
-| **The Shooting Gallery:** static targets, a preview of Round 1 | Attack roll vs. a fixed dodge | Feather Token, plus 20 ammunition |
-| **The Fortune-Teller's Tent:** catch her tells | Insight (Read Intent) | No token. She's hiding something: a hint for the crawl, and foreshadowing. She also brings up Paan's severed finger without being asked (a hint for the hunt's temple). |
+| Activity | Where | Tests | Token |
+|---|---|---|---|
+| **The Lantern Hunt:** paper lanterns hidden through the old quarter | The old quarter | Perception (Spot) | Lantern Token |
+| **The Climbing Spire:** a greased festival pole topped with ribbons | The square | Athletics | Spire Token |
+| **The Masquerade:** fool three judges about who's behind your mask | The square (the judges' table) | Deception | Mask Token |
+| **The Crier's Stage:** win a crowd's vote with a speech or story | The square | Persuasion | Crier's Token |
+| **Hedge Maze Hide-and-Seek** | The fairground | Stealth | Hedge Token |
+| **The Bell Snatch:** first to grab a dropped bell | The square | Initiative | Bell Token |
+| **The Hall of Old Fears:** a haunted walk staged with Mental effects | The square | Resist Fear (needs 30 on Con, Will or Build) | Ember Token |
+| **The Drinking Horn:** each round is harder | The square | Constitution check | Horn Token |
+| **The Arm-Wrestling Table** | The square | Strength check | Iron Token |
+| **The Shooting Gallery:** static targets, a preview of Round 1 | The square | Attack roll vs. a fixed dodge | Feather Token, plus 20 ammunition |
+| **The Fortune-Teller's Tent:** catch her tells | The square | Insight (Read Intent) | No token. She's hiding something: a hint for the crawl, and foreshadowing. She also brings up Paan's severed finger without being asked (a hint for the hunt's temple). |
 
-## Day 1: registration and the tavern
-- **Registration (morning):** solo entrants queue at the registrar's tables in the plaza. The registrar sorts them into teams of four or five by lot, and the party is drawn together. Each team gets a banner color and a sealed envelope with the public Round 1 format. The caravans and the preacher reach the party here.
-- **The heats (midday and afternoon):** sixty-four teams shoot in heats. The party's heat is in the afternoon; at midday it can watch another heat (two twists, no check), scout, shop or follow a lead.
-- **Lore in the plaza:** actors rehearse the sealing scene from the play on a side stage, the crowd behind "Paan" raising their hands; the tavern sings the pilgrimage as a drinking song. Both are hunt hints (see the hunt's temple).
-- **The tavern (evening):** results are posted (16 advance) and the hunt's format is announced. The festival inn is packed and the party sits together. Prompt each player: why did your character enter, and what would you ask the king for if you won? This plants the wish before anyone knows what it can do.
-- **Rival drop-ins** (one or two per evening, Days 1–3):
-  - The favorites size the party up and are dismissive.
-  - The old-faith underdogs are refused service at the next table (a Mob justice preview).
-  - The College apprentices are curious and friendly, one of them a little too friendly.
+> **In Foundry:** the square's activities each have a marked area (a Region) on the market scene, ready for later automation.
 
-## Rival teams
+## Appendix: rival teams
 | Team | Round 1 | The hunt | The run | Day 4 | In the crawl | Later |
 |---|---|---|---|---|---|---|
 | **The favorites:** a veteran mercenary company, arrogant | 8 | 5 (they strip one site at dawn) | 78 yd | In a dome | The rivals result on Fellow contestants (take the next find and leave) | Recurring rivals; hired muscle for factions |
@@ -116,7 +153,7 @@ Three rounds against a festival regular rolling a d12; win 2 of 3. A starting ch
 - **A fourth finalist** (74 yards in the run) is a role for you to name; it fills the last dome.
 - **The sleeper** is Ilvaren Celeth, one of the College apprentices.
 
-## Scout results
+## Appendix: Scout results
 A Scout check is a Persuasion, Deception or Insight check against an official's counter check (d12). Each success reveals the next entry for that round, in order. A failure reveals nothing.
 
 **Before Round 1** (public: ten launches, one a round, and some you protect instead of break):
@@ -134,68 +171,28 @@ Watching another team's heat reveals two twists with no check.
 **Before Round 3** (public: a rail track, protect one of your own, three waves, 100 yards):
 1. The waves are locals, then staff, then the King's Guard. The Guard is the hard one.
 2. The waves only go after the rider. Pick your toughest. The rider is clipped to a rail: pulled along, but free to fight.
-3. "A Royal Guard member closes the run." Only Supernatural protection stops him: Cold Iron or Silver, Shielding, Wards, Shrouds, temp HP. This is the window to buy for it.
+3. "A Royal Guard member closes the run." Only Supernatural protection stops him: Cold Iron or Silver, Shielding, Wards, Shrouds, temp HP. This is the window to buy for it, and it opens the Watch quartermaster.
 
 **Before the Final** (public: nothing; it's secret):
 1. The theme is "Old Roots, New Branches."
 2. It's underground, under a glass dome, and contestants are stripped of their gear at the door.
 3. "Something alive is kept in the night garden." The specimen exists, so the party can plan for a fight with no gear.
 
-## Day 3 evening: the play, "The Pilgrimage"
-Paan's twenty-year pilgrimage and the sealing of the southern Rift, the old tradition staged with new crystal-lantern stagecraft.
-- **Lore:** the Era of Claws, Paan and the Dusken curse in one scene.
-- **The locals:** at their most likeable, the night before everything burns.
-- **Rivals:** the Halfling crowd-pleasers, out of the tournament, perform the comic interlude.
-- **Hook 10 seed:** a Dusken in the crowd heckles the ending with the Umbra cult's claim that "Umbra took him." A party that picked *Taken* at the temple during the hunt knows exactly how that lands.
-- **Skipping it:** the city is at the play, so it's the quietest evening to follow a lead.
+## Appendix: money
+- **Starting purse:** 100 shards each.
+- **Prize pot per round (Rounds 1–3, party):** 1st 2,500; 2nd 1,500; 3rd 800; every other team that competes 250 appearance fee. The Final pays nothing (the attack cuts it short); the audience with the king is the prize.
+- **Festival activity win:** 50 shards plus a Festival Token.
+- **Potions:** three tiers. The limit is one potion per rest, shared between Health and Energy.
 
-## The festival market (Shop)
-Edretnor is a city, and the festival has drawn every merchant in the region. Prices use the Market formula with no festival markup; Barter's Haggle applies as normal. Regrading at a smith is done by the next morning.
+  | Tier | Health potion | Energy potion | Price |
+  |---|---|---|---|
+  | Lesser | Restores half the health a rest would | Grants half your max energy | 200 |
+  | Regular | Restores what a rest would | Grants your max energy | 500 |
+  | Greater | Restores twice what a rest would | Grants twice your max energy | 1,200 |
 
-**Always in stock (Common materials, any Grade up to 20):** every weapon and armor type, Common Icon Forms (Aegis, Sanctum, Veil, Warden), every Foci and Shroud type (they have no rarity; their affixes carry it), ammunition, and basic gear.
+  All energy potions put their energy in a separate pool that lasts up to a minute or until used, so it can take you over your cap.
 
-| Item (normal-work material) | Grade 3 | Grade 5 |
-|---|---|---|
-| Light weapon, Light armor, Icon, Foci, Shroud | 160 | 240 |
-| Heavy weapon | 240 | 360 |
-| Medium armor | 320 | 480 |
-| Heavy armor | 480 | 720 |
-
-Half-work materials (Softwood, Copper, Cloth, Hide, Titanium) cost half; double-work (Bone, Stone) cost double.
-
-**The Uncommon rack:** each morning, roll 4 times on the d12 table (reroll repeats). Everything on it is Grade 5.
-
-| d12 | Item | Price |
-|---|---|---|
-| 1 | Steel weapon, light or heavy (any type) | 480 / 720 |
-| 2 | Bronze weapon, light or heavy (any type) | 480 / 720 |
-| 3 | Silver Coating light weapon | 480 |
-| 4 | Cold Iron heavy weapon (a Heavy Defender shield counts) | 720 |
-| 5 | Chitin or Hard Leather armor, Light or Medium | 480 / 960 |
-| 6 | Silver armor, Light or Medium | 480 / 960 |
-| 7 | Steel or Bronze Heavy armor | 1,440 |
-| 8 | Cold Iron Heavy armor | 1,440 |
-| 9 | Uncommon Icon: Prism or Vigil (Dream), Bane or Grudge (Nightmare) | 480 |
-| 10–11 | Uncommon affix (d5: Garnet, Topaz, Moonstone, Tourmaline, Zircon) | 400 |
-| 12 | Amberite light weapon or Quartz heavy weapon, for breaking magic | 480 / 720 |
-
-**The jeweler:** 1d3 Common affixes each day (d5: Quartz, Agate, Jasper, Obsidian, Hematite), 200 each.
-
-**The Watch quartermaster:** once a party has the third Round 3 Scout result ("a Royal Guard member closes the run"), it can find surplus here. A Persuade (Moderate 10) buys one Cold Iron Heavy Defender shield (Grade 5, 720) and one set of Silver Light armor (Grade 5, 480). This guarantees that a party that scouted well has the answer to Blackwell for sale.
-
-**Potions:** three tiers. The limit is still one potion per rest, shared between Health and Energy.
-
-| Tier | Health potion | Energy potion | Price | At the apothecary |
-|---|---|---|---|---|
-| Lesser | Restores half the health a rest would | Grants half your max energy | 200 | 1d4 of each per day |
-| Regular | Restores what a rest would | Grants your max energy | 500 | 1d2 of each per day |
-| Greater | Restores twice what a rest would | Grants twice your max energy | 1,200 | By commission, ready next morning |
-
-All energy potions put their energy in a separate pool that lasts up to a minute or until used, so it can take you over your cap.
-
-**Ammunition:** 20 for 20 shards.
-
-## Names
+## Appendix: names
 **Naming conventions:** Humans and Halflings use older English and American names (1700s–1800s). Elves use traditional fantasy-Elven names. City Fire Walkers and Red Tusks use Roman-style names; nomadic Fire Walkers and Wildlands Orcs use older Orcish names.
 
 | Role | Name |
@@ -209,4 +206,4 @@ All energy potions put their energy in a separate pool that lasts up to a minute
 | The Maw sleeper, a College apprentice (Elf) | Ilvaren Celeth |
 | The Sympathizer (Elven official) | Councilor Elarion Vael |
 
-Spares: Tavia Corvane and Mother Livara (Fire Walker). Still to name: the fourth finalist team, the Commons Cup (if you want another name), and the hunt's merchant, bell-ringer, head clerk and temple keepers.
+Spares: Tavia Corvane and Mother Livara (Fire Walker). Still to name: the fourth finalist team, the Commons Cup (if you want another name), the market's shopkeepers, and the hunt's merchant, bell-ringer, head clerk and temple keepers.

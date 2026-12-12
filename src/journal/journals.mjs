@@ -6,7 +6,6 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { createRequire } from "node:module";
 import { journal, stableId } from "../common.mjs";
 import { F } from "../folders.mjs";
-import { START_HERE } from "./start-here.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 // marked is a dev dependency (dev/package.json).
@@ -38,9 +37,10 @@ export function buildJournals({ actors, tables }) {
     return journal(key, name, pages(text, extra, link), { folderId: F.journal._id, sort });
   };
   return [
-    START_HERE,
+    J("start-here", "Start Here: The Fall of Edretnor", md("start-here"), 0),
     J("festival", "Days 1–4: The Festival", md("festival"), 100, [list("Tables", [
-      "@Table[Market: the Uncommon rack]", "@Table[Common affix gem]", "@Table[Uncommon affix gem]", "@Table[Round 1: projectile twists]"])]),
+      "@Table[Market: the Uncommon rack]", "@Table[Common affix gem]", "@Table[Uncommon affix gem]", "@Table[Round 1: projectile twists]"]),
+      list("Shops", ["@Actor[The Festival Market]", "@Actor[The Smith]", "@Actor[The Jeweler]", "@Actor[The Apothecary]", "@Actor[The Watch Quartermaster]"])]),
     J("round1", "Round 1: The Projectile Shoot", md("round1"), 200),
     J("hunt", "Round 2: The City Hunt", md("hunt"), 250),
     J("round2", "Round 3: The Protection Run", md("round2"), 300),
