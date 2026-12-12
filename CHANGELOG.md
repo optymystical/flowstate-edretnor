@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.3
+- **Shop tokens:** one Festival Market token (in the aisle between the stalls) instead of two; the smith's moved off the "Uncommon rack"
+  label; shop names always shown. A market scene laid out by an earlier version has its shop tokens moved once (and the extra market token
+  removed); after that the module only adds missing ones, so a shop the GM moves stays put.
+
 ## 0.10.2
 - The shop tokens are placed on a Festival Market scene imported with 0.10.0 too (the spots are built into the module), and the console
   says how many were placed.

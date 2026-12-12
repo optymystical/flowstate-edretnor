@@ -215,6 +215,6 @@ REG = [("The Smith", "shop", [(2, 1), (12, 1), (12, 8.3), (2, 8.3)]),
        ("Fortune-Teller", "activity", [(29.4, 26.4), (32.8, 26.4), (32.8, 29.4), (29.4, 29.4)]),
        ("Hall of Old Fears", "activity", [(35.6, 24.6), (42.0, 24.6), (42.0, 29.8), (35.6, 29.8)])]
 for name, kind, poly in REG: m.region(name, kind, [poly])
-for key, x, y in [("market", 4.7, 14.8), ("market", 14.7, 20.3), ("smith", 6.5, 4.8), ("jeweler", 17.5, 4.0), ("apothecary", 27, 4.0), ("watch", 37.7, 5.0)]:
+for key, x, y in [("market", 9.7, 15.9), ("smith", 8.3, 4.75), ("jeweler", 17.5, 4.0), ("apothecary", 27, 4.0), ("watch", 37.7, 5.0)]:
     m.marks.append({"name": f"token:{key}", "x": x, "y": y})
 finish(m, "festival-market", OUTD, ASSETS)

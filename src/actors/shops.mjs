@@ -30,7 +30,8 @@ function shop({ key, name, img, sort, description, open = true, buys = true, sel
     effects: [], flags: { [MODULE_ID]: { shop: key } },
     system: { description, open, markup: 100, buys, sellRate, random: {}, regrade, repair, orders, table: table ? tableUuid(table) : "", tableRolls },
     items: stock.map(([k, o], i) => row(key, i, k, o)),
-    prototypeToken: { name, actorLink: true, disposition: 0, displayName: 30, displayBars: 0, width: 1, height: 1,
+    prototypeToken: { name, actorLink: true, disposition: 0, displayName: 50,   // name always shown
+      displayBars: 0, width: 1, height: 1,
       texture: { src, scaleX: 1, scaleY: 1 }, sight: { enabled: false }, lockRotation: true, flags: {} }
   };
 }

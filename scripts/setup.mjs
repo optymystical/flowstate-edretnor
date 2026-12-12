@@ -19,29 +19,41 @@ const roll = async f => (await new Roll(f).evaluate()).total;
 // ---- the festival market's shops (src/actors/shops.mjs; the system's game.flowstate.shops, 0.107+) ----
 const shopActor = key => game.actors.find(a => a.type === "shop" && a.flags?.[MODULE_ID]?.shop === key);
 
-// Where the shop tokens go on the Festival Market, in pixels (the "token:" marks in dev/maps/market.py; the 0.10.1 scene also carries them
-// in its flags). Used when a scene from 0.10.0 doesn't have them.
-const SHOP_SPOTS = [{ shop: "market", x: 420, y: 1430 }, { shop: "market", x: 1420, y: 1980 }, { shop: "smith", x: 600, y: 430 }, { shop: "jeweler", x: 1700, y: 350 }, { shop: "apothecary", x: 2650, y: 350 }, { shop: "watch", x: 3720, y: 450 }];
+// Where the shop tokens go on the Festival Market, in pixels (the "token:" marks in dev/maps/market.py). LAYOUT goes up when they change:
+// a scene laid out under an older one has its shop tokens moved (and extras removed) once; otherwise only missing tokens are added, so a
+// GM who moves a shop keeps it where they put it.
+const SHOP_SPOTS = [{ shop: "market", x: 920, y: 1540 }, { shop: "smith", x: 780, y: 425 }, { shop: "jeweler", x: 1700, y: 350 },
+  { shop: "apothecary", x: 2650, y: 350 }, { shop: "watch", x: 3720, y: 450 }];
+const LAYOUT = 2;
+
 /**
- * Put the shops' tokens on the Festival Market scene at their spots (the scene's flags.<module>.shopTokens), skipping any already there.
- * Runs after import, on a GM's ready, and with Setup and Market Morning. Returns how many it placed.
+ * Put the shops' tokens on the Festival Market scene. Runs after import, on a GM's ready, and with Setup and Market Morning. Returns how
+ * many it placed or moved.
  */
 export async function placeShopTokens({ notify = false } = {}) {
   if (!game.user.isGM) return 0;
   const scene = game.scenes.find(s => s.flags?.[MODULE_ID]?.market);
   if (!scene) { if (notify) ui.notifications.warn("Edretnor: the Festival Market scene isn't in this world."); return 0; }
-  const spots = scene.flags[MODULE_ID].shopTokens ?? SHOP_SPOTS;
-  const data = [];
-  for (const { shop, x, y } of spots) {
-    const actor = shopActor(shop); if (!actor) continue;
-    if (scene.tokens.some(t => t.actorId === actor.id && Math.abs(t.x - x) < 50 && Math.abs(t.y - y) < 50)) continue;
-    const td = await actor.getTokenDocument({ x, y });
-    data.push(td.toObject());
+  const relayout = (scene.flags[MODULE_ID].shopLayout ?? 0) < LAYOUT;
+  const create = [], update = [], remove = [];
+  for (const key of new Set(SHOP_SPOTS.map(p => p.shop))) {
+    const actor = shopActor(key); if (!actor) continue;
+    const spots = SHOP_SPOTS.filter(p => p.shop === key), have = scene.tokens.filter(t => t.actorId === actor.id);
+    for (const [i, { x, y }] of spots.entries()) {
+      const t = have[i];
+      if (!t) create.push((await actor.getTokenDocument({ x, y })).toObject());
+      else if (relayout) update.push({ _id: t.id, x, y, displayName: CONST.TOKEN_DISPLAY_MODES.ALWAYS });
+    }
+    if (relayout) remove.push(...have.slice(spots.length).map(t => t.id));
   }
-  if (data.length) await scene.createEmbeddedDocuments("Token", data);
-  console.log(`${MODULE_ID} | shop tokens: ${data.length} placed, ${spots.length - data.length} already there or without a shop`);
-  if (notify) ui.notifications.info(data.length ? `Edretnor: placed ${data.length} shop tokens on the Festival Market.` : "Edretnor: the shop tokens are already on the Festival Market.");
-  return data.length;
+  if (remove.length) await scene.deleteEmbeddedDocuments("Token", remove);
+  if (update.length) await scene.updateEmbeddedDocuments("Token", update);
+  if (create.length) await scene.createEmbeddedDocuments("Token", create);
+  if (relayout) await scene.setFlag(MODULE_ID, "shopLayout", LAYOUT);
+  const n = create.length + update.length;
+  console.log(`${MODULE_ID} | shop tokens: ${create.length} placed, ${update.length} moved, ${remove.length} removed`);
+  if (notify) ui.notifications.info(n || remove.length ? `Edretnor: shop tokens placed (${create.length}), moved (${update.length}), removed (${remove.length}).` : "Edretnor: the shop tokens are already on the Festival Market.");
+  return n;
 }
 
 /** The stock rows one drawn result stands for: its own flags.flowstate.shop, an inner table rolled, or an Item to copy. */

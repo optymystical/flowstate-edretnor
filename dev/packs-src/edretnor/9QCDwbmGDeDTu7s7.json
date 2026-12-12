@@ -377,7 +377,7 @@
         "name": "The Festival Market",
         "actorLink": true,
         "disposition": 0,
-        "displayName": 30,
+        "displayName": 50,
         "displayBars": 0,
         "width": 1,
         "height": 1,
@@ -453,7 +453,7 @@
         "name": "The Smith",
         "actorLink": true,
         "disposition": 0,
-        "displayName": 30,
+        "displayName": 50,
         "displayBars": 0,
         "width": 1,
         "height": 1,
@@ -503,7 +503,7 @@
         "name": "The Jeweler",
         "actorLink": true,
         "disposition": 0,
-        "displayName": 30,
+        "displayName": 50,
         "displayBars": 0,
         "width": 1,
         "height": 1,
@@ -553,7 +553,7 @@
         "name": "The Apothecary",
         "actorLink": true,
         "disposition": 0,
-        "displayName": 30,
+        "displayName": 50,
         "displayBars": 0,
         "width": 1,
         "height": 1,
@@ -661,7 +661,7 @@
         "name": "The Watch Quartermaster",
         "actorLink": true,
         "disposition": 0,
-        "displayName": 30,
+        "displayName": 50,
         "displayBars": 0,
         "width": 1,
         "height": 1,
@@ -7509,39 +7509,7 @@
       "sounds": [],
       "flags": {
         "flowstate-edretnor": {
-          "market": true,
-          "shopTokens": [
-            {
-              "shop": "market",
-              "x": 420,
-              "y": 1430
-            },
-            {
-              "shop": "market",
-              "x": 1420,
-              "y": 1980
-            },
-            {
-              "shop": "smith",
-              "x": 600,
-              "y": 430
-            },
-            {
-              "shop": "jeweler",
-              "x": 1700,
-              "y": 350
-            },
-            {
-              "shop": "apothecary",
-              "x": 2650,
-              "y": 350
-            },
-            {
-              "shop": "watch",
-              "x": 3720,
-              "y": 450
-            }
-          ]
+          "market": true
         }
       }
     },

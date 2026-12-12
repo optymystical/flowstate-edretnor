@@ -18,11 +18,7 @@ const WALL = {
 };
 const REGION_COLORS = ["#c0392b", "#2e86c1", "#28b463", "#d4ac0d", "#8e44ad", "#ca6f1e", "#17a589", "#7f8c8d"];
 
-/** Where the shop tokens go (the map's "token:<shop>" marks), in pixels. The module places the tokens after import (scripts/setup.mjs
- * placeShopTokens): Foundry v14 drops tokens baked into an Adventure's scene. */
-const shopSpots = (d, G) => d.marks.filter(mk => mk.name.startsWith("token:")).map(mk => ({ shop: mk.name.slice(6), x: Math.round((mk.x - 0.5) * G), y: Math.round((mk.y - 0.5) * G) }));
-
-function scene(key, name, file, { grid, journal = null, darkness = 0, globalLight = true, tokenVision = false, sort = 0, flags = {}, navName = null, shops = null }) {
+function scene(key, name, file, { grid, journal = null, darkness = 0, globalLight = true, tokenVision = false, sort = 0, flags = {}, navName = null }) {
   const d = data(file);
   const [gw, gh, G] = d.grid;
   const width = gw * G, height = gh * G;
@@ -47,13 +43,13 @@ function scene(key, name, file, { grid, journal = null, darkness = 0, globalLigh
     regions: d.regions.map((r, i) => ({ _id: stableId(`region:${key}:${i}`), name: r.name, color: REGION_COLORS[i % REGION_COLORS.length],
       shapes: r.shapes, behaviors: [], flags: { [MODULE_ID]: { kind: r.kind } } })),
     drawings: [], notes: [], tokens: [], tiles: [], sounds: [],
-    flags: { [MODULE_ID]: { ...flags, ...(shops ? { shopTokens: shopSpots(d, G) } : {}) } }
+    flags: { [MODULE_ID]: flags }
   };
 }
 
 const J = key => stableId(`journal:${key}`);
 export const SCENES = [
-  scene("market", "The Festival Market", "festival-market", { grid: { size: 100 }, journal: J("festival"), sort: 50, flags: { market: true }, shops: true }),
+  scene("market", "The Festival Market", "festival-market", { grid: { size: 100 }, journal: J("festival"), sort: 50, flags: { market: true } }),
   scene("round1", "Round 1: The Projectile Shoot", "round1-field", { grid: { size: 100 }, journal: J("round1"), sort: 100, flags: { round1: true } }),
   scene("round2", "Round 3: The Protection Run", "round2-track", { grid: { size: 100 }, journal: J("round2"), sort: 200, flags: { round2: true } }),
   scene("conservatory", "The Final: The Clockwork Conservatory", "conservatory", { grid: { size: 100 }, journal: J("round3"), sort: 300,
