@@ -505,28 +505,43 @@ export class FestivalPanel extends foundry.applications.api.ApplicationV2 {
   static DEFAULT_OPTIONS = {
     id: "edretnor-festival-panel", tag: "section", classes: ["edretnor-festival"],
     window: { title: "Festival Activities", icon: "fa-solid fa-flag", resizable: true },
-    position: { width: 520, height: "auto" },
+    position: { width: 560, height: 640 },
     actions: { mode: FestivalPanel.#mode, all: FestivalPanel.#all, open: FestivalPanel.#open, cut: FestivalPanel.#cut, cup: FestivalPanel.#cup, finish: () => finishTrial(), scene: FestivalPanel.#scene }
   };
   static open() { if (!game.user.isGM) return ui.notifications.warn("The Festival panel is for the GM."); (FestivalPanel.instance ??= new FestivalPanel()).render({ force: true }); return FestivalPanel.instance; }
   async _renderHTML() {
     const s = state(), t = trialState();
-    const btn = (key, m, cur) => `<button data-action="mode" data-key="${key}" data-mode="${m}" class="${cur === m ? "on" : ""}">${m[0].toUpperCase()}${m.slice(1)}</button>`;
-    const rows = Object.entries(STATIONS).map(([key, st]) => {
-      const cur = s.stations?.[key] ?? "ask";
-      return `<tr><td><strong>${esc(st.name)}</strong><br><small>${esc(st.test)}</small></td><td>${btn(key, "open", cur)} ${btn(key, "ask", cur)} ${btn(key, "closed", cur)}</td></tr>`;
-    }).join("");
-    return `<p><strong>The festival is ${s.open ? "open" : "closed"}.</strong> <button data-action="open">${s.open ? "Close it" : "Open it"}</button>
-      <button data-action="all" data-mode="open">All open</button> <button data-action="all" data-mode="ask">All ask</button> <button data-action="all" data-mode="closed">All closed</button></p>
-      <table class="fa">${rows}</table>
-      <p><strong>Commons Cup:</strong> ${s.cut ? `the party is in it, with <strong>${s.cup ?? 0}</strong> points (3 reaches the final).` : "the party hasn't been cut."}
-      <button data-action="cut">${s.cut ? "Not in the Cup" : "The party was cut"}</button> <button data-action="cup">Set points</button></p>
-      ${t.key ? `<p><strong>Running:</strong> ${esc(STATIONS[t.key].name)}. <button data-action="finish">End it now</button></p>` : ""}
-      <p><button data-action="scene">Open the market scene</button></p>
-      <p><small>Players click a marker on the Festival Market. <em>Open</em> runs it; <em>Ask</em> asks you first; <em>Closed</em> refuses. Right-click a
-      marker to cycle it. Each character can win each activity once (50 shards and its token).</small></p>
-      <style>.edretnor-festival table.fa { width: 100%; } .edretnor-festival td { padding: 3px 4px; vertical-align: middle; }
-      .edretnor-festival button { width: auto; padding: 1px 8px; } .edretnor-festival button.on { background: #5a7a3a; color: #fff; }</style>`;
+    const seg = (key, cur) => `<span class="efp-seg">${["open", "ask", "closed"].map(m =>
+      `<button type="button" data-action="mode" data-key="${key}" data-mode="${m}" class="${cur === m ? `on ${m}` : ""}">${m[0].toUpperCase()}${m.slice(1)}</button>`).join("")}</span>`;
+    const rows = Object.entries(STATIONS).map(([key, st]) => `<div class="efp-row"><div><strong>${esc(st.name)}</strong><br><small>${esc(st.test)}</small></div>${seg(key, s.stations?.[key] ?? "ask")}</div>`).join("");
+    return `<div class="efp">
+      <div class="efp-bar"><span>The festival is <strong>${s.open ? "open" : "closed"}</strong>.</span>
+        <button type="button" data-action="open">${s.open ? "Close it" : "Open it"}</button></div>
+      <div class="efp-bar"><span>Set every activity:</span><span class="efp-seg">
+        <button type="button" data-action="all" data-mode="open">Open</button><button type="button" data-action="all" data-mode="ask">Ask</button><button type="button" data-action="all" data-mode="closed">Closed</button></span></div>
+      <div class="efp-list">${rows}</div>
+      <div class="efp-bar"><span><strong>Commons Cup:</strong> ${s.cut ? `the party is in it, with <strong>${s.cup ?? 0}</strong> points (3 reaches the final).` : "the party hasn't been cut."}</span>
+        <button type="button" data-action="cut">${s.cut ? "Not in the Cup" : "The party was cut"}</button> <button type="button" data-action="cup">Set points</button></div>
+      ${t.key ? `<div class="efp-bar"><span><strong>Running:</strong> ${esc(STATIONS[t.key].name)}.</span> <button type="button" data-action="finish">End it now</button></div>` : ""}
+      <div class="efp-bar"><button type="button" data-action="scene">Open the market scene</button></div>
+      <p class="efp-note">Players click a marker on the Festival Market. <em>Open</em> runs it; <em>Ask</em> asks you first; <em>Closed</em> refuses.
+      Right-click a marker to cycle it. Each character can win each activity once (50 shards and its token).</p>
+      </div>
+      <style>
+      .edretnor-festival .window-content { overflow-y: auto; padding: 8px 10px; }
+      .edretnor-festival .efp { display: flex; flex-direction: column; gap: 6px; }
+      .edretnor-festival .efp-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+      .edretnor-festival .efp-bar > span:first-child { flex: 1 1 auto; }
+      .edretnor-festival button { flex: 0 0 auto; width: auto; height: auto; min-height: 0; line-height: 1.5; margin: 0; padding: 2px 10px; white-space: nowrap; }
+      .edretnor-festival .efp-list { display: flex; flex-direction: column; border-top: 1px solid rgba(128,128,128,.35); }
+      .edretnor-festival .efp-row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px; padding: 4px 2px; border-bottom: 1px solid rgba(128,128,128,.35); }
+      .edretnor-festival .efp-seg { display: inline-flex; }
+      .edretnor-festival .efp-seg button { border-radius: 0; }
+      .edretnor-festival .efp-seg button:first-child { border-radius: 4px 0 0 4px; } .edretnor-festival .efp-seg button:last-child { border-radius: 0 4px 4px 0; }
+      .edretnor-festival .efp-seg button.on.open { background: #4f7a3a; color: #fff; } .edretnor-festival .efp-seg button.on.ask { background: #a8781e; color: #fff; }
+      .edretnor-festival .efp-seg button.on.closed { background: #5a5a5a; color: #fff; }
+      .edretnor-festival .efp-note { font-size: 12px; opacity: .8; margin: 4px 0 0; }
+      </style>`;
   }
   _replaceHTML(result, content) { content.innerHTML = result; }
   _onClose(options) { super._onClose?.(options); FestivalPanel.instance = null; }

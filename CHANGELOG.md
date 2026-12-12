@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.2
+- **The Festival Activities panel** scrolls (a fixed, resizable height) and is laid out in rows: each activity's name and test on the
+  left, an Open / Ask / Closed button group on the right, coloured by the current setting.
+
 ## 0.12.1
 - **Nine fixed spreads** for the fortune-teller, one per festival thread: the city's future, the cult, the king, the Final, the rivals, the
   College and the officials, the missing, the old faith, and the Royal Guard's run. Each has her three lines and what they point to (for

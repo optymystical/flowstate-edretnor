@@ -3,6 +3,10 @@
 New or changed UI in this module, newest first, for the UI designer. (The designer is working on the core system for now; this list is kept
 so module UI can be handed over later.)
 
+## 0.12.2 (2026-12-12)
+- **Festival Activities panel** relaid: 560×640 and scrolling; one row per activity (name and test, then a joined Open / Ask / Closed button
+  group: green, amber, grey when selected); top and bottom bars for the festival switch, set-all, the Commons Cup and the market scene.
+
 ## 0.12.0 (2026-12-12)
 - **Fortune-teller** (new): a question prompt (player), a dealing dialog (GM: a fixed-spread select and three card selects), and a reading
   window with three cards drawn in HTML (`.edr-card`: blue gradient for Dream, purple for Nightmare, gold border) and a Read button on the
