@@ -19,6 +19,26 @@ const roll = async f => (await new Roll(f).evaluate()).total;
 // ---- the festival market's shops (src/actors/shops.mjs; the system's game.flowstate.shops, 0.107+) ----
 const shopActor = key => game.actors.find(a => a.type === "shop" && a.flags?.[MODULE_ID]?.shop === key);
 
+/**
+ * Put the shops' tokens on the Festival Market scene at their spots (the scene's flags.<module>.shopTokens), skipping any already there.
+ * Runs after import, on a GM's ready, and with Setup and Market Morning. Returns how many it placed.
+ */
+export async function placeShopTokens({ notify = false } = {}) {
+  if (!game.user.isGM) return 0;
+  const scene = game.scenes.find(s => s.flags?.[MODULE_ID]?.market);
+  const spots = scene?.flags[MODULE_ID].shopTokens ?? [];
+  const data = [];
+  for (const { shop, x, y } of spots) {
+    const actor = shopActor(shop); if (!actor) continue;
+    if (scene.tokens.some(t => t.actorId === actor.id && Math.abs(t.x - x) < 50 && Math.abs(t.y - y) < 50)) continue;
+    const td = await actor.getTokenDocument({ x, y });
+    data.push(td.toObject());
+  }
+  if (data.length) await scene.createEmbeddedDocuments("Token", data);
+  if (notify) ui.notifications.info(data.length ? `Edretnor: placed ${data.length} shop tokens on the Festival Market.` : "Edretnor: the shop tokens are already on the Festival Market.");
+  return data.length;
+}
+
 /** The stock rows one drawn result stands for: its own flags.flowstate.shop, an inner table rolled, or an Item to copy. */
 async function rowsOf(result) {
   const want = result.flags?.flowstate?.shop;
@@ -54,6 +74,7 @@ export async function marketMorning({ post = true } = {}) {
   if (!shops) { ui.notifications.error("Edretnor: the market needs Flow State system 0.107 or later (its shops)."); return ""; }
   const smith = shopActor("smith"), jeweler = shopActor("jeweler"), apothecary = shopActor("apothecary");
   if (!smith || !jeweler || !apothecary) { ui.notifications.warn("Edretnor: import the Adventure's Festival Market shops first."); return ""; }
+  await placeShopTokens();
   await shops.stock(smith, await drawRows("market-uncommon-rack", 4), { replace: true });
   await shops.stock(jeweler, await drawRows("gem-common", await roll("1d3")), { replace: true });
   const [lh, le, h, e] = [await roll("1d4"), await roll("1d4"), await roll("1d2"), await roll("1d2")];

@@ -7,7 +7,7 @@
  *   macro), marketMorning (stocks the festival market's shops), the Crawl Panel (crawl-panel.mjs, rules in crawl-rules.mjs) and the Conservatory's facet lights.
  */
 import { registerCrawlSettings, CrawlPanel, newCrawl, getCrawl } from "./crawl-panel.mjs";
-import { prepareRun, marketMorning, lightFacet, lightFacetDialog } from "./setup.mjs";
+import { prepareRun, marketMorning, placeShopTokens, lightFacet, lightFacetDialog } from "./setup.mjs";
 import { registerRound2Settings, registerRound2Hooks, Round2Panel } from "./round2.mjs";
 import { registerRound1Settings, registerRound1Hooks, Round1Panel, launch, clearLaunch, landShots, revealWisp, drawRun, breakerVolley, clearSmoke, stripWard } from "./round1.mjs";
 
@@ -60,14 +60,15 @@ Hooks.once("init", () => {
   registerRound2Settings();
   registerRound2Hooks();
   const mod = game.modules.get(MODULE_ID);
-  if (mod) mod.api = { applyWorldSettings, openImporter, WORLD_SETTINGS, prepareRun, marketMorning, lightFacet, lightFacetDialog,
+  if (mod) mod.api = { applyWorldSettings, openImporter, WORLD_SETTINGS, prepareRun, marketMorning, placeShopTokens, lightFacet, lightFacetDialog,
     openCrawlPanel: () => CrawlPanel.open(), newCrawl, getCrawl,
     openRound1Panel: () => Round1Panel.open(), openRound2Panel: () => Round2Panel.open(), launch, clearLaunch, landShots, revealWisp, drawRun, breakerVolley, clearSmoke, stripWard };
 });
 
-// First time a GM opens the world: offer the import.
+// First time a GM opens the world: offer the import. Every time: make sure the shop tokens are on the market scene.
 Hooks.once("ready", async () => {
   if (!game.user.isActiveGM) return;
+  await placeShopTokens().catch(err => console.warn(`${MODULE_ID} | shop tokens`, err));
   if (game.settings.get(MODULE_ID, "importState")) return;
   const { DialogV2 } = foundry.applications.api;
   const yes = await DialogV2.confirm({
@@ -85,4 +86,5 @@ Hooks.on("importAdventure", async (adventure /* , formData, created, updated */)
   if (!game.user.isGM) return;
   await game.settings.set(MODULE_ID, "importState", "imported");
   await applyWorldSettings();
+  await placeShopTokens();
 });

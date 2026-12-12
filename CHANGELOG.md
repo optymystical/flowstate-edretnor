@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.1
+- **Shop tokens** are placed on the Festival Market by the module (after import, whenever a GM opens the world, and with Setup and
+  Market Morning) instead of being baked into the scene: Foundry v14's import dropped them. Tokens already there aren't doubled.
+
 ## 0.10.0
 - **Needs Flow State 0.107.0 or later** (objects and shops).
 - **The Festival Market** (new scene): Edretnor's town square during the festival, with the smith, the jeweler, the apothecary and the

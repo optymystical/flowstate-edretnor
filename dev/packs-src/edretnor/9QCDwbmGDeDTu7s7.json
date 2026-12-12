@@ -7504,163 +7504,44 @@
       ],
       "drawings": [],
       "notes": [],
-      "tokens": [
-        {
-          "_id": "P0Br3Qn6AioPo1gC",
-          "name": "The Festival Market",
-          "actorId": "aNRNvX0oAHn4cdIT",
-          "actorLink": true,
-          "x": 420,
-          "y": 1430,
-          "width": 1,
-          "height": 1,
-          "texture": {
-            "src": "modules/flowstate-edretnor/assets/tokens/shop_market.png",
-            "scaleX": 1,
-            "scaleY": 1
-          },
-          "disposition": 0,
-          "displayName": 30,
-          "displayBars": 0,
-          "lockRotation": true,
-          "hidden": false,
-          "sight": {
-            "enabled": false
-          },
-          "delta": {},
-          "flags": {}
-        },
-        {
-          "_id": "pu2xjjnE64iTnsLa",
-          "name": "The Festival Market",
-          "actorId": "aNRNvX0oAHn4cdIT",
-          "actorLink": true,
-          "x": 1420,
-          "y": 1980,
-          "width": 1,
-          "height": 1,
-          "texture": {
-            "src": "modules/flowstate-edretnor/assets/tokens/shop_market.png",
-            "scaleX": 1,
-            "scaleY": 1
-          },
-          "disposition": 0,
-          "displayName": 30,
-          "displayBars": 0,
-          "lockRotation": true,
-          "hidden": false,
-          "sight": {
-            "enabled": false
-          },
-          "delta": {},
-          "flags": {}
-        },
-        {
-          "_id": "AGVEZSguLhOFJIEW",
-          "name": "The Smith",
-          "actorId": "ex9KZu2yOJvNODbY",
-          "actorLink": true,
-          "x": 600,
-          "y": 430,
-          "width": 1,
-          "height": 1,
-          "texture": {
-            "src": "modules/flowstate-edretnor/assets/tokens/shop_smith.png",
-            "scaleX": 1,
-            "scaleY": 1
-          },
-          "disposition": 0,
-          "displayName": 30,
-          "displayBars": 0,
-          "lockRotation": true,
-          "hidden": false,
-          "sight": {
-            "enabled": false
-          },
-          "delta": {},
-          "flags": {}
-        },
-        {
-          "_id": "fNESrLJQaijtaiNs",
-          "name": "The Jeweler",
-          "actorId": "FSbEicMckgyAz5iY",
-          "actorLink": true,
-          "x": 1700,
-          "y": 350,
-          "width": 1,
-          "height": 1,
-          "texture": {
-            "src": "modules/flowstate-edretnor/assets/tokens/shop_jeweler.png",
-            "scaleX": 1,
-            "scaleY": 1
-          },
-          "disposition": 0,
-          "displayName": 30,
-          "displayBars": 0,
-          "lockRotation": true,
-          "hidden": false,
-          "sight": {
-            "enabled": false
-          },
-          "delta": {},
-          "flags": {}
-        },
-        {
-          "_id": "vR9Ev92gvZLG1vza",
-          "name": "The Apothecary",
-          "actorId": "cHFIosBVKrobGh1e",
-          "actorLink": true,
-          "x": 2650,
-          "y": 350,
-          "width": 1,
-          "height": 1,
-          "texture": {
-            "src": "modules/flowstate-edretnor/assets/tokens/shop_apothecary.png",
-            "scaleX": 1,
-            "scaleY": 1
-          },
-          "disposition": 0,
-          "displayName": 30,
-          "displayBars": 0,
-          "lockRotation": true,
-          "hidden": false,
-          "sight": {
-            "enabled": false
-          },
-          "delta": {},
-          "flags": {}
-        },
-        {
-          "_id": "Ssyf5ygBZPMVctDA",
-          "name": "The Watch Quartermaster",
-          "actorId": "BVCtCL2AgNm1zzZC",
-          "actorLink": true,
-          "x": 3720,
-          "y": 450,
-          "width": 1,
-          "height": 1,
-          "texture": {
-            "src": "modules/flowstate-edretnor/assets/tokens/shop_watch.png",
-            "scaleX": 1,
-            "scaleY": 1
-          },
-          "disposition": 0,
-          "displayName": 30,
-          "displayBars": 0,
-          "lockRotation": true,
-          "hidden": false,
-          "sight": {
-            "enabled": false
-          },
-          "delta": {},
-          "flags": {}
-        }
-      ],
+      "tokens": [],
       "tiles": [],
       "sounds": [],
       "flags": {
         "flowstate-edretnor": {
-          "market": true
+          "market": true,
+          "shopTokens": [
+            {
+              "shop": "market",
+              "x": 420,
+              "y": 1430
+            },
+            {
+              "shop": "market",
+              "x": 1420,
+              "y": 1980
+            },
+            {
+              "shop": "smith",
+              "x": 600,
+              "y": 430
+            },
+            {
+              "shop": "jeweler",
+              "x": 1700,
+              "y": 350
+            },
+            {
+              "shop": "apothecary",
+              "x": 2650,
+              "y": 350
+            },
+            {
+              "shop": "watch",
+              "x": 3720,
+              "y": 450
+            }
+          ]
         }
       }
     },
