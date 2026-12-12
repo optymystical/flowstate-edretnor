@@ -183,13 +183,14 @@ export async function openStation(key) {
 }
 
 /* ---------------- rolling with the system's dice ---------------- */
-/** Run one of the system's rolls and read its result (from its return value, or from the card it posts). */
+/** Run one of the system's rolls and read its result (its return value; older systems: the card it posts). */
 async function captureResult(actor, fn) {
   let msg = null;
   const hook = Hooks.on("createChatMessage", m => { if (m.speaker?.actor === actor.id && m.author?.id === game.user.id) msg = m; });
   let ret;
   try { ret = await fn(); } finally { Hooks.off("createChatMessage", hook); }
-  if (ret && Number.isFinite(ret.result)) return ret.result;
+  if (ret?.auto) return Infinity;                                   // an automatic success (a stat check)
+  if (ret && Number.isFinite(ret.result)) return ret.result;          // system 0.109+: every roll returns { result, message }
   if (!msg) return null;
   if (/Automatic success/.test(msg.content)) return Infinity;
   const m = String(msg.content).match(/Result:\s*<strong>(\d+)<\/strong>/);
@@ -327,6 +328,14 @@ export async function finishTrial({ deleted = false } = {}) {
 }
 
 /* ---------------- the prize ---------------- */
+// The system's Festival Token for each kind (docs/PACK_IDS.md, token.<kind>); the unmarked token is the fallback.
+const TOKEN_UUIDS = {
+  perception: "Compendium.flowstate.consumables.Item.zAWENXSJFGf7IW2F", athletics: "Compendium.flowstate.consumables.Item.EdFkBB3aV7846Mo1",
+  deception: "Compendium.flowstate.consumables.Item.JYEq5Fq0bANsFQl3", persuasion: "Compendium.flowstate.consumables.Item.xoqFrmPlSvLL2JMR",
+  stealth: "Compendium.flowstate.consumables.Item.H8uwMqGvKHItPl72", initiative: "Compendium.flowstate.consumables.Item.Z27ZMFXHoAYuG151",
+  fear: "Compendium.flowstate.consumables.Item.Kw2FdIZAEMExtUyE", attack: "Compendium.flowstate.consumables.Item.aXimoqRNd9VRwYq8",
+  damage: "Compendium.flowstate.consumables.Item.9YIKIIXkwnLfFbpE", protection: "Compendium.flowstate.consumables.Item.aF6F2BscXSEKQBR5"
+};
 const TOKEN_UUID = "Compendium.flowstate.consumables.Item.mXQdpX5MRZIQVv5R";
 const AMMO = ["rapid", "assault", "blast", "longshot"];
 async function award(actor, key) {
@@ -336,7 +345,7 @@ async function award(actor, key) {
   const c0 = Number(actor.system.currency?.c0) || 0;
   await actor.update({ "system.currency.c0": c0 + 50 });
   const items = [];
-  const base = await fromUuid(TOKEN_UUID);
+  const base = (await fromUuid(TOKEN_UUIDS[st.token] ?? TOKEN_UUID)) ?? (await fromUuid(TOKEN_UUID));
   if (base) { const d = base.toObject(); delete d._id; d.name = st.tokenName; d.system.checkType = st.token; items.push(d); }
   if (st.ammo) {
     const type = actor.items.find(i => i.type === "weapon" && i.system?.equipped && AMMO.includes(i.system.weaponType))?.system.weaponType;

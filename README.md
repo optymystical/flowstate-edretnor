@@ -1,6 +1,6 @@
 # Flow State: The Fall of Edretnor
 
-The Flow State starter campaign as a Foundry VTT module (Foundry v14, Flow State system 0.107.0+): one Adventure holding the
+The Flow State starter campaign as a Foundry VTT module (Foundry v14, Flow State system 0.109.0+): one Adventure holding the
 tournament at Edretnor, its festival, the cult attack, the escape through the city and the audience with the king.
 
 ## Install (private testing)

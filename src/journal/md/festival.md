@@ -139,7 +139,7 @@ Every activity is a contest against two festival regulars, and every character c
 | **The Hall of Old Fears:** a haunted walk staged with Mental effects | Resisting Fear (Con, Will or Build check) | Rooms needing 10, 15, 20, 25, 30; fail and you flee. Two regulars roll d30s. The last one in wins; if everyone left fails a room, the highest roll does | Ember Token |
 | **The Fortune-Teller's Tent** | — | No contest and no prize (for now). She's hiding something: a hint for the crawl, and foreshadowing. She also brings up Paan's severed finger without being asked (a hint for the hunt's temple). | — |
 
-> **GM note:** the Breaking Post and the Barrage run as a one-round combat on the market scene, one at a time. The character's token has to be on the scene; it's moved to the post or the chalk circle, and the round ends when the player ends their turn. Energy and anything else spent stays spent. Until the core system adds them, the Anvil and Bulwark Tokens ask which roll to set when first used.
+> **GM note:** the Breaking Post and the Barrage run as a one-round combat on the market scene, one at a time. The character's token has to be on the scene; it's moved to the post or the chalk circle, and the round ends when the player ends their turn. Energy and anything else spent stays spent.
 
 ## Appendix: rival teams
 | Team | Round 1 | The hunt | The run | Day 4 | In the crawl | Later |

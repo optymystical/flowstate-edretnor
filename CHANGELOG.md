@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.11.1
+- **Needs Flow State 0.109.0 or later.** Festival prizes are the system's own Festival Token for each kind (Damage and Protection
+  included, so the Anvil and Bulwark Tokens work from the first use); the activities read results straight from the system's rolls.
+
 ## 0.11.0
 - **Festival activities are automated** (`scripts/festival.mjs`): each has a clickable marker on the Festival Market. A player clicks it and
   the module runs the contest with the system's own rolls, then pays the prize (50 shards and the activity's Festival Token, once per
