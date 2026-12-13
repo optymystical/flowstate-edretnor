@@ -36,7 +36,7 @@
 - **Projectiles are objects** (the system's Object tick): no Pain Threshold, never Unconscious or Prone, not living. The Wardwing is the exception: it's living.
 
 **What's yours:**
-- **Festival Lantern:** click **Breaker volley** at the start of each of its 2 rounds and **Shots land** when they hit. Take Wards, Shields and Block on the lantern off by hand.
+- **Festival Lantern:** click **Breaker volley** at the start of each of its 2 rounds and **Shots land** when they hit. Each shot goes through the system's damage, so temp HP (Bloom), Wards, Shields and armor on the lantern count by themselves; only a Block or Parry is yours to rule.
 - **Veiled Wisp:** **Reveal** it once someone spots it.
 - **Smoke Gourd:** **Clear the smoke** once someone clears or sees through it.
 - **Mirror Plate:** **Strip the ward** when someone dispels it.

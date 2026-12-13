@@ -284,18 +284,31 @@ export async function breakerVolley() {
     await launch("breakershot", { at: [c.x / G + Math.cos(a) * 2.2, c.y / G + Math.sin(a) * 1.6], flight: false });
   }
 }
-/** The breaker shots still in the air hit the Festival Lantern: 3d10 each. */
+/**
+ * The breaker shots still in the air hit the Festival Lantern: 3d10 physical each, one at a time through the system's own damage
+ * (game.flowstate.actions.applyDamage), so whatever protects the Lantern counts: temp HP (Bloom and the like), Wards, Shields, armor,
+ * a Festival Token (Protection). Blocking and Parrying are reactions to an attack, so those stay the GM's to rule.
+ */
 export async function landShots() {
   const scene = sceneR1(); if (!scene) return;
   const shots = launched(scene, "breakershot");
   const [lantern] = launched(scene, "lantern");
   const live = shots.filter(t => (t.actor?.system.hp.value ?? 0) > 0);
-  let total = 0; const rolls = [];
-  for (let i = 0; i < live.length; i++) { const r = await new Roll("3d10").evaluate(); rolls.push(r); total += r.total; }
-  if (lantern && total) await lantern.actor.update({ "system.hp.value": lantern.actor.system.hp.value - total });
+  const rolls = [];
+  for (let i = 0; i < live.length; i++) rolls.push(await new Roll("3d10").evaluate());
+  const total = rolls.reduce((n, r) => n + r.total, 0);
+  const actor = lantern?.actor, before = actor?.system.hp.value ?? 0;
+  const apply = game.flowstate?.actions?.applyDamage;
+  if (actor && total) {
+    for (const r of rolls) {
+      if (apply) await apply(actor, r.total, "physical", { archetype: "martial" });
+      else await actor.update({ "system.hp.value": actor.system.hp.value - r.total });
+    }
+  }
   if (shots.length) await scene.deleteEmbeddedDocuments("Token", shots.map(t => t.id));
+  const after = actor?.system.hp.value ?? 0, lost = Math.max(0, before - after);
   await ChatMessage.create({ rolls, whisper: gmIds(), speaker: { alias: "Round 1" },
-    content: `<p><strong>Breaker shots:</strong> ${shots.length - live.length} shot down, ${live.length} land${live.length === 1 ? "s" : ""} on the Festival Lantern${live.length ? ` for ${rolls.map(r => r.total).join(" + ")} = <strong>${total}</strong>` : ""}. Shielding, Wards and Block on the lantern still apply: adjust its health by hand. It has ${lantern ? lantern.actor.system.hp.value : "?"} health left.</p>` });
+    content: `<p><strong>Breaker shots:</strong> ${shots.length - live.length} shot down, ${live.length} land${live.length === 1 ? "s" : ""} on the Festival Lantern${live.length ? ` for ${rolls.map(r => r.total).join(" + ")} = <strong>${total}</strong>` : ""}.${live.length && actor ? ` After its protection (temp HP, Wards, Shields, armor), it loses <strong>${lost}</strong> health.` : ""} It has ${actor ? after : "?"} health left.${live.length ? " A Block or Parry on a shot is yours to rule: give that health back by hand." : ""}</p>` });
 }
 /** Reveal the Veiled Wisp (to everyone; it's been spotted). */
 export async function revealWisp() {

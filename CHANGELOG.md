@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.12.3
+- **Fixed: the Festival Lantern ignored its protection.** *Shots land* took the breaker shots' total straight off its health, so temp HP
+  (Bloom), Wards, Shields and armor on it did nothing. Each shot now goes through the system's own damage, one at a time, and the card says
+  what the Lantern actually lost.
+
 ## 0.12.2
 - **The Festival Activities panel** scrolls (a fixed, resizable height) and is laid out in rows: each activity's name and test on the
   left, an Open / Ask / Closed button group on the right, coloured by the current setting.
