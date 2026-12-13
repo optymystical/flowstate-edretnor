@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.13.0
+- **Fixed: the Heartstone (and the other Round 1 gimmicks) took full damage.** The rune's reduction was announced but the system's damage
+  still landed in full. After every hit, the GM's client now checks what the projectile was left with and puts back anything its gimmick
+  (the Heartstone's rune, the Geode's shell, the Wardwing's Flit and Ward, the Mirror Plate's ward, Snapshot, the Splitter) should have stopped.
+- **Round 1 is about 30% harder** (playtest: 20–33% too easy). Health of every launch except the Heartstone and the Festival Lantern goes up
+  by about 30% (Ironheart 65 per shooter, Hailshot 16, Skyglass 13, Snapshot 10 per member, Geode 26 and shell 32, Wardwing 7 and Ward 20,
+  Veiled Wisp, Splitter, Twin Flight, Smoke Gourd and Mirror Plate 20, shards 7, Gale Kite 13, Mirror Plate ward 13, breaker shots 7). The
+  Heartstone stays at 75 per shooter: working properly, it's already much harder than it played.
+
 ## 0.12.3
 - **Fixed: the Festival Lantern ignored its protection.** *Shots land* took the breaker shots' total straight off its health, so temp HP
   (Bloom), Wards, Shields and armor on it did nothing. Each shot now goes through the system's own damage, one at a time, and the card says

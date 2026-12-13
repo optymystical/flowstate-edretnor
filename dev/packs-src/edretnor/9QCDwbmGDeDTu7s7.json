@@ -791,7 +791,7 @@
           "key": "projectile-ironheart",
           "projectile": "ironheart",
           "r1hp": {
-            "per": 50
+            "per": 65
           }
         }
       },
@@ -799,7 +799,7 @@
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 59,
+          "con": 76,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -826,10 +826,10 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Launch 1, the opener: a slow iron ball.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>4</strong>; health <strong>50 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Tanky and simple: the damage showcase (Cleave, Striker's Rend, Heave, Acid's Melt, Destruction's Corrode).</p>",
+        "biography": "<p><em>Launch 1, the opener: a slow iron ball.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>4</strong>; health <strong>65 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Tanky and simple: the damage showcase (Cleave, Striker's Rend, Heave, Acid's Melt, Destruction's Corrode).</p>",
         "hp": {
-          "value": 350,
-          "lost": 4
+          "value": 455,
+          "lost": 1
         },
         "energy": {
           "value": 0
@@ -885,7 +885,7 @@
           "key": "projectile-hailshot",
           "projectile": "hailshot",
           "r1hp": {
-            "fixed": 12
+            "fixed": 16
           }
         }
       },
@@ -893,7 +893,7 @@
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 4,
+          "con": 6,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -920,10 +920,10 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Launch 2: two pebbles per party member, fired together.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>5</strong>; health <strong>12</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>All of them must be destroyed. One hit breaks a pebble, but there are more than single-target attacks can reach in a round: Area attacks, Blast weapons and Force tricks (knocking pebbles into each other) are the answer.</p>",
+        "biography": "<p><em>Launch 2: two pebbles per party member, fired together.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>5</strong>; health <strong>16</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>All of them must be destroyed. One hit breaks a pebble, but there are more than single-target attacks can reach in a round: Area attacks, Blast weapons and Force tricks (knocking pebbles into each other) are the answer.</p>",
         "hp": {
-          "value": 12,
-          "lost": 0
+          "value": 16,
+          "lost": 2
         },
         "energy": {
           "value": 0
@@ -979,7 +979,7 @@
           "key": "projectile-skyglass",
           "projectile": "skyglass",
           "r1hp": {
-            "per": 10
+            "per": 13
           }
         }
       },
@@ -987,7 +987,7 @@
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 24,
+          "con": 31,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -1014,9 +1014,9 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Launch 3: a glass bead no bigger than a thumbnail.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>12</strong>; health <strong>10 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>No crits are possible. Rewards Advantage, rerolls, Exact (which damages on a miss) and attack volume.</p>",
+        "biography": "<p><em>Launch 3: a glass bead no bigger than a thumbnail.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>12</strong>; health <strong>13 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>No crits are possible. Rewards Advantage, rerolls, Exact (which damages on a miss) and attack volume.</p>",
         "hp": {
-          "value": 70,
+          "value": 91,
           "lost": 2
         },
         "energy": {
@@ -1073,7 +1073,7 @@
           "key": "projectile-snapshot",
           "projectile": "snapshot",
           "r1hp": {
-            "member": 8
+            "member": 10
           }
         }
       },
@@ -1081,7 +1081,7 @@
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 11,
+          "con": 14,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -1108,10 +1108,10 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Launch 6: launched mid-round.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>9</strong>; health <strong>8 × party size</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Only reactions can hit it (React, Burst, Shield Toss with RP, Lie in Wait, Mark). Launch it mid-turn: it's gone when that turn ends, and damage from the character whose turn it is doesn't count (automatic).</p>",
+        "biography": "<p><em>Launch 6: launched mid-round.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>9</strong>; health <strong>10 × party size</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Only reactions can hit it (React, Burst, Shield Toss with RP, Lie in Wait, Mark). Launch it mid-turn: it's gone when that turn ends, and damage from the character whose turn it is doesn't count (automatic).</p>",
         "hp": {
-          "value": 64,
-          "lost": 2
+          "value": 80,
+          "lost": 4
         },
         "energy": {
           "value": 0
@@ -1167,7 +1167,7 @@
           "key": "projectile-geode",
           "projectile": "geode",
           "r1hp": {
-            "per": 20
+            "per": 26
           }
         }
       },
@@ -1175,7 +1175,7 @@
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 24,
+          "con": 31,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -1202,9 +1202,9 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Launch 9: a stone core inside a steel shell.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>8</strong>; health <strong>20 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Only the core counts. The <strong>shell</strong> has 25 × (party − 1) health and a Limit of 20 against Physical and 7 against anything else: each hit, it soaks up to its Limit until it breaks, and the rest reaches the core (automatic; Pierce isn't counted, so adjust by hand). Non-Physical damage, Pierce or Bash beats breaking the shell first.</p>",
+        "biography": "<p><em>Launch 9: a stone core inside a steel shell.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>8</strong>; health <strong>26 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Only the core counts. The <strong>shell</strong> has 32 × (party − 1) health and a Limit of 20 against Physical and 7 against anything else: each hit, it soaks up to its Limit until it breaks, and the rest reaches the core (automatic; Pierce isn't counted, so adjust by hand). Non-Physical damage, Pierce or Bash beats breaking the shell first.</p>",
         "hp": {
-          "value": 140,
+          "value": 182,
           "lost": 4
         },
         "energy": {
@@ -1354,7 +1354,7 @@
           "key": "projectile-wardwing",
           "projectile": "wardwing",
           "r1hp": {
-            "per": 5
+            "per": 7
           }
         }
       },
@@ -1362,7 +1362,7 @@
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 12,
+          "con": 17,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -1389,10 +1389,10 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Combat pool: a small summoned flier (living, and a Spell).</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>8</strong>; health <strong>5 × (party − 1)</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<ul><li><strong>Flit</strong> (reaction): cancels the first hit each turn. <strong>Ward 15</strong>: soaks the next 15 damage that turn. Both reset each turn and are automatic. Bait it with cheap or extra attacks (Fast, Solitary), stack reactions into one turn, Pierce.</li><li>It counts as <strong>living</strong> for this round (Death's Wither, Slashing's +4), and as a <strong>Spell</strong>: dispelling it works (Arcanomancy, Light's Dispersion).</li></ul>",
+        "biography": "<p><em>Combat pool: a small summoned flier (living, and a Spell).</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>8</strong>; health <strong>7 × (party − 1)</strong> (set on launch). Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<ul><li><strong>Flit</strong> (reaction): cancels the first hit each turn. <strong>Ward 20</strong>: soaks the next 20 damage that turn. Both reset each turn and are automatic. Bait it with cheap or extra attacks (Fast, Solitary), stack reactions into one turn, Pierce.</li><li>It counts as <strong>living</strong> for this round (Death's Wither, Slashing's +4), and as a <strong>Spell</strong>: dispelling it works (Arcanomancy, Light's Dispersion).</li></ul>",
         "hp": {
-          "value": 35,
-          "lost": 1
+          "value": 49,
+          "lost": 2
         },
         "energy": {
           "value": 0
@@ -1448,7 +1448,7 @@
           "key": "projectile-veiledwisp",
           "projectile": "veiledwisp",
           "r1hp": {
-            "per": 15
+            "per": 20
           }
         }
       },
@@ -1456,7 +1456,7 @@
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 35,
+          "con": 47,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -1483,10 +1483,10 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Combat pool: hidden by an illusion, humming.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>8</strong>; health <strong>15 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Placed hidden. A Spot (Moderate 10) finds it; once spotted, Hearing gives its location (Reveal it). Unspotted attackers have Disadvantage, or Area-attack a guessed point. The veil is a Spell (Arcanomancy, Light's Dispersion).</p>",
+        "biography": "<p><em>Combat pool: hidden by an illusion, humming.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>8</strong>; health <strong>20 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Placed hidden. A Spot (Moderate 10) finds it; once spotted, Hearing gives its location (Reveal it). Unspotted attackers have Disadvantage, or Area-attack a guessed point. The veil is a Spell (Arcanomancy, Light's Dispersion).</p>",
         "hp": {
-          "value": 105,
-          "lost": 0
+          "value": 140,
+          "lost": 1
         },
         "energy": {
           "value": 0
@@ -1542,7 +1542,7 @@
           "key": "projectile-splitter",
           "projectile": "splitter",
           "r1hp": {
-            "per": 15
+            "per": 20
           }
         }
       },
@@ -1550,7 +1550,7 @@
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 18,
+          "con": 24,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -1577,10 +1577,10 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Combat pool: a scored clay disc built to shatter.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>6</strong>; health <strong>15 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>The first hit doesn't hurt it: it splits into three shards (5 × (party − 1) health each), and all three must break. Automatic: the panel swaps the disc for its shards.</p>",
+        "biography": "<p><em>Combat pool: a scored clay disc built to shatter.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>6</strong>; health <strong>20 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>The first hit doesn't hurt it: it splits into three shards (7 × (party − 1) health each), and all three must break. Automatic: the panel swaps the disc for its shards.</p>",
         "hp": {
-          "value": 105,
-          "lost": 3
+          "value": 140,
+          "lost": 4
         },
         "energy": {
           "value": 0
@@ -1636,7 +1636,7 @@
           "key": "projectile-splittershard",
           "projectile": "splittershard",
           "r1hp": {
-            "per": 5
+            "per": 7
           }
         }
       },
@@ -1644,7 +1644,7 @@
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 12,
+          "con": 17,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -1671,10 +1671,10 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>One of the Splitter's three shards.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>6</strong>; health <strong>5 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>All three must break.</p>",
+        "biography": "<p><em>One of the Splitter's three shards.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>6</strong>; health <strong>7 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>All three must break.</p>",
         "hp": {
-          "value": 35,
-          "lost": 1
+          "value": 49,
+          "lost": 2
         },
         "energy": {
           "value": 0
@@ -1730,7 +1730,7 @@
           "key": "projectile-galekite",
           "projectile": "galekite",
           "r1hp": {
-            "per": 10
+            "per": 13
           }
         }
       },
@@ -1738,7 +1738,7 @@
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 24,
+          "con": 31,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -1765,9 +1765,9 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Combat pool: a wind-driven kite that darts across the field.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>10</strong>; health <strong>10 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>It flies twice as fast as anything else and weaves as it goes, so it's across the field in half a round: Mark, reactions and whoever acts first matter. No crits on a d15 below 20.</p>",
+        "biography": "<p><em>Combat pool: a wind-driven kite that darts across the field.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>10</strong>; health <strong>13 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>It flies twice as fast as anything else and weaves as it goes, so it's across the field in half a round: Mark, reactions and whoever acts first matter. No crits on a d15 below 20.</p>",
         "hp": {
-          "value": 70,
+          "value": 91,
           "lost": 2
         },
         "energy": {
@@ -1824,7 +1824,7 @@
           "key": "projectile-twinflight",
           "projectile": "twinflight",
           "r1hp": {
-            "per": 15
+            "per": 20
           }
         }
       },
@@ -1832,7 +1832,7 @@
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 35,
+          "con": 47,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -1859,10 +1859,10 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Support pool: one of two discs fired together.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>7</strong>; health <strong>15 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Both discs must break in the <strong>same round</strong>. If one breaks and the other is still up when the round ends, the launch is missed. Haste, buffs and Advantage pay off; so does holding damage until both can be finished.</p>",
+        "biography": "<p><em>Support pool: one of two discs fired together.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>7</strong>; health <strong>20 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Both discs must break in the <strong>same round</strong>. If one breaks and the other is still up when the round ends, the launch is missed. Haste, buffs and Advantage pay off; so does holding damage until both can be finished.</p>",
         "hp": {
-          "value": 105,
-          "lost": 0
+          "value": 140,
+          "lost": 1
         },
         "energy": {
           "value": 0
@@ -1953,7 +1953,7 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Support pool: protect it.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>2</strong>; health <strong>15 × party size</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>It drifts for 2 rounds while the breakers fire a volley at it each round (party size + 3 shots; the panel places them). Each shot that isn't stopped deals 3d10 to the lantern. Shooting shots down works (value 12, 5 health) but can't stop them all: Wards, Shields, Block, Redirect, Dampen, Mend or catching it (~135 Force) are the reliable answer. Its fixed dodge of 2 is for allies targeting it. Success is the lantern surviving.</p>",
+        "biography": "<p><em>Support pool: protect it.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>2</strong>; health <strong>15 × party size</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>It drifts for 2 rounds while the breakers fire a volley at it each round (party size + 3 shots; the panel places them). Each shot that isn't stopped deals 3d10 to the lantern. Shooting shots down works (value 12, 7 health) but can't stop them all: Wards, Shields, Block, Redirect, Dampen, Mend or catching it (~135 Force) are the reliable answer. Its fixed dodge of 2 is for allies targeting it. Success is the lantern surviving.</p>",
         "hp": {
           "value": 120,
           "lost": 0
@@ -2012,7 +2012,7 @@
           "key": "projectile-breakershot",
           "projectile": "breakershot",
           "r1hp": {
-            "fixed": 5
+            "fixed": 7
           }
         }
       },
@@ -2020,7 +2020,7 @@
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 2,
+          "con": 3,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -2047,10 +2047,10 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>A breaker's shot at the Festival Lantern.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>12</strong>; health <strong>5</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Shoot it down before it lands (no crits possible). If it isn't stopped, it deals 3d10 to the lantern.</p>",
+        "biography": "<p><em>A breaker's shot at the Festival Lantern.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>12</strong>; health <strong>7</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Shoot it down before it lands (no crits possible). If it isn't stopped, it deals 3d10 to the lantern.</p>",
         "hp": {
-          "value": 5,
-          "lost": 1
+          "value": 7,
+          "lost": 2
         },
         "energy": {
           "value": 0
@@ -2106,7 +2106,7 @@
           "key": "projectile-smokegourd",
           "projectile": "smokegourd",
           "r1hp": {
-            "per": 15
+            "per": 20
           }
         }
       },
@@ -2114,7 +2114,7 @@
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 35,
+          "con": 47,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -2141,10 +2141,10 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Support pool: a gourd trailing thick smoke.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>8</strong>; health <strong>15 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>It flies hidden in its own smoke: attacks on it are at Disadvantage until someone clears or sees through the smoke (wind or Force, a Light Wonder, a Spot (Hard 15) to pick it out, any Area attack through the cloud). Clear the smoke on the panel and the gourd is revealed.</p>",
+        "biography": "<p><em>Support pool: a gourd trailing thick smoke.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>8</strong>; health <strong>20 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>It flies hidden in its own smoke: attacks on it are at Disadvantage until someone clears or sees through the smoke (wind or Force, a Light Wonder, a Spot (Hard 15) to pick it out, any Area attack through the cloud). Clear the smoke on the panel and the gourd is revealed.</p>",
         "hp": {
-          "value": 105,
-          "lost": 0
+          "value": 140,
+          "lost": 1
         },
         "energy": {
           "value": 0
@@ -2200,7 +2200,7 @@
           "key": "projectile-mirrorplate",
           "projectile": "mirrorplate",
           "r1hp": {
-            "per": 15
+            "per": 20
           }
         }
       },
@@ -2208,7 +2208,7 @@
         "stats": {
           "str": 0,
           "dex": 0,
-          "con": 18,
+          "con": 24,
           "pon": 0,
           "snap": 0,
           "will": 0,
@@ -2235,10 +2235,10 @@
         "supernatural": false,
         "magical": false,
         "currency": {},
-        "biography": "<p><em>Support pool: a silvered plate wrapped in a ward.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>7</strong>; health <strong>15 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Its ward soaks the first 10 × (party − 1) damage each round and comes back at the start of the next. Strip it (Dismiss a Wonder, Arcanomancy, Light's Dispersion, a hit with Cleave of at least its strength) and the plate is bare until then: Strip the ward on the panel. Automatic soak.</p>",
+        "biography": "<p><em>Support pool: a silvered plate wrapped in a ward.</em></p>\n<h3>How it works</h3>\n<p>Fixed dodge <strong>7</strong>; health <strong>20 × (party − 1)</strong> (set on launch). An object: no Pain Threshold, never Unconscious or Prone, not a living target. Fixed dodge: an attack hits on a total at or above the value and crits at double (a d15 can't crit a value of 8 or more). Nothing modifies the value. It flies across the field over its turn in the air (one round unless noted).</p>\n<h3>Gimmick</h3>\n<p>Its ward soaks the first 13 × (party − 1) damage each round and comes back at the start of the next. Strip it (Dismiss a Wonder, Arcanomancy, Light's Dispersion, a hit with Cleave of at least its strength) and the plate is bare until then: Strip the ward on the panel. Automatic soak.</p>",
         "hp": {
-          "value": 105,
-          "lost": 3
+          "value": 140,
+          "lost": 4
         },
         "energy": {
           "value": 0
@@ -5713,7 +5713,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<blockquote class=\"edr-callout edr-read\"><p><strong>Read aloud:</strong> A horn sounds from the launch towers. The herald&#39;s voice carries over the crowd: &quot;Ten launches, contestants! Break what flies, guard what we ask you to guard, and let no one say the crown&#39;s games were easy!&quot; The first machine creaks back on its spring.</p>\n</blockquote>\n<ol>\n<li><strong>Start combat</strong> with the party and roll initiative.</li>\n<li><strong>Top of each round, launch.</strong> Click <strong>Launch</strong> on the next slot. The projectile appears at the west end of the lane, 10 ft up, with health set for the party.</li>\n<li><strong>It flies.</strong> At the end of every turn it moves a step east. Mark, Palisade and the like trigger as it moves. When it reaches the east end, anything still up is a miss.</li>\n<li><strong>The party attacks it</strong> the normal way: target it and attack. Each projectile has a fixed dodge, so the system resolves the hit, the crit and the damage.</li>\n<li><strong>Record it.</strong> Click <strong>Got it</strong> or <strong>Missed</strong>. That clears the lane and updates the score.</li>\n<li><strong>Next round,</strong> launch the next one. There&#39;s no off-turn: Energy is the budget, so watch who&#39;s spending it.</li>\n</ol>\n<blockquote class=\"edr-callout edr-gm\"><p><strong>GM note:</strong> Snapshot is the exception: launch it mid-turn, not at the top of a round. It falls when that turn ends.</p>\n</blockquote>\n<p><strong>What runs itself</strong> (each adjustment is whispered to you):</p>\n<ul>\n<li><strong>Wardwing:</strong> Flit cancels the first hit each turn; Ward 15 soaks the next 15 that turn.</li>\n<li><strong>Snapshot:</strong> damage from the character whose turn it is doesn&#39;t count.</li>\n<li><strong>Geode:</strong> the shell soaks up to 20 of each Physical hit and 7 of anything else.</li>\n<li><strong>Heartstone:</strong> the rune rerolls each turn; the wrong category does a quarter.</li>\n<li><strong>Splitter:</strong> the first hit splits it into three shards.</li>\n<li><strong>Mirror Plate:</strong> its ward soaks first and comes back each round.</li>\n<li><strong>Projectiles are objects</strong> (the system&#39;s Object tick): no Pain Threshold, never Unconscious or Prone, not living. The Wardwing is the exception: it&#39;s living.</li>\n</ul>\n<p><strong>What&#39;s yours:</strong></p>\n<ul>\n<li><strong>Festival Lantern:</strong> click <strong>Breaker volley</strong> at the start of each of its 2 rounds and <strong>Shots land</strong> when they hit. Each shot goes through the system&#39;s damage, so temp HP (Bloom), Wards, Shields and armor on the lantern count by themselves; only a Block or Parry is yours to rule.</li>\n<li><strong>Veiled Wisp:</strong> <strong>Reveal</strong> it once someone spots it.</li>\n<li><strong>Smoke Gourd:</strong> <strong>Clear the smoke</strong> once someone clears or sees through it.</li>\n<li><strong>Mirror Plate:</strong> <strong>Strip the ward</strong> when someone dispels it.</li>\n<li><strong>Twin Flight:</strong> both discs must break in the same round.</li>\n<li>Pierce against the Geode&#39;s shell, and whether an attack on Snapshot from someone else was a reaction (it counts).</li>\n</ul>\n"
+            "content": "<blockquote class=\"edr-callout edr-read\"><p><strong>Read aloud:</strong> A horn sounds from the launch towers. The herald&#39;s voice carries over the crowd: &quot;Ten launches, contestants! Break what flies, guard what we ask you to guard, and let no one say the crown&#39;s games were easy!&quot; The first machine creaks back on its spring.</p>\n</blockquote>\n<ol>\n<li><strong>Start combat</strong> with the party and roll initiative.</li>\n<li><strong>Top of each round, launch.</strong> Click <strong>Launch</strong> on the next slot. The projectile appears at the west end of the lane, 10 ft up, with health set for the party.</li>\n<li><strong>It flies.</strong> At the end of every turn it moves a step east. Mark, Palisade and the like trigger as it moves. When it reaches the east end, anything still up is a miss.</li>\n<li><strong>The party attacks it</strong> the normal way: target it and attack. Each projectile has a fixed dodge, so the system resolves the hit, the crit and the damage.</li>\n<li><strong>Record it.</strong> Click <strong>Got it</strong> or <strong>Missed</strong>. That clears the lane and updates the score.</li>\n<li><strong>Next round,</strong> launch the next one. There&#39;s no off-turn: Energy is the budget, so watch who&#39;s spending it.</li>\n</ol>\n<blockquote class=\"edr-callout edr-gm\"><p><strong>GM note:</strong> Snapshot is the exception: launch it mid-turn, not at the top of a round. It falls when that turn ends.</p>\n</blockquote>\n<p><strong>What runs itself</strong> (each adjustment is whispered to you):</p>\n<ul>\n<li><strong>Wardwing:</strong> Flit cancels the first hit each turn; Ward 20 soaks the next 20 that turn.</li>\n<li><strong>Snapshot:</strong> damage from the character whose turn it is doesn&#39;t count.</li>\n<li><strong>Geode:</strong> the shell soaks up to 20 of each Physical hit and 7 of anything else.</li>\n<li><strong>Heartstone:</strong> the rune rerolls each turn; the wrong category does a quarter.</li>\n<li><strong>Splitter:</strong> the first hit splits it into three shards.</li>\n<li><strong>Mirror Plate:</strong> its ward soaks first and comes back each round.</li>\n<li><strong>Projectiles are objects</strong> (the system&#39;s Object tick): no Pain Threshold, never Unconscious or Prone, not living. The Wardwing is the exception: it&#39;s living.</li>\n</ul>\n<p><strong>What&#39;s yours:</strong></p>\n<ul>\n<li><strong>Festival Lantern:</strong> click <strong>Breaker volley</strong> at the start of each of its 2 rounds and <strong>Shots land</strong> when they hit. Each shot goes through the system&#39;s damage, so temp HP (Bloom), Wards, Shields and armor on the lantern count by themselves; only a Block or Parry is yours to rule.</li>\n<li><strong>Veiled Wisp:</strong> <strong>Reveal</strong> it once someone spots it.</li>\n<li><strong>Smoke Gourd:</strong> <strong>Clear the smoke</strong> once someone clears or sees through it.</li>\n<li><strong>Mirror Plate:</strong> <strong>Strip the ward</strong> when someone dispels it.</li>\n<li><strong>Twin Flight:</strong> both discs must break in the same round.</li>\n<li>Pierce against the Geode&#39;s shell, and whether an attack on Snapshot from someone else was a reaction (it counts).</li>\n</ul>\n"
           },
           "ownership": {
             "default": -1
@@ -5749,7 +5749,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<p>Health is for a party of 5; the panel sets it for yours (most launches scale with the party minus one). A value of 8 or more can&#39;t be crit on a d15.</p>\n<table>\n<thead>\n<tr>\n<th>Slot</th>\n<th>Launch</th>\n<th>Value</th>\n<th>Health (party of 5)</th>\n<th>What it tests</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>@UUID[Actor.EPE6Soh58lw2E6Ah]{Ironheart}</td>\n<td>4</td>\n<td>200</td>\n<td>The opener: slow and tanky. Big damage: Cleave, Rend, Heave, Melt, Corrode.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>@UUID[Actor.XeKK28DdN0PPGuex]{Hailshot pebble}</td>\n<td>5</td>\n<td>10 pebbles of 12 (2 per party member)</td>\n<td>Area attacks, Blast weapons and Force tricks: there are more pebbles than single attacks.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>@UUID[Actor.BsytbCbwfc0YCQz2]{Skyglass}</td>\n<td>12</td>\n<td>40</td>\n<td>No crits: Advantage, rerolls and attack volume.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Combat draw</td>\n<td></td>\n<td></td>\n<td>See below.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Support draw</td>\n<td></td>\n<td></td>\n<td>See below.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>@UUID[Actor.kCfVyyYWAYkWGRMl]{Snapshot}</td>\n<td>9</td>\n<td>40</td>\n<td>Reactions only.</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Support draw</td>\n<td></td>\n<td></td>\n<td>See below.</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Combat draw</td>\n<td></td>\n<td></td>\n<td>See below.</td>\n</tr>\n<tr>\n<td>9</td>\n<td>@UUID[Actor.1F7HLF6rhUaPnHHh]{Geode (core)}</td>\n<td>8</td>\n<td>core 80, shell 100</td>\n<td>The shell blunts Physical hits: Pierce, Bash or other damage types.</td>\n</tr>\n<tr>\n<td>10</td>\n<td>@UUID[Actor.DBvf6fJSjfCBpLsV]{Heartstone}</td>\n<td>6</td>\n<td>300, up 3 rounds</td>\n<td>Reading the rune and switching damage types.</td>\n</tr>\n</tbody></table>\n<p><strong>Combat pool</strong> (slots 4 and 8):</p>\n<table>\n<thead>\n<tr>\n<th>Launch</th>\n<th>Value</th>\n<th>Health (party of 5)</th>\n<th>What it tests</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>@UUID[Actor.RtdwVBmSGdDS3qz8]{Wardwing}</td>\n<td>8</td>\n<td>20</td>\n<td>Flit and Ward 15 each turn: bait it with cheap or extra attacks; it&#39;s living and a Spell.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.4Er1i5yb7Yzoa2yM]{Veiled Wisp}</td>\n<td>8</td>\n<td>60</td>\n<td>Spot (Moderate 10) to find it; unspotted attacks at Disadvantage.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.8TqZjyaZGAXJxGSg]{Splitter}</td>\n<td>6</td>\n<td>60, then 3 @UUID[Actor.yJfCpJCNmgZijXAC]{Splitter shard} of 20</td>\n<td>Splitting damage across targets.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.bGPKURFV48KaIHdx]{Gale Kite}</td>\n<td>10</td>\n<td>40</td>\n<td>Speed: it crosses in half a round, so Mark, reactions and initiative matter.</td>\n</tr>\n</tbody></table>\n<p><strong>Support pool</strong> (slots 5 and 7):</p>\n<table>\n<thead>\n<tr>\n<th>Launch</th>\n<th>Value</th>\n<th>Health (party of 5)</th>\n<th>What it tests</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>@UUID[Actor.xz82btDCEY61QB9X]{Twin Flight disc}</td>\n<td>7</td>\n<td>2 discs of 60</td>\n<td>Both must break in the same round: Haste, buffs, timing.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.nKPX2MsFBeQoZKRf]{Festival Lantern}</td>\n<td>2 (allies)</td>\n<td>75</td>\n<td>Protecting it from 8 @UUID[Actor.sRlIKAdgl8XLq39k]{Breaker shot} a round (value 12, 5 health, 3d10) for 2 rounds: Wards, Shields, Block, Mend.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.1dJEeAAMx84h2Mes]{Smoke Gourd}</td>\n<td>8</td>\n<td>60</td>\n<td>Clearing or seeing through smoke: wind, Light, a Spot (Hard 15), Area attacks.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.aLtYZwTqR3zj8sZr]{Mirror Plate}</td>\n<td>7</td>\n<td>60, ward 40 a round</td>\n<td>Stripping a ward: Dismiss a Wonder, Arcanomancy, Light&#39;s Dispersion, Cleave.</td>\n</tr>\n</tbody></table>\n<p><strong>Catching</strong> a projectile takes Force of about 3× its health. <strong>Summons count as living</strong>, so Death&#39;s Wither and Slashing&#39;s +4 work on the Wardwing.</p>\n"
+            "content": "<p>Health is for a party of 5; the panel sets it for yours (most launches scale with the party minus one). A value of 8 or more can&#39;t be crit on a d15.</p>\n<table>\n<thead>\n<tr>\n<th>Slot</th>\n<th>Launch</th>\n<th>Value</th>\n<th>Health (party of 5)</th>\n<th>What it tests</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>@UUID[Actor.EPE6Soh58lw2E6Ah]{Ironheart}</td>\n<td>4</td>\n<td>260</td>\n<td>The opener: slow and tanky. Big damage: Cleave, Rend, Heave, Melt, Corrode.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>@UUID[Actor.XeKK28DdN0PPGuex]{Hailshot pebble}</td>\n<td>5</td>\n<td>10 pebbles of 16 (2 per party member)</td>\n<td>Area attacks, Blast weapons and Force tricks: there are more pebbles than single attacks.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>@UUID[Actor.BsytbCbwfc0YCQz2]{Skyglass}</td>\n<td>12</td>\n<td>52</td>\n<td>No crits: Advantage, rerolls and attack volume.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Combat draw</td>\n<td></td>\n<td></td>\n<td>See below.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Support draw</td>\n<td></td>\n<td></td>\n<td>See below.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>@UUID[Actor.kCfVyyYWAYkWGRMl]{Snapshot}</td>\n<td>9</td>\n<td>50</td>\n<td>Reactions only.</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Support draw</td>\n<td></td>\n<td></td>\n<td>See below.</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Combat draw</td>\n<td></td>\n<td></td>\n<td>See below.</td>\n</tr>\n<tr>\n<td>9</td>\n<td>@UUID[Actor.1F7HLF6rhUaPnHHh]{Geode (core)}</td>\n<td>8</td>\n<td>core 104, shell 128</td>\n<td>The shell blunts Physical hits: Pierce, Bash or other damage types.</td>\n</tr>\n<tr>\n<td>10</td>\n<td>@UUID[Actor.DBvf6fJSjfCBpLsV]{Heartstone}</td>\n<td>6</td>\n<td>300, up 3 rounds</td>\n<td>Reading the rune and switching damage types.</td>\n</tr>\n</tbody></table>\n<p><strong>Combat pool</strong> (slots 4 and 8):</p>\n<table>\n<thead>\n<tr>\n<th>Launch</th>\n<th>Value</th>\n<th>Health (party of 5)</th>\n<th>What it tests</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>@UUID[Actor.RtdwVBmSGdDS3qz8]{Wardwing}</td>\n<td>8</td>\n<td>28</td>\n<td>Flit and Ward 20 each turn: bait it with cheap or extra attacks; it&#39;s living and a Spell.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.4Er1i5yb7Yzoa2yM]{Veiled Wisp}</td>\n<td>8</td>\n<td>80</td>\n<td>Spot (Moderate 10) to find it; unspotted attacks at Disadvantage.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.8TqZjyaZGAXJxGSg]{Splitter}</td>\n<td>6</td>\n<td>80, then 3 @UUID[Actor.yJfCpJCNmgZijXAC]{Splitter shard} of 28</td>\n<td>Splitting damage across targets.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.bGPKURFV48KaIHdx]{Gale Kite}</td>\n<td>10</td>\n<td>52</td>\n<td>Speed: it crosses in half a round, so Mark, reactions and initiative matter.</td>\n</tr>\n</tbody></table>\n<p><strong>Support pool</strong> (slots 5 and 7):</p>\n<table>\n<thead>\n<tr>\n<th>Launch</th>\n<th>Value</th>\n<th>Health (party of 5)</th>\n<th>What it tests</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>@UUID[Actor.xz82btDCEY61QB9X]{Twin Flight disc}</td>\n<td>7</td>\n<td>2 discs of 80</td>\n<td>Both must break in the same round: Haste, buffs, timing.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.nKPX2MsFBeQoZKRf]{Festival Lantern}</td>\n<td>2 (allies)</td>\n<td>75</td>\n<td>Protecting it from 8 @UUID[Actor.sRlIKAdgl8XLq39k]{Breaker shot} a round (value 12, 7 health, 3d10) for 2 rounds: Wards, Shields, Block, Mend.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.1dJEeAAMx84h2Mes]{Smoke Gourd}</td>\n<td>8</td>\n<td>80</td>\n<td>Clearing or seeing through smoke: wind, Light, a Spot (Hard 15), Area attacks.</td>\n</tr>\n<tr>\n<td>@UUID[Actor.aLtYZwTqR3zj8sZr]{Mirror Plate}</td>\n<td>7</td>\n<td>80, ward 52 a round</td>\n<td>Stripping a ward: Dismiss a Wonder, Arcanomancy, Light&#39;s Dispersion, Cleave.</td>\n</tr>\n</tbody></table>\n<p><strong>Catching</strong> a projectile takes Force of about 3× its health. <strong>Summons count as living</strong>, so Death&#39;s Wither and Slashing&#39;s +4 work on the Wardwing.</p>\n"
           },
           "ownership": {
             "default": -1

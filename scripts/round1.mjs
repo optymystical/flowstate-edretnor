@@ -17,7 +17,7 @@ const INFO = {
   snapshot: { label: "Snapshot", note: "launch it mid-turn; reactions only; gone when the turn ends" },
   geode: { label: "Geode", note: "the shell soaks automatically" },
   heartstone: { label: "Heartstone", note: "3 rounds; rune rerolls each turn; wrong category ×0.25", rounds: 3 },
-  wardwing: { label: "Wardwing", note: "Flit and Ward 15 automatic, per turn" },
+  wardwing: { label: "Wardwing", note: "Flit and Ward 20 automatic, per turn" },
   veiledwisp: { label: "Veiled Wisp", note: "placed hidden; Reveal once spotted", hidden: true },
   splitter: { label: "Splitter", note: "the first hit splits it into 3 shards (automatic)" },
   galekite: { label: "Gale Kite", note: "flies twice as fast and weaves", speed: 2 },
@@ -155,12 +155,12 @@ async function fly(combat) {
 const RUNES = ["Physical", "Elemental", "Magical"];
 const rollRune = () => RUNES[Math.floor(Math.random() * 3)];
 const SPECIAL = {
-  wardwing: { start: () => ({ key: null, flit: null, ward: 15 }) },
-  geode: { start: n => ({ shell: 25 * Math.max(1, n - 1) }) },
+  wardwing: { start: () => ({ key: null, flit: null, ward: 20 }) },
+  geode: { start: n => ({ shell: 32 * Math.max(1, n - 1) }) },
   heartstone: { start: () => ({ rune: rollRune(), round: game.combat?.round ?? 0 }) },
   snapshot: { start: () => ({}) },
   splitter: { start: () => ({ split: false }) },
-  mirrorplate: { start: n => ({ ward: 10 * Math.max(1, n - 1), full: 10 * Math.max(1, n - 1), round: game.combat?.round ?? 0 }) }
+  mirrorplate: { start: n => ({ ward: 13 * Math.max(1, n - 1), full: 13 * Math.max(1, n - 1), round: game.combat?.round ?? 0 }) }
 };
 function lastDamage(actor) {
   const msgs = game.messages.contents;
@@ -178,9 +178,9 @@ function category(dmg) {
   if (["arcane", "supernatural"].includes(dmg.type)) return "Magical";
   return "Elemental";
 }
-function adjustHit(actor, changes) {
+function adjustHit(actor, changes, options = {}) {
   const key = actor.flags?.[MODULE_ID]?.projectile;
-  if (!SPECIAL[key]) return;
+  if (!SPECIAL[key] || options.edretnorR1Fix) return;
   const flat = "system.hp.value" in changes;
   const next = flat ? changes["system.hp.value"] : foundry.utils.getProperty(changes, "system.hp.value");
   if (next === undefined) return;
@@ -192,7 +192,7 @@ function adjustHit(actor, changes) {
   let take = dmg, note = null;
   if (key === "wardwing") {
     const k = turnKey();
-    if (st.key !== k) Object.assign(st, { key: k, flit: null, ward: 15 });
+    if (st.key !== k) Object.assign(st, { key: k, flit: null, ward: 20 });
     if (!st.flit || (hit && st.flit === hit.id)) { st.flit = hit?.id ?? "?"; take = 0; note = `Wardwing <strong>Flits</strong>: the first hit this turn misses it (${dmg} cancelled).`; }
     else { const soak = Math.min(st.ward, dmg); st.ward -= soak; take = dmg - soak; if (soak) note = `Wardwing's Ward soaks ${soak} (${st.ward} left this turn); it takes ${take}.`; }
   } else if (key === "geode") {
@@ -213,7 +213,19 @@ function adjustHit(actor, changes) {
   }
   if (flat) changes["system.hp.value"] = old - take; else foundry.utils.setProperty(changes, "system.hp.value", old - take);
   foundry.utils.setProperty(changes, `flags.${MODULE_ID}.r1`, st);
+  // What the projectile should be left with, for the check after the update (verifyHit): if the system's damage writes HP in a way this
+  // change doesn't survive, the GM's client puts the difference back.
+  options.edretnorR1 = { hp: old - take, st };
   if (note) gmNote(note);
+}
+/** After a projectile's HP changed (active GM): if it ended lower than the gimmick allowed, give the difference back. */
+async function verifyHit(actor, changes, options) {
+  const want = options?.edretnorR1;
+  if (!want || options.edretnorR1Fix || game.user !== game.users.activeGM) return;
+  const now = actor.system.hp?.value;
+  if (typeof now !== "number" || now >= want.hp) return;
+  await actor.update({ "system.hp.value": want.hp, [`flags.${MODULE_ID}.r1`]: want.st }, { edretnorR1Fix: true });
+  console.warn(`${MODULE_ID} | Round 1: ${actor.name} took more than its gimmick allows (${now} → ${want.hp}); corrected.`);
 }
 /** Swap the Splitter for its three shards where it is. */
 let splitting = false;
@@ -255,7 +267,8 @@ async function onTurn(combat, changed) {
   }
 }
 export function registerRound1Hooks() {
-  Hooks.on("preUpdateActor", (actor, changes) => { try { adjustHit(actor, changes); } catch (err) { console.error(`${MODULE_ID} | Round 1`, err); } });
+  Hooks.on("preUpdateActor", (actor, changes, options) => { try { adjustHit(actor, changes, options); } catch (err) { console.error(`${MODULE_ID} | Round 1`, err); } });
+  Hooks.on("updateActor", (actor, changes, options) => { verifyHit(actor, changes, options).catch(err => console.error(`${MODULE_ID} | Round 1`, err)); });
   Hooks.on("updateCombat", (combat, changed) => onTurn(combat, changed).catch(err => console.error(`${MODULE_ID} | Round 1`, err)));
   // The Splitter's shards are placed by the GM's client once its first hit is recorded (the hit may come from a player's client).
   Hooks.on("updateActor", actor => {

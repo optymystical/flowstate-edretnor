@@ -27,7 +27,7 @@
 > **GM note:** Snapshot is the exception: launch it mid-turn, not at the top of a round. It falls when that turn ends.
 
 **What runs itself** (each adjustment is whispered to you):
-- **Wardwing:** Flit cancels the first hit each turn; Ward 15 soaks the next 15 that turn.
+- **Wardwing:** Flit cancels the first hit each turn; Ward 20 soaks the next 20 that turn.
 - **Snapshot:** damage from the character whose turn it is doesn't count.
 - **Geode:** the shell soaks up to 20 of each Physical hit and 7 of anything else.
 - **Heartstone:** the rune rerolls each turn; the wrong category does a quarter.
@@ -65,33 +65,33 @@ Health is for a party of 5; the panel sets it for yours (most launches scale wit
 
 | Slot | Launch | Value | Health (party of 5) | What it tests |
 |---|---|---|---|---|
-| 1 | @Actor[Ironheart] | 4 | 200 | The opener: slow and tanky. Big damage: Cleave, Rend, Heave, Melt, Corrode. |
-| 2 | @Actor[Hailshot pebble] | 5 | 10 pebbles of 12 (2 per party member) | Area attacks, Blast weapons and Force tricks: there are more pebbles than single attacks. |
-| 3 | @Actor[Skyglass] | 12 | 40 | No crits: Advantage, rerolls and attack volume. |
+| 1 | @Actor[Ironheart] | 4 | 260 | The opener: slow and tanky. Big damage: Cleave, Rend, Heave, Melt, Corrode. |
+| 2 | @Actor[Hailshot pebble] | 5 | 10 pebbles of 16 (2 per party member) | Area attacks, Blast weapons and Force tricks: there are more pebbles than single attacks. |
+| 3 | @Actor[Skyglass] | 12 | 52 | No crits: Advantage, rerolls and attack volume. |
 | 4 | Combat draw | | | See below. |
 | 5 | Support draw | | | See below. |
-| 6 | @Actor[Snapshot] | 9 | 40 | Reactions only. |
+| 6 | @Actor[Snapshot] | 9 | 50 | Reactions only. |
 | 7 | Support draw | | | See below. |
 | 8 | Combat draw | | | See below. |
-| 9 | @Actor[Geode (core)] | 8 | core 80, shell 100 | The shell blunts Physical hits: Pierce, Bash or other damage types. |
+| 9 | @Actor[Geode (core)] | 8 | core 104, shell 128 | The shell blunts Physical hits: Pierce, Bash or other damage types. |
 | 10 | @Actor[Heartstone] | 6 | 300, up 3 rounds | Reading the rune and switching damage types. |
 
 **Combat pool** (slots 4 and 8):
 
 | Launch | Value | Health (party of 5) | What it tests |
 |---|---|---|---|
-| @Actor[Wardwing] | 8 | 20 | Flit and Ward 15 each turn: bait it with cheap or extra attacks; it's living and a Spell. |
-| @Actor[Veiled Wisp] | 8 | 60 | Spot (Moderate 10) to find it; unspotted attacks at Disadvantage. |
-| @Actor[Splitter] | 6 | 60, then 3 @Actor[Splitter shard] of 20 | Splitting damage across targets. |
-| @Actor[Gale Kite] | 10 | 40 | Speed: it crosses in half a round, so Mark, reactions and initiative matter. |
+| @Actor[Wardwing] | 8 | 28 | Flit and Ward 20 each turn: bait it with cheap or extra attacks; it's living and a Spell. |
+| @Actor[Veiled Wisp] | 8 | 80 | Spot (Moderate 10) to find it; unspotted attacks at Disadvantage. |
+| @Actor[Splitter] | 6 | 80, then 3 @Actor[Splitter shard] of 28 | Splitting damage across targets. |
+| @Actor[Gale Kite] | 10 | 52 | Speed: it crosses in half a round, so Mark, reactions and initiative matter. |
 
 **Support pool** (slots 5 and 7):
 
 | Launch | Value | Health (party of 5) | What it tests |
 |---|---|---|---|
-| @Actor[Twin Flight disc] | 7 | 2 discs of 60 | Both must break in the same round: Haste, buffs, timing. |
-| @Actor[Festival Lantern] | 2 (allies) | 75 | Protecting it from 8 @Actor[Breaker shot] a round (value 12, 5 health, 3d10) for 2 rounds: Wards, Shields, Block, Mend. |
-| @Actor[Smoke Gourd] | 8 | 60 | Clearing or seeing through smoke: wind, Light, a Spot (Hard 15), Area attacks. |
-| @Actor[Mirror Plate] | 7 | 60, ward 40 a round | Stripping a ward: Dismiss a Wonder, Arcanomancy, Light's Dispersion, Cleave. |
+| @Actor[Twin Flight disc] | 7 | 2 discs of 80 | Both must break in the same round: Haste, buffs, timing. |
+| @Actor[Festival Lantern] | 2 (allies) | 75 | Protecting it from 8 @Actor[Breaker shot] a round (value 12, 7 health, 3d10) for 2 rounds: Wards, Shields, Block, Mend. |
+| @Actor[Smoke Gourd] | 8 | 80 | Clearing or seeing through smoke: wind, Light, a Spot (Hard 15), Area attacks. |
+| @Actor[Mirror Plate] | 7 | 80, ward 52 a round | Stripping a ward: Dismiss a Wonder, Arcanomancy, Light's Dispersion, Cleave. |
 
 **Catching** a projectile takes Force of about 3× its health. **Summons count as living**, so Death's Wither and Slashing's +4 work on the Wardwing.
