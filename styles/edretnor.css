@@ -5,3 +5,22 @@
 .journal-entry-page blockquote.edr-read strong { font-style: normal; }
 .journal-entry-page blockquote.edr-gm { background: rgba(160, 60, 50, 0.12); border-color: #9a3a30; }
 .journal-entry-page blockquote.edr-foundry { background: rgba(70, 110, 150, 0.13); border-color: #4a7aa8; }
+
+/* Festival contest cards: one row per contestant, so long names don't squeeze the score columns in the chat sidebar. */
+.edr-festival h3 { margin: 0 0 4px; }
+.edr-festival .edr-sub { margin: 0 0 6px; font-size: 0.85em; opacity: 0.8; }
+.edr-festival table.edr-score { width: 100%; margin: 0 0 6px; border-collapse: collapse; table-layout: auto; font-size: 0.9em; background: none; border: none; }
+.edr-festival table.edr-score tr { background: none; }
+.edr-festival table.edr-score th, .edr-festival table.edr-score td {
+  padding: 3px 4px; border: none; border-bottom: 1px solid rgba(0, 0, 0, 0.12); word-break: normal; overflow-wrap: normal; hyphens: none; }
+.edr-festival table.edr-score tr:first-child th { font-size: 0.8em; font-weight: 600; opacity: 0.7; text-align: center; white-space: nowrap; }
+.edr-festival table.edr-score th:first-child { text-align: left; font-weight: normal; width: 100%; }
+.edr-festival table.edr-score tr:first-child th:first-child { text-align: left; }
+.edr-festival table.edr-score td { text-align: center; white-space: nowrap; min-width: 1.8em; }
+.edr-festival table.edr-score tr.you th:first-child { font-weight: 700; }
+.edr-festival table.edr-score td.win { font-weight: 700; background: rgba(60, 140, 60, 0.18); border-radius: 3px; }
+.edr-festival table.edr-score td.tot { font-weight: 700; border-left: 1px solid rgba(0, 0, 0, 0.15); }
+.edr-festival table.edr-score td.fled { color: #a22; text-decoration: line-through; }
+.edr-festival table.edr-score td.out { background: rgba(0, 0, 0, 0.05); }
+.edr-festival .edr-result { margin: 4px 0 0; font-weight: 700; }
+.edr-festival .edr-result span { font-weight: normal; }

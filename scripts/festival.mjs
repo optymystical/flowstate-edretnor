@@ -272,19 +272,23 @@ async function card(title, body) {
 
 /** Checks and accuracy: the character and two regulars (d12), best of 3 rounds; the highest roll takes a round, ties to the character. */
 async function bestOfThree(actor, key) {
-  const st = STATIONS[key], regs = pickRegulars(2), wins = [0, 0, 0], rows = [];
+  const st = STATIONS[key], regs = pickRegulars(2), wins = [0, 0, 0], scores = [[], [], []], takers = [];
   for (let round = 1; round <= 9 && Math.max(...wins) < 2; round++) {
     const you = await rollFor(actor, st);
     if (you === null) return card(st.name, `<p>${esc(actor.name)} walked away after round ${round - 1}.</p>`);
     const r = [await roll(BANDS.rivalCheck), await roll(BANDS.rivalCheck)];
     const top = Math.max(you, ...r), w = you >= top ? 0 : r[0] >= r[1] ? 1 : 2;
     wins[w]++;
-    rows.push(`<tr><td>${round}</td><td>${you}</td><td>${r[0]}</td><td>${r[1]}</td><td>${w === 0 ? esc(actor.name) : esc(regs[w - 1])}</td></tr>`);
+    [you, ...r].forEach((v, j) => scores[j].push(v));
+    takers.push(w);
   }
-  const won = wins[0] >= 2;
-  await card(st.name, `<p>${esc(actor.name)} against ${esc(regs[0])} and ${esc(regs[1])} (d12s).</p>
-    <table><tr><th>Round</th><th>${esc(actor.name)}</th><th>${esc(regs[0])}</th><th>${esc(regs[1])}</th><th>Takes it</th></tr>${rows.join("")}</table>
-    <p><strong>${won ? `${esc(actor.name)} wins!` : `${esc(regs[wins[1] >= 2 ? 0 : 1])} wins.`}</strong></p>`);
+  const won = wins[0] >= 2, names = [actor.name, ...regs];
+  const head = `<tr><th></th>${takers.map((_, i) => `<th>R${i + 1}</th>`).join("")}<th>Won</th></tr>`;
+  const rows = names.map((n, j) => `<tr${j === 0 ? ' class="you"' : ""}><th>${esc(n)}</th>${scores[j].map((v, i) =>
+    `<td${takers[i] === j ? ' class="win"' : ""}>${v}</td>`).join("")}<td class="tot">${wins[j]}</td></tr>`).join("");
+  await card(st.name, `<p class="edr-sub">Best of 3 against two regulars (d12s). The highest roll takes the round.</p>
+    <table class="edr-score">${head}${rows}</table>
+    <p class="edr-result">${won ? `${esc(actor.name)} wins!` : `${esc(regs[wins[1] >= 2 ? 0 : 1])} wins.`}</p>`);
   if (won) await award(actor, key);
 }
 
@@ -299,7 +303,7 @@ async function hallOfFears(actor, key) {
     ok: { label: "Go in", callback: (e, b) => b.form.elements.s.value } });
   if (!stat) return;
   let inside = [true, true, true];
-  const rows = [];
+  const rooms = [], cells = [[], [], []];
   let winner = null;
   for (let i = 0; winner === null && i < 12; i++) {
     const dc = BANDS.fearRooms[i] ?? BANDS.fearRooms.at(-1) + 5 * (i - BANDS.fearRooms.length + 1);
@@ -307,7 +311,9 @@ async function hallOfFears(actor, key) {
     if (inside[0]) { res[0] = await captureResult(actor, () => A().rollStatCheck(actor, stat)); if (res[0] === null) return card(st.name, `<p>${esc(actor.name)} turned back at the door.</p>`); }
     for (const j of [1, 2]) if (inside[j]) res[j] = await roll(BANDS.rivalFear);
     const pass = res.map((r, j) => inside[j] && r >= dc);
-    rows.push(`<tr><td>${i + 1}</td><td>${dc}</td>${res.map((r, j) => `<td>${r === null ? "—" : `${r === Infinity ? "passes" : r}${pass[j] ? "" : " (flees)"}`}</td>`).join("")}</tr>`);
+    rooms.push(dc);
+    res.forEach((r, j) => cells[j].push(r === null ? `<td class="out"></td>`
+      : `<td class="${pass[j] ? "pass" : "fled"}">${r === Infinity ? "✓" : r}</td>`));
     if (pass.some(Boolean)) inside = pass;
     else {   // everyone left failed this room: the highest roll among them wins (ties to the character)
       const top = Math.max(...res.filter(r => r !== null));
@@ -319,9 +325,11 @@ async function hallOfFears(actor, key) {
     else if (!inside[0]) winner = inside.indexOf(true);   // the character fled while a regular stayed: a regular wins
   }
   const name = j => j === 0 ? esc(actor.name) : esc(regs[j - 1]);
-  await card(st.name, `<p>${esc(actor.name)} (${label[stat]}) against ${esc(regs[0])} and ${esc(regs[1])} (d30s).</p>
-    <table><tr><th>Room</th><th>Needs</th><th>${name(0)}</th><th>${name(1)}</th><th>${name(2)}</th></tr>${rows.join("")}</table>
-    <p><strong>${winner === 0 ? `${name(0)} wins!` : `${name(winner ?? 1)} is the last one in.`}</strong></p>`);
+  const head = `<tr><th>Needs</th>${rooms.map(dc => `<th>${dc}</th>`).join("")}</tr>`;
+  const rows = [0, 1, 2].map(j => `<tr${j === 0 ? ' class="you"' : ""}><th>${name(j)}</th>${cells[j].join("")}</tr>`).join("");
+  await card(st.name, `<p class="edr-sub">${esc(actor.name)} resists with ${label[stat]}; two regulars roll d30s. Each room needs the number at the top; a red roll flees.</p>
+    <table class="edr-score">${head}${rows}</table>
+    <p class="edr-result">${winner === 0 ? `${name(0)} wins!` : `${name(winner ?? 1)} is the last one in.`}</p>`);
   if (winner === 0) await award(actor, key);
 }
 
@@ -460,10 +468,12 @@ export async function finishTrial({ deleted = false } = {}) {
   if (!actor) return null;
   const r = [await roll(t.key === "damage" ? BANDS.damage : BANDS.protection), await roll(t.key === "damage" ? BANDS.damage : BANDS.protection)];
   const won = t.key === "damage" ? you >= Math.max(...r) : you <= Math.min(...r);
-  const what = t.key === "damage" ? "dealt" : "taken";
-  await card(st.name, `<table><tr><th></th><th>Damage ${what}</th></tr><tr><td>${esc(actor.name)}</td><td><strong>${you}</strong></td></tr>
-    <tr><td>${esc(regs[0])}</td><td>${r[0]}</td></tr><tr><td>${esc(regs[1])}</td><td>${r[1]}</td></tr></table>
-    <p><strong>${won ? `${esc(actor.name)} wins!` : `${esc(t.key === "damage" ? regs[r[0] >= r[1] ? 0 : 1] : regs[r[0] <= r[1] ? 0 : 1])} wins.`}</strong>${t.key === "protection" ? " The festival's healers patch everyone up." : ""}</p>`);
+  const winJ = won ? 0 : t.key === "damage" ? (r[0] >= r[1] ? 1 : 2) : (r[0] <= r[1] ? 1 : 2);
+  const rows = [[actor.name, you], [regs[0], r[0]], [regs[1], r[1]]].map(([n, v], j) =>
+    `<tr${j === 0 ? ' class="you"' : ""}><th>${esc(n)}</th><td${j === winJ ? ' class="win"' : ""}>${v}</td></tr>`).join("");
+  await card(st.name, `<p class="edr-sub">${t.key === "damage" ? "Most damage in one round wins." : "Least damage taken wins."}</p>
+    <table class="edr-score"><tr><th></th><th>${t.key === "damage" ? "Dealt" : "Taken"}</th></tr>${rows}</table>
+    <p class="edr-result">${won ? `${esc(actor.name)} wins!` : `${esc(regs[winJ - 1])} wins.`}${t.key === "protection" ? " <span>The festival's healers patch everyone up.</span>" : ""}</p>`);
   if (won) await award(actor, t.key);
   return { ok: true };
 }

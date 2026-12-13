@@ -3,6 +3,12 @@
 New or changed UI in this module, newest first, for the UI designer. (The designer is working on the core system for now; this list is kept
 so module UI can be handed over later.)
 
+## 0.13.1 (2026-12-13)
+- **Festival contest chat cards** (changed, `styles/edretnor.css` `.edr-festival` / `table.edr-score`): a muted one-line summary, then a
+  score table with one row per contestant (the character's name bold) and narrow number columns (rounds, or each fear room's number);
+  a round's winning roll is bold on a light green fill, a roll that fled is red and struck through, rooms after fleeing are greyed;
+  the result is a bold line underneath.
+
 ## 0.12.2 (2026-12-12)
 - **Festival Activities panel** relaid: 560×640 and scrolling; one row per activity (name and test, then a joined Open / Ask / Closed button
   group: green, amber, grey when selected); top and bottom bars for the festival switch, set-all, the Commons Cup and the market scene.

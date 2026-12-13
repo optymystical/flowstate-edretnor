@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.13.1
+- **Festival contest cards fit the chat sidebar.** The tables had one column per contestant, so long names broke letter by letter. Each
+  contestant is now a row and each round (or room) a narrow column: best-of-3 cards mark who took each round and the rounds won, the Hall of
+  Fears shows each room's number on top with a struck-through red roll where someone fled, and the damage and protection trials highlight
+  the winner.
+
 ## 0.13.0
 - **Fixed: the Heartstone (and the other Round 1 gimmicks) took full damage.** The rune's reduction was announced but the system's damage
   still landed in full. After every hit, the GM's client now checks what the projectile was left with and puts back anything its gimmick
