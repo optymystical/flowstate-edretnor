@@ -87,6 +87,25 @@ Six panels are real and one is a decoy. In order, the real six are:
 
 **The decoy** shows a lone figure closing a Rift. That's the Guiding Flame, who worked alone; Paan never did. A wrong order does nothing, and players can keep trying.
 
+### The panels as the players see them
+The plinths stand in this order when the party walks in (lettered for you; the carvings have no captions). Read each one out, or paste it into a note on its plinth.
+
+**A.** A sheet of cloth drifts down out of the sky and settles over a whole land. Hills, rivers and small towns lie soft and blurred beneath its folds.
+
+**B.** A small band of armored figures with long spears circles a dragon. The dragon is cut shallow and faint, as if it were smoke, while the hunters are carved deep. A man with his hands open stands among them.
+
+**C.** A single figure stands before a jagged tear in the sky, arms outstretched, pressing it closed. There is no one else on the panel.
+
+**D.** The spear-carriers from the dragon hunt walk away across the panel, every one of them with his back turned on the man with open hands, who stands alone at the far edge.
+
+**E.** Tall, slender figures and small, round-faced ones crowd together under an overhang of rock in the hills, sharing one fire. The man with open hands stands at the mouth of the shelter.
+
+**F.** The man with open hands faces a jagged tear in the sky. Behind him a crowd fills the panel, every one of them raising their hands toward him.
+
+**G.** A long column of people stretches the whole width of the panel, carrying bundles, pulling carts and leading children. The man with open hands walks at its head.
+
+> **GM note:** the answer is **E, B, G, F, A, D**. **C** is the decoy (the Guiding Flame, alone). In Step 2, **F** is the panel that glows.
+
 ### Step 2: he didn't do it alone
 With the six panels in order, panel 4 glows faintly. It only wakes when every member of the team touches it at once, as his followers channeled their magic into him. A team with a member away at another site can't finish here.
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.13.2
+- **The Pilgrim's Door panels have player-facing text.** The Round 2 journal's temple page now describes all seven carvings as the players
+  see them (lettered A–G in the order they stand, no captions), ready to read out or paste onto the plinths, with the answer key
+  (E, B, G, F, A, D; C is the decoy; F glows in Step 2).
+
 ## 0.13.1
 - **Festival contest cards fit the chat sidebar.** The tables had one column per contestant, so long names broke letter by letter. Each
   contestant is now a row and each round (or room) a narrow column: best-of-3 cards mark who took each round and the rounds won, the Hall of
